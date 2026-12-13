@@ -1,0 +1,122 @@
+---
+sidebar_position: 2
+sidebar_label: "Förderprogramme"
+description: "Förderprogramme für die Schul-IT in Bayern: Vier-Säulen-Zuschuss ab 2027 mit Beträgen für Grund- und Mittelschulen, SchulMobE, DigitalPakt 2.0."
+---
+
+# Förderprogramme
+
+Gute Nachrichten: Der Freistaat Bayern und der Bund stellen Geld bereit, um Schulen technisch auszustatten. Die schlechte Nachricht: Das Geld geht an den **Sachaufwandsträger** (deine Gemeinde oder Stadt), nicht an die Schule. Du musst also eng mit ihm zusammenarbeiten.
+
+:::info Großer Umbruch zum 01.01.2027
+Ab 2027 ersetzt der **Vier-Säulen-Zuschuss** die bisherigen Einzelprogramme wie SchulMobE und das Medien- und KI-Budget. Statt vieler Anträge gibt es eine feste Pauschale pro Schüler.
+:::
+
+---
+
+## 1. Der Vier-Säulen-Zuschuss (ab 2027)
+
+**Rechtsgrundlage:** Art. 5 Abs. 3 und 4 BaySchFG, eingefügt durch Art. 18 des Haushaltsgesetzes 2026/2027 vom 8. Mai 2026 (GVBl. 2026 S. 208). Gilt ab **01.01.2027**.
+
+Der Sachaufwandsträger erhält jedes Jahr eine **feste Pauschale pro Schüler**. Es gibt **keinen Förderantrag und keinen Verwendungsnachweis**. Das Geld ist zweckgebunden für die digitale Infrastruktur der Schulen.
+
+| Säule | Wofür? |
+| :--- | :--- |
+| 1. Gebäude-Digitalinfrastruktur | WLAN, Netzwerk, Server, Präsentationstechnik |
+| 2. Mobile Endgeräte | Leihgeräte für Schüler, Lehrergeräte (Nachfolger von SchulMobE) |
+| 3. Medien und KI-Anwendungen | Softwarelizenzen, digitale Medien, KI (Nachfolger des Medien- und KI-Budgets) |
+| 4. Technische Administration, Wartung und Pflege | IT-Dienstleister, Support, MDM-Lizenzen (bisheriger Wartungszuschuss) |
+
+### Beträge pro Schüler und Jahr (Säulen 1 bis 3)
+
+| Schulart | Säule 1 | Säule 2 | Säule 3 | Summe |
+| :--- | ---: | ---: | ---: | ---: |
+| **Grundschule** | 45,40 € | 59,40 € | 4,68 € | 109,48 € |
+| **Mittelschule** | 69,88 € | 46,54 € | 11,06 € | 127,48 € |
+
+Die Beträge werden jährlich an den Verbraucherpreisindex angepasst. Säule 4 wird getrennt nach den tatsächlichen Kosten bemessen.
+
+:::note Stand
+Beträge laut Art. 5 Abs. 3 BaySchFG in der Fassung des Haushaltsgesetzes 2026/2027. Weil sie jährlich angepasst werden, können die tatsächlich ausgezahlten Beträge 2027 abweichen.
+:::
+
+### Was heißt das für dich?
+
+* Das Geld darf **zwischen den Säulen 1 bis 3 verschoben** und über mehrere Jahre **angespart** werden.
+* Die Schule hat **keinen Anspruch** gegenüber dem Sachaufwandsträger, wofür das Geld ausgegeben wird.
+* Erste Auszahlung laut Bayerischem Städtetag **ab Juli 2027**, berechnet nach den Schülerzahlen 2026/27.
+* Rechne dir aus, wie viel Geld für deine Schule kommt (Schülerzahl × Betrag), und geh mit konkreten Vorschlägen zum Sachaufwandsträger.
+
+---
+
+## 2. SchulMobE (läuft aus)
+
+Die **Richtlinie zur Beschaffung schulischer mobiler Endgeräte (SchulMobE)** vom 15. Dezember 2025 (BayMBl. 2026 Nr. 8) fördert:
+* **Leihgeräte** für Schüler: 350 € pro Gerät
+* **Lehrergeräte**: 1.000 € pro Gerät
+
+Geräte müssen bis **31.12.2026** geliefert sein, der Antrag des Sachaufwandsträgers muss bis **31.03.2027** bei der Regierung eingehen (Ausschlussfrist). Ab 2027 übernimmt Säule 2 des Vier-Säulen-Zuschusses.
+
+[Zur Richtlinie](https://www.verkuendung-bayern.de/baymbl/2026-8/) · [Leihgerätepool (KM)](https://www.km.bayern.de/gestalten/foerderprogramme/digitalisierung/leihgeraetepool)
+
+---
+
+## 3. Medien- und KI-Budget (läuft aus)
+
+Für Softwarelizenzen und KI-Anwendungen gab es 2024 bis 2026 pro Schüler und Jahr **4,67 €** (Grundschule) bzw. **10,38 €** (Mittelschule). Die Antragsfrist für 2026 endete am 31.10.2026. Ab 2027 übernimmt Säule 3.
+
+[Zum Medien- und KI-Budget (KM)](https://www.km.bayern.de/gestalten/foerderprogramme/medien-und-ki-budget)
+
+---
+
+## 4. Digitale Schule der Zukunft (DSDZ)
+
+Zuschuss von **350 € pro Schülergerät** an die Eltern, an Mittelschulen in den Jahrgangsstufen 7 und 8. Alles dazu im Bereich [DSDZ](../05-dsdz/grundlagen.md).
+
+---
+
+## 5. DigitalPakt 2.0 (Bund)
+
+* Bund und alle Länder haben die Verwaltungsvereinbarung unterzeichnet. Sie gilt **rückwirkend ab 01.01.2026** für fünf Jahre.
+* Volumen: **5 Mrd. €**, je zur Hälfte von Bund und Ländern.
+* Gefördert werden u. a. Schulnetzwerke, WLAN, Server, Endgeräte und Lernplattformen. Antragsberechtigt sind die Schulträger, das Verfahren regeln die Länder.
+
+:::note Umsetzung in Bayern
+Eine eigene bayerische Richtlinie zum DigitalPakt 2.0 gibt es bisher nicht. Laut Fachberichten setzt Bayern die Mittel über den Vier-Säulen-Zuschuss um. Eine amtliche Bestätigung ist hier noch nicht verlinkt.
+:::
+
+[Pressemitteilung des Bundes vom 19.08.2026](https://www.bmbfsfj.bund.de/bmbfsfj/aktuelles/pressemitteilungen/digitalpakt-2-0-startet-am-1-september-293650)
+
+---
+
+## Überlebenstipps für dich als pädagogische Systembetreuung
+
+Damit diese Gelder auch wirklich an deiner Schule ankommen, solltest du folgende Punkte beachten:
+
+### 1. Den Sachaufwandsträger aktivieren
+Da der Sachaufwandsträger der offizielle Antragsteller für fast alle diese Programme ist, musst du dort aktiv anklopfen. Erkundige dich rechtzeitig (am besten im Frühjahr), welche Töpfe für deine Schule im laufenden oder kommenden Haushaltsjahr eingeplant sind.
+
+:::tip Unser Praxis-Tipp
+Gehe nicht mit einer bloßen Wunschliste zum IT-Verantwortlichen im Rathaus, sondern verknüpfe deine Hard- und Softwarewünsche direkt mit den Namen der passenden Förderprogramme. Das signalisiert Kompetenz und spart dem Sachaufwandsträger Recherchearbeit.
+:::
+
+### 2. Pädagogisches Konzept bereithalten
+Viele Förderungen setzen voraus, dass die Schule ein klares medienpädagogisches Konzept vorweisen kann. 
+
+:::note Wichtig für den Erfolg
+Halte das Mediencurriculum deiner Schule stets aktuell. Wenn die Gemeinde den Antrag stellt, muss oft die pädagogische Notwendigkeit begründet werden. Wenn du diesen Textbaustein schon fertig parat hast, läuft der Prozess deutlich schneller.
+:::
+
+### 3. Geräteverwaltung (MDM) mitdenken
+Jedes geförderte iPad und jeder Laptop nützt nichts, wenn niemand die Geräte verwaltet. 
+
+:::danger Niemals ohne MDM beschaffen!
+Dränge beim Sachaufwandsträger darauf, dass bei Hardware-Beschaffungen (z. B. über den Vier-Säulen-Zuschuss) auch immer direkt die Lizenzen für ein Mobile Device Management (MDM) sowie Budgets für die professionelle IT-Wartung mitfinanziert werden. Reine Hardware ohne Management-Software wird im Schulalltag schnell unbrauchbar.
+:::
+---
+
+**Quellen:**
+* [KM: Vier-Säulen-Zuschuss](https://www.km.bayern.de/gestalten/digitalisierung/Digitale-Bildungsinfrastruktur-an-Schulen/vier-saeulen-zuschuss)
+* [Haushaltsgesetz 2026/2027, GVBl. 2026 S. 208](https://www.verkuendung-bayern.de/gvbl/2026-208/)
+* [Wolters Kluwer: IT-Förderung im BaySchFG (22.06.2026)](https://www.wolterskluwer.com/de-de/expert-insights/schulfinanzierung-bayern)
+* [Bayerischer Städtetag, Informationsbrief 10/2026 (PDF)](https://www.bay-staedtetag.de/fileadmin/Downloads/Infobriefe/2026/IB_10_2026.pdf)
