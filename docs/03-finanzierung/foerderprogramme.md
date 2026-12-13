@@ -40,12 +40,24 @@ Die Beträge werden jährlich an den Verbraucherpreisindex angepasst. Säule 4 w
 Beträge laut Art. 5 Abs. 3 BaySchFG in der Fassung des Haushaltsgesetzes 2026/2027. Weil sie jährlich angepasst werden, können die tatsächlich ausgezahlten Beträge 2027 abweichen.
 :::
 
+### Gesamtvolumen
+
+Rund **207 Mio. € pro Jahr** aus dem Landeshaushalt, ergänzt um Bundesmittel aus dem **DigitalPakt 2.0**. Der Zuschuss löst insgesamt **zwölf** bisher parallel laufende Förderprogramme ab.
+
+### Regeln
+
+* Die drei Investitionssäulen (1 bis 3) sind **untereinander deckungsfähig**, solange die funktionalen Anforderungen erfüllt bleiben. Mittel können **angespart** werden.
+* **Nicht erlaubt** ist eine dauerhafte Umschichtung zulasten wichtiger Bereiche (z. B. dauerhaft keine Lehrergeräte). Dann können Zuschüsse zurückgefordert werden.
+* Säule 4 (Wartung) ist **streng zweckgebunden**.
+* Die Kommune darf das Geld **bedarfsgerecht auf ihre Schulen verteilen**. Verantwortlich für Beschaffung und Betrieb bleibt der Sachaufwandsträger.
+* Einzelne Schulen oder Personen haben **keinen Anspruch** auf bestimmte Geräte oder Ausstattung.
+* Ausgezahlt wird über das Landesamt für Schule, die erste Auszahlung laut Bayerischem Städtetag **ab Juli 2027**, berechnet nach den Schülerzahlen 2026/27.
+
 ### Was heißt das für dich?
 
-* Das Geld darf **zwischen den Säulen 1 bis 3 verschoben** und über mehrere Jahre **angespart** werden.
-* Die Schule hat **keinen Anspruch** gegenüber dem Sachaufwandsträger, wofür das Geld ausgegeben wird.
-* Erste Auszahlung laut Bayerischem Städtetag **ab Juli 2027**, berechnet nach den Schülerzahlen 2026/27.
-* Rechne dir aus, wie viel Geld für deine Schule kommt (Schülerzahl × Betrag), und geh mit konkreten Vorschlägen zum Sachaufwandsträger.
+* Rechne aus, wie viel Geld für deine Schule kommt (**Schülerzahl × Betrag**). Bei einer Grundschule mit 200 Kindern sind das z. B. rund 21.900 € pro Jahr für die Säulen 1 bis 3.
+* Weil die Schule keinen Anspruch hat, zählt dein **Gespräch mit dem Sachaufwandsträger** mehr denn je. Komm mit einer konkreten, priorisierten Liste.
+* Die verbindlichen Haushaltsverhandlungen der Kommunen laufen oft im **Frühjahr** (das Schulamt Altötting nennt Ende April / Anfang Mai). Melde deinen Bedarf rechtzeitig vorher an.
 
 ---
 
@@ -82,7 +94,7 @@ Zuschuss von **350 € pro Schülergerät** an die Eltern, an Mittelschulen in d
 * Gefördert werden u. a. Schulnetzwerke, WLAN, Server, Endgeräte und Lernplattformen. Antragsberechtigt sind die Schulträger, das Verfahren regeln die Länder.
 
 :::note Umsetzung in Bayern
-Eine eigene bayerische Richtlinie zum DigitalPakt 2.0 gibt es bisher nicht. Laut Fachberichten setzt Bayern die Mittel über den Vier-Säulen-Zuschuss um. Eine amtliche Bestätigung ist hier noch nicht verlinkt.
+Bayern hat keine eigene DigitalPakt-2.0-Richtlinie. Die Bundesmittel ergänzen den **Vier-Säulen-Zuschuss** (siehe oben). Für dich gibt es also nichts gesondert zu beantragen.
 :::
 
 [Pressemitteilung des Bundes vom 19.08.2026](https://www.bmbfsfj.bund.de/bmbfsfj/aktuelles/pressemitteilungen/digitalpakt-2-0-startet-am-1-september-293650)
@@ -119,4 +131,7 @@ Dränge beim Sachaufwandsträger darauf, dass bei Hardware-Beschaffungen (z. B. 
 * [KM: Vier-Säulen-Zuschuss](https://www.km.bayern.de/gestalten/digitalisierung/Digitale-Bildungsinfrastruktur-an-Schulen/vier-saeulen-zuschuss)
 * [Haushaltsgesetz 2026/2027, GVBl. 2026 S. 208](https://www.verkuendung-bayern.de/gvbl/2026-208/)
 * [Wolters Kluwer: IT-Förderung im BaySchFG (22.06.2026)](https://www.wolterskluwer.com/de-de/expert-insights/schulfinanzierung-bayern)
+* [KM-Meldung „Zwölf auf einen Streich“ (18.12.2025)](https://www.km.bayern.de/meldung/zwoelf-auf-einen-streich)
+* [Kommune21: Eine Schul-IT-Förderung statt zwölf (06.01.2026)](https://www.kommune21.de/k21-meldungen/eine-schul-it-foerderung-statt-zwoelf/)
+* [Staatliches Schulamt Altötting: Vier-Säulen-Programm, Stand 16.04.2026 (PDF)](http://schulamt.altoetting.lra-aoe.de/media/7279/2026_vnt_gs_4-saeulen-programm.pdf)
 * [Bayerischer Städtetag, Informationsbrief 10/2026 (PDF)](https://www.bay-staedtetag.de/fileadmin/Downloads/Infobriefe/2026/IB_10_2026.pdf)

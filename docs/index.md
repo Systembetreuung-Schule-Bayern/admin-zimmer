@@ -5,7 +5,7 @@ sidebar_label: "Startseite"
 description: "Admin-Zimmer: Praxiswissen für pädagogische Systembetreuer an Grund- und Mittelschulen in Bayern. Von einem Systembetreuer, für Systembetreuer."
 ---
 
-# Systembetreuung-Schule-Bayern.de
+# Admin-Zimmer
 ### Der digitale Werkzeugkasten für Bayerns Grund- und Mittelschulen.
 
 ### Von einem Systembetreuer. Für Systembetreuer. 
