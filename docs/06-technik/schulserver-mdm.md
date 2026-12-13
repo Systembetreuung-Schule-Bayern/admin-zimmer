@@ -1,7 +1,7 @@
 ---
 sidebar_position: 5
 sidebar_label: "Schulserver und MDM"
-description: "Schulserver, Cloud und Mobile Device Management (MDM) an Schulen nach VOTUM 2025."
+description: "Schulserver, Cloud und Mobile Device Management (MDM) an Schulen nach dem Votum."
 ---
 
 # Schulserver und MDM
@@ -27,4 +27,4 @@ Reine Hardware ohne Management-Software wird im Schulalltag schnell unbrauchbar.
 
 ---
 
-**Quelle:** [VOTUM 2025 (PDF)](https://mebis.bycs.de/assets/dsc/posts/c689622e-9b9e-48f4-8704-c5b6c770cfd2/votum-2025-pdf.pdf)
+**Quellen:** [VOTUM 2026 (PDF)](https://klickpunktschule.bycs.de/cdn/assets/dsc/posts/c689622e-9b9e-48f4-8704-c5b6c770cfd2/votum-2026.pdf), Kap. 2.5 (S. 20), 3.3 c (S. 27) · [VOTUM 2025 (PDF)](https://mebis.bycs.de/assets/dsc/posts/c689622e-9b9e-48f4-8704-c5b6c770cfd2/votum-2025-pdf.pdf)

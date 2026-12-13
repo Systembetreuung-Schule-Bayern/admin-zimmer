@@ -11,6 +11,7 @@ Die Ausgabe von Lehrerdienstgeräten landet oft bei der Systembetreuung. Das sol
 ---
 
 * Lehrergeräte sind **Lehr- und Arbeitsmittel**. Die Schule hat ein **Weisungsrecht**, kann also z. B. Software vorgeben oder das Gerät zurücksetzen.
+* Das Votum 2026 behandelt Lehrergeräte in Kapitel 5.6 (S. 46). Die Aussagen oben stammen aus dem Votum 2025 und sind gegen die neue Fassung noch nicht abgeglichen.
 * Die **Haftung** der Lehrkraft beschränkt sich in der Regel auf **Vorsatz oder grobe Fahrlässigkeit**. Pauschale Haftungsvereinbarungen sind laut Votum regelmäßig unzulässig.
 * Finanziert wurden die Geräte bisher über SchulMobE (1.000 € pro Gerät), ab 2027 über Säule 2 des [Vier-Säulen-Zuschusses](../03-finanzierung/foerderprogramme.md).
 

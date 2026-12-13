@@ -16,7 +16,7 @@ Ab 2027 ersetzt der **Vier-Säulen-Zuschuss** die bisherigen Einzelprogramme wie
 
 ## 1. Der Vier-Säulen-Zuschuss (ab 2027)
 
-**Rechtsgrundlage:** Art. 5 BaySchFG, geändert mit dem Haushaltsgesetz 2026/2027. Gilt ab **01.01.2027**.
+**Rechtsgrundlage:** Art. 5 Abs. 3 und 4 BaySchFG, eingefügt durch Art. 18 des Haushaltsgesetzes 2026/2027 vom 8. Mai 2026 (GVBl. 2026 S. 208). Gilt ab **01.01.2027**.
 
 Der Sachaufwandsträger erhält jedes Jahr eine **feste Pauschale pro Schüler**. Es gibt **keinen Förderantrag und keinen Verwendungsnachweis**. Das Geld ist zweckgebunden für die digitale Infrastruktur der Schulen.
 
@@ -36,8 +36,8 @@ Der Sachaufwandsträger erhält jedes Jahr eine **feste Pauschale pro Schüler**
 
 Die Beträge werden jährlich an den Verbraucherpreisindex angepasst. Säule 4 wird getrennt nach den tatsächlichen Kosten bemessen.
 
-:::warning Noch zu prüfen
-Die Beträge stammen aus der Fachveröffentlichung von Wolters Kluwer, die den Gesetzestext zitiert. Der amtliche Gesetzestext ist hier noch nicht gegengeprüft. Unklar ist auch, ob es Basis- oder bereits angepasste Werte für 2027 sind.
+:::note Stand
+Beträge laut Art. 5 Abs. 3 BaySchFG in der Fassung des Haushaltsgesetzes 2026/2027. Weil sie jährlich angepasst werden, können die tatsächlich ausgezahlten Beträge 2027 abweichen.
 :::
 
 ### Was heißt das für dich?
@@ -81,8 +81,8 @@ Zuschuss von **350 € pro Schülergerät** an die Eltern, an Mittelschulen in d
 * Volumen: **5 Mrd. €**, je zur Hälfte von Bund und Ländern.
 * Gefördert werden u. a. Schulnetzwerke, WLAN, Server, Endgeräte und Lernplattformen. Antragsberechtigt sind die Schulträger, das Verfahren regeln die Länder.
 
-:::note Offen
-Wie Bayern die Mittel umsetzt (eigenes Programm oder über den Vier-Säulen-Zuschuss), ist hier noch nicht belegt.
+:::note Umsetzung in Bayern
+Eine eigene bayerische Richtlinie zum DigitalPakt 2.0 gibt es bisher nicht. Laut Fachberichten setzt Bayern die Mittel über den Vier-Säulen-Zuschuss um. Eine amtliche Bestätigung ist hier noch nicht verlinkt.
 :::
 
 [Pressemitteilung des Bundes vom 19.08.2026](https://www.bmbfsfj.bund.de/bmbfsfj/aktuelles/pressemitteilungen/digitalpakt-2-0-startet-am-1-september-293650)
@@ -117,5 +117,6 @@ Dränge beim Sachaufwandsträger darauf, dass bei Hardware-Beschaffungen (z. B. 
 
 **Quellen:**
 * [KM: Vier-Säulen-Zuschuss](https://www.km.bayern.de/gestalten/digitalisierung/Digitale-Bildungsinfrastruktur-an-Schulen/vier-saeulen-zuschuss)
+* [Haushaltsgesetz 2026/2027, GVBl. 2026 S. 208](https://www.verkuendung-bayern.de/gvbl/2026-208/)
 * [Wolters Kluwer: IT-Förderung im BaySchFG (22.06.2026)](https://www.wolterskluwer.com/de-de/expert-insights/schulfinanzierung-bayern)
 * [Bayerischer Städtetag, Informationsbrief 10/2026 (PDF)](https://www.bay-staedtetag.de/fileadmin/Downloads/Infobriefe/2026/IB_10_2026.pdf)

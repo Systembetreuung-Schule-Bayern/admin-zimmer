@@ -1,7 +1,7 @@
 ---
 sidebar_position: 4
 sidebar_label: "WLAN"
-description: "WLAN an Schulen nach VOTUM 2025: Access Point pro Raum, Verschlüsselung, Gäste-WLAN."
+description: "WLAN an Schulen nach dem Votum: Access Point pro Raum, Verschlüsselung, Gäste-WLAN."
 ---
 
 # WLAN
@@ -11,7 +11,7 @@ description: "WLAN an Schulen nach VOTUM 2025: Access Point pro Raum, Verschlüs
 ## Was das Votum empfiehlt
 
 * **Mindestens ein kabelgebundener Access Point pro Unterrichtsraum.**
-* Für Gäste- oder Unterrichts-WLAN ohne persönliche Anmeldung reicht **WPA2/WPA3 mit Schlüssel (Pre-Shared Key)**. Der Schlüssel sollte **regelmäßig geändert** werden (S. 9).
+* Für Gäste- oder Unterrichts-WLAN ohne persönliche Anmeldung reicht **WPA2/WPA3 mit Schlüssel (Pre-Shared Key)**. Der Schlüssel sollte **regelmäßig geändert** werden, z. B. zum Schuljahreswechsel (S. 10).
 * Neuere Standards (**Wi-Fi 6/6E oder Wi-Fi 7**) können einen früheren Austausch der Access Points rechtfertigen.
 
 ## Praxis
@@ -21,4 +21,4 @@ description: "WLAN an Schulen nach VOTUM 2025: Access Point pro Raum, Verschlüs
 
 ---
 
-**Quelle:** [VOTUM 2025 (PDF)](https://mebis.bycs.de/assets/dsc/posts/c689622e-9b9e-48f4-8704-c5b6c770cfd2/votum-2025-pdf.pdf), Kapitel 1 und 7b
+**Quelle:** [VOTUM 2026 (PDF)](https://klickpunktschule.bycs.de/cdn/assets/dsc/posts/c689622e-9b9e-48f4-8704-c5b6c770cfd2/votum-2026.pdf), Kap. 1.3 f (S. 10), 4.1 a (S. 35) und 7.4

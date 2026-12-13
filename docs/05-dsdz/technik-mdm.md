@@ -21,8 +21,8 @@ Ein einheitliches Gerät (z. B. ein bestimmtes Tablet-Modell) macht dir das Lebe
 ## MDM für private Schülergeräte
 
 * Die Einbindung in ein schulisches **MDM** kann als Mindestkriterium festgelegt werden. Dann dürfen auch private Schülergeräte darüber verwaltet werden.
-* Laut Votum dürfen schülereigene Geräte nur nach **vorheriger informierter Einwilligung** eingebunden werden.
-* Ein MDM hat **keinen Zugriff auf lokal gespeicherte private Daten**. Das ist eine häufige Sorge von Eltern.
+* Laut Votum dürfen schülereigene Geräte nur nach **vorheriger informierter Einwilligung** eingebunden werden (Votum 2026, Kap. 3.3 c).
+* Laut Votum 2025 hat ein MDM **keinen Zugriff auf lokal gespeicherte private Daten**. Das ist eine häufige Sorge von Eltern.
 * MDM-Lizenzen und die Einrichtung sind Sache des **Sachaufwandsträgers** (Säule 4 des [Vier-Säulen-Zuschusses](../03-finanzierung/foerderprogramme.md)).
 
 ---
@@ -30,4 +30,5 @@ Ein einheitliches Gerät (z. B. ein bestimmtes Tablet-Modell) macht dir das Lebe
 **Quellen:**
 * [KM: Digitale Schule der Zukunft – Allgemeines](https://www.km.bayern.de/digitale-schule-der-zukunft/allgemein)
 * [KM: Rechtliche Fragen zu Schülergeräten](https://www.km.bayern.de/digitale-schule-der-zukunft/schulleitungen-steuerungsgruppen/rechtliche-fragen-zu-schuelergeraeten)
+* [VOTUM 2026 (PDF)](https://klickpunktschule.bycs.de/cdn/assets/dsc/posts/c689622e-9b9e-48f4-8704-c5b6c770cfd2/votum-2026.pdf), Kap. 3.3 c
 * [VOTUM 2025 (PDF)](https://mebis.bycs.de/assets/dsc/posts/c689622e-9b9e-48f4-8704-c5b6c770cfd2/votum-2025-pdf.pdf), S. 23–24, 31
