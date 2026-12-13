@@ -53,6 +53,8 @@ Nutze die [Starthilfe-Seite](./01-einstieg/erste-schritte.md) für eine erste Or
 | [ByCS](./07-bycs/ueberblick.md) | Wie lege ich Konten an? Wo bekomme ich Hilfe? |
 | [Software](./08-software/dienstliche-werkzeuge.md) | Darf ich das benutzen? |
 | [Fortbildung und Beratung](./09-fortbildung/schulnetz.md) | Wo lerne ich das? Wer hilft mir? |
-| [Vorlagen](./10-vorlagen/uebergabe.md) | Gibt es eine Checkliste? |
+| [Vorlagen](./10-vorlagen/uebergabe.md) | Gibt es eine Checkliste oder Vorlage? |
+
+Keine Zeit zum Suchen? Die [häufigsten Fragen](./faq.md) sind kurz beantwortet.
 
 Jede Seite nennt ihre **Quellen**. Wo etwas noch nicht sicher belegt ist, steht ein Hinweis dabei.
