@@ -1,0 +1,45 @@
+---
+sidebar_position: 1
+sidebar_label: "Was ist erlaubt?"
+description: "Welche digitalen Werkzeuge Lehrkräfte in Bayern dienstlich nutzen dürfen: Regeln für E-Mail, Messenger, Cloud und Videokonferenz."
+---
+
+# Dienstliche Werkzeuge: Was ist erlaubt?
+
+Die häufigste Frage im Kollegium: „Darf ich das benutzen?“ Das Kultusministerium hat dazu Mindestanforderungen für **Groupware (E-Mail, Kalender), Messenger, Cloud-Speicher und Videokonferenz** veröffentlicht.
+
+---
+
+## Wer entscheidet?
+
+Die **Schule** (also die Schulleitung) entscheidet im gesetzlichen Rahmen, welche Daten mit welchem Werkzeug verarbeitet werden. Dazu gehört, die Muster-Verarbeitungsbeschreibungen des KM zu ergänzen und ins Verarbeitungsverzeichnis aufzunehmen. Als Systembetreuer berätst du dabei, die Entscheidung trifft die Schulleitung.
+
+---
+
+## Schutzbedarf: normal oder hoch?
+
+| Normal | Hoch |
+| :--- | :--- |
+| Mitteilungen, Unterrichtsmaterial, Einzelnoten, Fehlzeiten ohne Gesundheitsbezug | Krankmeldungen, familiärer Hintergrund, Ordnungsmaßnahmen, Notenlisten |
+
+---
+
+## Die wichtigsten Regeln
+
+* **E-Mail:** Keine automatische Weiterleitung an private Postfächer. Starke Anmeldung (z. B. Zwei-Faktor).
+* **Messenger:** Ende-zu-Ende-Verschlüsselung ist Pflicht. Gruppennamen ohne Schülernamen oder sensible Inhalte. App mit PIN schützen.
+* **Cloud:** Verwaltung und Pädagogik trennen. Freigabelinks befristen und mit Passwort schützen.
+* **Videokonferenz:** Neuer Raum pro Sitzung, Warteraum oder persönliche Links. Für Inhalte mit hohem Schutzbedarf nur die vom Freistaat bereitgestellten Werkzeuge.
+
+---
+
+## Was erfüllt die Anforderungen?
+
+Laut KM:
+* **ByCS-Messenger** und **ByCS Drive** (pädagogischer Bereich)
+* die **zentrale Videokonferenz** des Freistaats, auch für hohen Schutzbedarf
+* **Microsoft 365** nur nach Härtung, siehe [Microsoft 365](./microsoft-365.md)
+
+---
+
+**Quelle:** [KM: Dienstliche Verwendung digitaler Werkzeuge](https://www.km.bayern.de/gestalten/digitalisierung/datensicherheit/dienstliche-verwendung-digitaler-werkzeuge) (Stand der Seite: 25.09.2026)

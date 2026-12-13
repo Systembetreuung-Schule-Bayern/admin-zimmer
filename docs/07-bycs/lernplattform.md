@@ -1,0 +1,25 @@
+---
+sidebar_position: 3
+sidebar_label: "Lernplattform"
+description: "Die ByCS-Lernplattform (früher mebis) an Grund- und Mittelschulen: Aufgaben für die Systembetreuung."
+---
+
+# ByCS-Lernplattform
+
+Die Lernplattform (früher „mebis Lernplattform“) ist der Kursraum der ByCS. Lehrkräfte legen Kurse an, stellen Material bereit und sammeln Aufgaben ein.
+
+---
+
+## Was du als Systembetreuer damit zu tun hast
+
+* **Kursbereiche** zum Schuljahresende aufräumen und für das neue Jahr anlegen
+* Kolleginnen und Kollegen beim Einstieg unterstützen oder auf Fortbildungen verweisen
+* Seit 2026/27: Die **KI-Funktionen** (Chatbot, Textwerkzeuge) steuert jede Lehrkraft für ihren Kurs selbst. Kläre im Kollegium, wie ihr damit umgeht.
+
+:::info Selbstlernkurs für Lehrkräfte
+Seit 06.08.2026 gibt es einen Selbstlernkurs für Lehrkräfte: [bycs.link/Administration-Lehrkraefte](https://bycs.link/Administration-Lehrkraefte)
+:::
+
+---
+
+**Quelle:** [ISB: Kontaktbrief ByCS IT-Service-Management, Juli 2026 (PDF)](https://www.bycs.de/medien/administration/kontaktbrief_bycs_it-service-management_juli_2026.pdf)

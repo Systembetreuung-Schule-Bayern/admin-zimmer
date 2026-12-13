@@ -1,7 +1,8 @@
 ---
 slug: /
 sidebar_position: 0
-sidebar_label: "🏠 Startseite"
+sidebar_label: "Startseite"
+description: "Admin-Zimmer: Praxiswissen für pädagogische Systembetreuer an Grund- und Mittelschulen in Bayern. Von einem Systembetreuer, für Systembetreuer."
 ---
 
 # Systembetreuung-Schule-Bayern.de
@@ -35,4 +36,23 @@ Du bist selbst Systembetreuer und möchtest Inhalte ergänzen, hast Beanstandung
 ## Erste Orientierung
 
 Du bist ganz neu im Amt?
-Nutze die [Starthilfe- Seite](./1-recht-orga/1-1start.md) für eine erste Orientierung und deine ersten Schritte!
+Nutze die [Starthilfe-Seite](./01-einstieg/erste-schritte.md) für eine erste Orientierung und deine ersten Schritte!
+
+---
+
+## Was findest du hier?
+
+| Bereich | Typische Frage |
+| :--- | :--- |
+| [Einstieg](./01-einstieg/erste-schritte.md) | Ich bin neu im Amt. Was mache ich zuerst? |
+| [Rolle und Recht](./02-rolle-recht/aufgaben-dienstordnung.md) | Was muss ich machen, was nicht? Wie viele Anrechnungsstunden gibt es? |
+| [Finanzierung](./03-finanzierung/foerderprogramme.md) | Woher kommt das Geld? Was ändert sich 2027? |
+| [Organisation](./04-organisation/ticketsystem.md) | Wie behalte ich den Überblick? |
+| [DSDZ](./05-dsdz/grundlagen.md) | Was kommt bei der 1:1-Ausstattung auf mich zu? |
+| [Technik](./06-technik/votum.md) | Wie soll Schul-IT aussehen? |
+| [ByCS](./07-bycs/ueberblick.md) | Wie lege ich Konten an? Wo bekomme ich Hilfe? |
+| [Software](./08-software/dienstliche-werkzeuge.md) | Darf ich das benutzen? |
+| [Fortbildung und Beratung](./09-fortbildung/schulnetz.md) | Wo lerne ich das? Wer hilft mir? |
+| [Vorlagen](./10-vorlagen/uebergabe.md) | Gibt es eine Checkliste? |
+
+Jede Seite nennt ihre **Quellen**. Wo etwas noch nicht sicher belegt ist, steht ein Hinweis dabei.

@@ -1,0 +1,49 @@
+---
+sidebar_position: 1
+sidebar_label: "Überblick und Support"
+description: "Die Dienste der BayernCloud Schule (ByCS) im Überblick und wo ByCS-Admins Hilfe bekommen."
+---
+
+# BayernCloud Schule (ByCS): Überblick
+
+Die ByCS ist die zentrale Plattform des Freistaats für alle Schulen. Alle Nutzer (Lehrkräfte, Schüler, Schulleitung, je nach Dienst auch Eltern) melden sich mit **einer Kennung** an und kommen per Single Sign-on in alle Dienste.
+
+---
+
+## Die Dienste
+
+| Dienst | Wofür? |
+| :--- | :--- |
+| **Lernplattform** (früher „mebis Lernplattform“) | Kurse, Aufgaben, Materialien |
+| **Board** | Digitale Tafel |
+| **Drive** (mit integriertem Office) | Dateiablage und gemeinsames Bearbeiten |
+| **Messenger** | Dienstliche Kommunikation, Ende-zu-Ende-verschlüsselt |
+| **Videokonferenz (ViKo)** | Unterricht, Konferenzen, Elterngespräche |
+| **Dienst-E-Mail** | Dienstliches Postfach für Lehrkräfte |
+| **Mediathek, teachSHARE, Tube** | Medien und Unterrichtsmaterial |
+| **Kurzlinks** | QR-Codes und kurze URLs |
+
+Dazu kommen Anbindungen, z. B. an **FIBS** (Fortbildungen) und **VIDIS** (Zugang zu externen Angeboten wie digitalen Schulbüchern).
+
+Neu zum Schuljahr 2026/27 sind u. a. eine Desktop-App für ViKo, KI-Funktionen in der Lernplattform (pro Kurs durch die Lehrkraft steuerbar) und klickpunkt.schule als Nachfolger des mebis Magazins.
+
+---
+
+## Hilfe für ByCS-Admins
+
+* **E-Mail-Support:** support@bycs.de. Schreibe **„ByCS-Administration“** in den Betreff, dann wird die Anfrage bevorzugt bearbeitet.
+* **Telefon nur für ByCS-Admins:** 089 660677071 (für dringende Fragen zur Nutzerdatenpflege)
+* **Anleitungen:** Bereich „ByCS-Admins“ auf [bycs.de](https://www.bycs.de)
+* **Selbstlernkurs für ByCS-Admins:** [bycs.link/Zertifikatskurs-neu](https://bycs.link/Zertifikatskurs-neu)
+* **Online-Sprechstunde der ALP:** täglich, Anmeldung über FIBS: [bycs.link/Admin-Sprechstunde](https://bycs.link/Admin-Sprechstunde)
+* **Austausch:** schule.digital-Community
+
+:::note Stand
+Angaben laut Kontaktbrief des ISB vom 20.07.2026. Telefonnummern und Links ändern sich gelegentlich. Prüfe im Zweifel auf bycs.de.
+:::
+
+---
+
+**Quellen:**
+* [KM: BayernCloud Schule](https://www.km.bayern.de/gestalten/digitalisierung/Digitale-Bildungsinfrastruktur-an-Schulen/bayerncloud-schule)
+* [ISB: Kontaktbrief ByCS IT-Service-Management, Juli 2026 (PDF)](https://www.bycs.de/medien/administration/kontaktbrief_bycs_it-service-management_juli_2026.pdf)

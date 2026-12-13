@@ -1,0 +1,35 @@
+---
+sidebar_position: 2
+sidebar_label: "Microsoft 365"
+description: "Microsoft 365 an bayerischen Grund- und Mittelschulen: Härtung, Lizenzen und was die Systembetreuung beachten muss."
+---
+
+# Microsoft 365
+
+Viele Schulen nutzen Microsoft 365, meist über eine Lizenz des Sachaufwandsträgers. Das ist möglich, aber **nicht ohne Weiteres**.
+
+---
+
+## Was das KM verlangt
+
+* Microsoft 365 darf nur **nach Härtung** gemäß dem Leitfaden des Kultusministeriums eingesetzt werden. Den Leitfaden bekommst du über das KM bzw. deinen Sachaufwandsträger.
+* **A3-Lizenzen** werden gegenüber A1 bevorzugt, weil sie mehr Einstellungen für Sicherheit und Datenschutz bieten.
+* Die allgemeinen Regeln für dienstliche Werkzeuge gelten auch hier, siehe [Was ist erlaubt?](./dienstliche-werkzeuge.md).
+
+:::info Kein Landesvertrag
+Ein geplanter Rahmenvertrag des Freistaats mit Microsoft für die **Landesverwaltung** wurde im Juni 2026 gestoppt. Für Schulen ändert das nach aktuellem Stand nichts direkt: Die Lizenz kommt weiterhin vom Sachaufwandsträger.
+:::
+
+---
+
+## Praxis
+
+* Kläre mit dem Sachaufwandsträger, **wer** den Tenant administriert und **wer** die Härtung umsetzt. Das ist technische Administration und damit nicht deine Aufgabe.
+* Deine Rolle: Konten und Gruppen pflegen, Kollegium einweisen, Probleme sammeln und weitergeben.
+* Für viele Zwecke gibt es kostenfreie Alternativen in der [ByCS](../07-bycs/ueberblick.md).
+
+---
+
+**Quellen:**
+* [KM: Dienstliche Verwendung digitaler Werkzeuge](https://www.km.bayern.de/gestalten/digitalisierung/datensicherheit/dienstliche-verwendung-digitaler-werkzeuge)
+* [it-daily: Bayern – Microsoft-365-Deal geplatzt (03.06.2026)](https://www.it-daily.net/shortnews/bayern-microsoft-365-deal-geplatzt)
