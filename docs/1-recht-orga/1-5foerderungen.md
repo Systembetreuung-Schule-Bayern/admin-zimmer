@@ -27,9 +27,11 @@ Dieses Geld darf flexibel und bedarfsorientiert für folgende Bereiche eingesetz
 ---
 
 ### 2. SchulMobE Bayern (Sonderbudget Mobile Endgeräte)
-Das Sonderprogramm **SchulMobE** (Sonderbudget für mobile Endgeräte) unterstützt den Ausbau von schuleigenen Gerätepools sowie Lehrerdienstgeräten. Es ist in zwei Bereiche aufgeteilt, die flexibel kombiniert werden dürfen:
-* **Säule A:** Für den Ausbau und die Pflege von schuleigenen Leihgeräte-Pools (z. B. Tablets oder Notebooks für Schüler).
-* **Säule B:** Für die Beschaffung von mobilen Endgeräten zur dienstlichen Nutzung durch Lehrkräfte.
+Die **Richtlinie zur Beschaffung schulischer mobiler Endgeräte (SchulMobE)** vom 15. Dezember 2025 (BayMBl. 2026 Nr. 8) fördert die Sachaufwandsträger bei der Beschaffung von:
+* **Leihgeräten** für Schülerinnen und Schüler (Festbetrag: Vielfaches von 350 € pro Gerät)
+* **Lehrergeräten** zur dienstlichen Nutzung (Festbetrag: Vielfaches von 1.000 € pro Gerät)
+
+Bewilligungszeitraum bis 31.12.2026, Antragsfrist 31.03.2027 (Stand: BayMBl. 2026 Nr. 8).
  [Zur amtlichen Veröffentlichung und genaueren Infos geht es hier.](https://www.verkuendung-bayern.de/baymbl/2026-8/)
 
 
@@ -40,7 +42,7 @@ Dieses Budget ist speziell für den pädagogischen Alltag gedacht. Damit unterst
 
 :::info Gut zu wissen
 Die Schulträger beantragen die Fördermittel zentral, damit du an der Schule moderne Lizenzen direkt über Schulplattformen oder Schulbuchverlage beziehen und im Unterricht einsetzen kannst. 
-Für Grundschulen gibt es derzeit pro Schüler und Jahr 4,67€, für Mittelschulen pro Schüler und Jahr 10,38€.
+Für Grundschulen gibt es pro Schüler und Jahr 4,67 €, für Mittelschulen pro Schüler und Jahr 10,38 € (Förderjahre 2024 bis 2026). Die Antragsfrist für 2026 endete am 31.10.2026. Ab 2027 soll das Budget laut KM in eine Säule des Vier-Säulen-Zuschusses übergehen.
 :::
  [Genauere Infos auf der Seite des KM gibt es hier.](https://www.km.bayern.de/gestalten/foerderprogramme/medien-und-ki-budget)
  [Die entsprechende Förderrichtlinie findest du hier.](https://www.gesetze-bayern.de/Content/Document/BayVV_2230_1_3_K_14633)
@@ -52,8 +54,8 @@ Für Grundschulen gibt es derzeit pro Schüler und Jahr 4,67€, für Mittelschu
 Das ist die bayernweite Initiative zur **1:1-Ausstattung** in bestimmten Jahrgangsstufen (vor allem ab der 7. Klasse an Mittelschulen). 
 * **Das Prinzip:** Eltern kaufen oder leasen ein Tablet (meist iPads) für ihr Kind und erhalten vom Freistaat einen **Zuschuss von bis zu 350 Euro**. 
 * **Deine Rolle:** Als Systembetreuung koordinierst du hierbei meist die technische Einbindung dieser privaten Geräte in das schuleigene MDM (Mobile Device Management) sowie die schulspezifische Nutzungsordnung.
-:::Achtung
-Da dich dieses Thema als pädagogischer Systembetreuer deutlich intensiver beschäftigen wird, behandeln wir es in einem extra Menüpunkt deutlich genauer. [Hier findest du mehr](/docs/2-dsdz/2-1first-infos.md)
+:::warning Achtung
+Da dich dieses Thema als pädagogischer Systembetreuer deutlich intensiver beschäftigen wird, behandeln wir es in einem extra Menüpunkt deutlich genauer. [Hier findest du mehr](../2-dsdz/2-1first-infos.md)
 :::
 
 

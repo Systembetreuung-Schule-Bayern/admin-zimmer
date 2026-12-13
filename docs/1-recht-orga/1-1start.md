@@ -50,7 +50,7 @@ In der Regel wirst du das Amt von der Schulleitung erhalten haben, sie weiß als
 * Wie viele Anrechnungsstunden können dir gewährt werden? Tipp: Rechne zunächst mit einer Anrechnungsstunde pro Woche. Ggf. kannst du bei derzeit vielen Problemen mit der IT auch gleich auf 2 Stunden pro Woche verhandeln. Mit mehr solltest du vorerst nicht rechnen. Was aber nicht heißt, dass das nicht möglich wäre. Auch 3 Anrechnungsstunden sind bei einem hohen Arbeitsaufwand durchaus gerechtfertigt und möglich. Verkaufe dich nicht unter Wert!
 
 ### Schritt 4: Aufgaben und Dienstordnung
-Dieser Punkt ist auf der [nächsten Seite](./1-recht-orga/1-2aufgaben-dienstordnung.md) ausführlicher beschrieben. Mache dich mit den Vorschriften und Aufgaben vertraut!
+Dieser Punkt ist auf der [nächsten Seite](./1-2aufgaben-dienstordnung.md) ausführlicher beschrieben. Mache dich mit den Vorschriften und Aufgaben vertraut!
 
 ### Schritt 5: Implementiere ein Ticketsystem
-Ein Ticketsystem wird dir die Arbeit kurz-, mittel- und langfristig enorm vereinfachen. Auch hierfür gibt es eine [extra Seite](./1-recht-orga/1-3meldungen-dokumentation.md).
+Ein Ticketsystem wird dir die Arbeit kurz-, mittel- und langfristig enorm vereinfachen. Auch hierfür gibt es eine [extra Seite](./1-3meldungen-dokumentationen.md).
