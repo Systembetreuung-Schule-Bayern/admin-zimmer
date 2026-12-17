@@ -6,7 +6,9 @@ export default function StartHero() {
   return (
     <header className={styles.hero}>
       <p className={styles.kicker}>Pädagogische Systembetreuung an Grund- und Mittelschulen in Bayern</p>
-      <h1 className={styles.title}>Admin-Zimmer</h1>
+      <h1 className={styles.title}>
+        Admin-Zimmer<span className={styles.cursor} aria-hidden="true" />
+      </h1>
       <p className={styles.lead}>
         Der digitale Werkzeugkasten für Bayerns Grund- und Mittelschulen.
         Von einem Systembetreuer. Für Systembetreuer.

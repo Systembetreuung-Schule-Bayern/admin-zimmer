@@ -1,29 +1,30 @@
 /*
  * Gestaltung Admin-Zimmer
- * Ruhige, technische Optik: kühles Grau-Blau, ein Akzent (Petrol / Cyan), IBM Plex.
+ * Angelehnt an aitmpl.com (Terminal-Optik, Farben dort aus docs/css/styles.css),
+ * aber ruhiger: Überschriften und Navigation in IBM Plex Mono, Fließtext in IBM Plex Sans.
  * Alle Farben stehen hier als Variablen, getrennt für Hell- und Dunkelmodus.
  */
 
 :root {
   /* Grundfarben hell */
-  --az-bg: #f5f7f9;
-  --az-surface: #ffffff;
-  --az-ink: #18222f;
-  --az-body: #2f3a48;
-  --az-muted: #5c6878;
-  --az-line: #dfe4ea;
-  --az-hover: #edf2f5;
-  --az-grid-dot: #c6d3dc;
-  --az-accent-soft: #e4f0f3;
+  --az-bg: #ffffff;
+  --az-surface: #f6f8fa;
+  --az-ink: #1f2328;
+  --az-body: #2f363d;
+  --az-muted: #59636e;
+  --az-line: #d0d7de;
+  --az-hover: #eff2f5;
+  --az-grid-dot: #d0d7de;
+  --az-accent-soft: #fbeee9;
 
-  /* Akzent Petrol */
-  --ifm-color-primary: #1d6f86;
-  --ifm-color-primary-dark: #1a6479;
-  --ifm-color-primary-darker: #195e72;
-  --ifm-color-primary-darkest: #144d5e;
-  --ifm-color-primary-light: #207a93;
-  --ifm-color-primary-lighter: #22809a;
-  --ifm-color-primary-lightest: #2791ae;
+  /* Akzent Terrakotta (dunkler als im Dunkelmodus, damit der Kontrast reicht) */
+  --ifm-color-primary: #b4532f;
+  --ifm-color-primary-dark: #a24b2a;
+  --ifm-color-primary-darker: #994728;
+  --ifm-color-primary-darkest: #7e3a21;
+  --ifm-color-primary-light: #c65b34;
+  --ifm-color-primary-lighter: #cb623c;
+  --ifm-color-primary-lightest: #d27857;
 
   --ifm-background-color: var(--az-bg);
   --ifm-background-surface-color: var(--az-surface);
@@ -38,14 +39,14 @@
 
   /* Schrift */
   --ifm-font-family-base: 'IBM Plex Sans', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
-  --ifm-heading-font-family: var(--ifm-font-family-base);
+  --ifm-heading-font-family: 'IBM Plex Mono', ui-monospace, 'SFMono-Regular', Consolas, monospace;
   --ifm-font-family-monospace: 'IBM Plex Mono', ui-monospace, 'SFMono-Regular', Consolas, monospace;
   --ifm-font-size-base: 106.25%; /* 17px */
   --ifm-line-height-base: 1.68;
   --ifm-heading-font-weight: 600;
-  --ifm-h1-font-size: 2.25rem;
-  --ifm-h2-font-size: 1.5rem;
-  --ifm-h3-font-size: 1.2rem;
+  --ifm-h1-font-size: 2.1rem;
+  --ifm-h2-font-size: 1.4rem;
+  --ifm-h3-font-size: 1.15rem;
   --ifm-h4-font-size: 1.05rem;
   --ifm-font-weight-bold: 600;
   --ifm-code-font-size: 90%;
@@ -54,7 +55,7 @@
 
   /* Elemente */
   --ifm-navbar-height: 3.75rem;
-  --ifm-navbar-background-color: rgba(245, 247, 249, 0.85);
+  --ifm-navbar-background-color: rgba(255, 255, 255, 0.85);
   --ifm-navbar-shadow: none;
   --ifm-navbar-link-color: var(--az-body);
   --ifm-global-radius: 8px;
@@ -65,30 +66,31 @@
   --ifm-menu-color-background-active: var(--az-accent-soft);
   --ifm-menu-color-background-hover: var(--az-hover);
   --ifm-footer-background-color: var(--az-surface);
-  --docusaurus-highlighted-code-line-bg: rgba(29, 111, 134, 0.1);
+  --docusaurus-highlighted-code-line-bg: rgba(180, 83, 47, 0.1);
+  --az-font-mono: 'IBM Plex Mono', ui-monospace, 'SFMono-Regular', Consolas, monospace;
   --doc-sidebar-width: 290px !important;
 }
 
 html[data-theme='dark'] {
-  /* Grundfarben dunkel: tiefes Schiefer-Blau statt Schwarz */
-  --az-bg: #0f1620;
-  --az-surface: #141d29;
-  --az-ink: #e6ebf1;
-  --az-body: #c4ced9;
-  --az-muted: #8e9cae;
-  --az-line: #243142;
-  --az-hover: #1b2634;
-  --az-grid-dot: #2c3c50;
-  --az-accent-soft: #17303a;
+  /* Grundfarben dunkel (wie aitmpl.com) */
+  --az-bg: #0d1117;
+  --az-surface: #161b22;
+  --az-ink: #e6edf3;
+  --az-body: #c9d1d9;
+  --az-muted: #7d8590;
+  --az-line: #30363d;
+  --az-hover: #1c2128;
+  --az-grid-dot: #30363d;
+  --az-accent-soft: #2a1d19;
 
-  /* Akzent Cyan, gedämpft */
-  --ifm-color-primary: #6cc3d5;
-  --ifm-color-primary-dark: #52b8cd;
-  --ifm-color-primary-darker: #45b2c9;
-  --ifm-color-primary-darkest: #3299ae;
-  --ifm-color-primary-light: #86cedd;
-  --ifm-color-primary-lighter: #93d3e1;
-  --ifm-color-primary-lightest: #b9e3ec;
+  /* Akzent Terrakotta wie aitmpl.com */
+  --ifm-color-primary: #d57455;
+  --ifm-color-primary-dark: #d06343;
+  --ifm-color-primary-darker: #cd5a38;
+  --ifm-color-primary-darkest: #ad482a;
+  --ifm-color-primary-light: #da8567;
+  --ifm-color-primary-lighter: #dd8e72;
+  --ifm-color-primary-lightest: #e4a894;
 
   --ifm-background-color: var(--az-bg);
   --ifm-background-surface-color: var(--az-surface);
@@ -104,9 +106,9 @@ html[data-theme='dark'] {
   --ifm-menu-color-background-hover: var(--az-hover);
   --ifm-footer-background-color: var(--az-surface);
   --ifm-navbar-link-color: var(--az-body);
-  --ifm-navbar-background-color: rgba(15, 22, 32, 0.82);
-  --ifm-code-background: #1b2634;
-  --docusaurus-highlighted-code-line-bg: rgba(108, 195, 213, 0.12);
+  --ifm-navbar-background-color: rgba(22, 27, 34, 0.88);
+  --ifm-code-background: #1c2128;
+  --docusaurus-highlighted-code-line-bg: rgba(213, 116, 85, 0.14);
 }
 
 /* ---------- Grundlayout ---------- */
@@ -145,6 +147,7 @@ body {
 }
 
 .navbar__title {
+  font-family: var(--az-font-mono);
   font-weight: 600;
   letter-spacing: -0.01em;
   color: var(--az-ink);
@@ -208,13 +211,19 @@ body {
 
 .markdown h1:first-child {
   margin-bottom: 1.25rem;
-  letter-spacing: -0.02em;
+  letter-spacing: -0.03em;
   line-height: 1.15;
 }
 
 .markdown h2 {
   margin-top: 2.75rem;
-  letter-spacing: -0.01em;
+  letter-spacing: -0.02em;
+}
+
+.markdown h2,
+.markdown h3,
+.markdown h4 {
+  font-weight: 500;
 }
 
 .markdown h3 {
@@ -401,6 +410,8 @@ a.card:hover {
 /* ---------- Schaltflächen ---------- */
 
 .button {
+  font-family: var(--az-font-mono);
+  font-size: 0.9rem;
   font-weight: 500;
   padding: 0.6rem 1.15rem;
   transition: background-color 120ms ease, border-color 120ms ease;
@@ -411,7 +422,7 @@ a.card:hover {
 }
 
 [data-theme='dark'] .button--primary {
-  color: #0f1620;
+  color: #0d1117;
 }
 
 .button.button--secondary {
@@ -437,6 +448,7 @@ a.card:hover {
 }
 
 .footer__title {
+  font-family: var(--az-font-mono);
   color: var(--az-ink);
   font-size: 0.9rem;
   font-weight: 600;
