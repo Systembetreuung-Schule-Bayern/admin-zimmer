@@ -10,11 +10,11 @@ Die Lernplattform (früher „mebis Lernplattform“) ist der Kursraum der ByCS.
 
 ---
 
-## Was du als Systembetreuer damit zu tun hast
+## Aufgaben der Systembetreuung
 
 * **Kursbereiche** zum Schuljahresende aufräumen und für das neue Jahr anlegen
 * Kolleginnen und Kollegen beim Einstieg unterstützen oder auf Fortbildungen verweisen
-* Seit 2026/27: Die **KI-Funktionen** (Chatbot, Textwerkzeuge) steuert jede Lehrkraft für ihren Kurs selbst. Kläre im Kollegium, wie ihr damit umgeht.
+* Seit 2026/27: Die **KI-Funktionen** (Chatbot, Textwerkzeuge) steuert jede Lehrkraft für ihren Kurs selbst. Der Umgang damit sollte im Kollegium abgestimmt werden.
 
 :::info Selbstlernkurs für Lehrkräfte
 Seit 06.08.2026 gibt es einen Selbstlernkurs für Lehrkräfte: [bycs.link/Administration-Lehrkraefte](https://bycs.link/Administration-Lehrkraefte)

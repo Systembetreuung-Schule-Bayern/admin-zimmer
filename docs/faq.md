@@ -33,7 +33,7 @@ Mehr dazu: [Anrechnungsstunden](./02-rolle-recht/anrechnungsstunden.md)
 <details id="muss-ich-server-und-netzwerk-reparieren">
 <summary>Muss ich Server und Netzwerk reparieren?</summary>
 
-Nein. Du machst den First-Level-Support. Die technische Administration ist Sache des Sachaufwandsträgers (Nr. 2.4 der Bekanntmachung).
+Nein. Die Systembetreuung übernimmt den First-Level-Support. Die technische Administration ist Sache des Sachaufwandsträgers (Nr. 2.4 der Bekanntmachung).
 
 Mehr dazu: [Aufgaben](./02-rolle-recht/aufgaben-dienstordnung.md)
 

@@ -22,7 +22,7 @@ description: "Schulserver, Cloud und Mobile Device Management (MDM) an Schulen n
 * Schülereigene Geräte nur nach **informierter Einwilligung** (siehe [DSDZ](../05-dsdz/technik-mdm.md)).
 
 :::danger Niemals ohne MDM beschaffen!
-Reine Hardware ohne Management-Software wird im Schulalltag schnell unbrauchbar. Dräng darauf, dass MDM-Lizenzen bei jeder Beschaffung mitgeplant werden.
+Reine Hardware ohne Management-Software wird im Schulalltag schnell unbrauchbar. MDM-Lizenzen sollten bei jeder Beschaffung mitgeplant werden.
 :::
 
 ---

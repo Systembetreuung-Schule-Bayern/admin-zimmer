@@ -6,7 +6,7 @@ description: "Benutzerkonten in der ByCS anlegen: ASV-Import, CSV, Rollen und Ch
 
 # Konten, Rollen und Schuljahreswechsel
 
-Als **ByCS-Admin** deiner Schule pflegst du die Benutzerkonten, Gruppen und Rollen. Den größten Aufwand hast du zum Schuljahresanfang.
+Der **ByCS-Admin** einer Schule pflegt die Benutzerkonten, Gruppen und Rollen. Der größte Aufwand fällt zum Schuljahresanfang an.
 
 ---
 
@@ -17,7 +17,7 @@ Als **ByCS-Admin** deiner Schule pflegst du die Benutzerkonten, Gruppen und Roll
 3. **Manuelles Anlegen** einzelner Konten.
 
 :::tip Neu ab ASV 26.2
-Für ByCS-Admins wird die ASV-Rolle **„Betreuer ByCS“** empfohlen. Damit kannst du die Exporte für die ByCS selbst erstellen und musst nicht jedes Mal die Verwaltung fragen.
+Für ByCS-Admins wird die ASV-Rolle **„Betreuer ByCS“** empfohlen. Damit lassen sich die Exporte für die ByCS selbst erstellen, ohne jedes Mal die Verwaltung einzubinden.
 :::
 
 **Wichtig beim Import (ab Schuljahr 2026/27):**
@@ -28,7 +28,7 @@ Für ByCS-Admins wird die ASV-Rolle **„Betreuer ByCS“** empfohlen. Damit kan
 
 ## Rollen
 
-* **ByCS-Admin:** muss zertifiziert sein. Die Zertifizierung lässt du vom Support hinterlegen.
+* **ByCS-Admin:** muss zertifiziert sein. Die Zertifizierung wird vom Support hinterlegt.
 * **Schulleitung / stellvertretende Schulleitung:** brauchen E-Mail-Adresse und Amtsbezeichnung im Konto.
 * **Redakteure:** pflegen Inhalte, z. B. auf dem Dashboard.
 

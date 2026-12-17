@@ -6,7 +6,7 @@ description: "Das VOTUM 2026: offizielle Empfehlungen zur IT-Ausstattung von Sch
 
 # Das Votum
 
-Wenn du wissen willst, **wie Schul-IT in Bayern aussehen soll**, ist das Votum die Grundlage. Es wird vom Kultusministerium und der ALP Dillingen herausgegeben und regelmäßig aktualisiert.
+Für die Frage, **wie Schul-IT in Bayern aussehen soll**, ist das Votum die Grundlage. Es wird vom Kultusministerium und der ALP Dillingen herausgegeben und regelmäßig aktualisiert.
 
 **Aktuelle Fassung:** VOTUM 2026 – Beraterkreis zur IT-Ausstattung von Schulen (Juli 2026)
 
@@ -14,7 +14,7 @@ Wenn du wissen willst, **wie Schul-IT in Bayern aussehen soll**, ist das Votum d
 
 ---
 
-## Wofür du es brauchst
+## Wofür es gebraucht wird
 
 * **Gespräche mit dem Sachaufwandsträger:** „Das empfiehlt das Ministerium“ ist ein starkes Argument.
 * **Beschaffungen:** Kapitel 8 enthält **Auswahlkriterien und Gerätespezifikationen** (ab S. 69), z. B. für Displays, Dokumentenkameras und Drucker.
@@ -36,5 +36,5 @@ Wenn du wissen willst, **wie Schul-IT in Bayern aussehen soll**, ist das Votum d
 | Drucker | 8.15 | 118 |
 
 :::tip
-Druck dir das Inhaltsverzeichnis aus. Bei fast jeder Ausstattungsfrage findest du dort eine Antwort.
+Es lohnt sich, das Inhaltsverzeichnis griffbereit zu haben. Fast jede Ausstattungsfrage wird dort beantwortet.
 :::

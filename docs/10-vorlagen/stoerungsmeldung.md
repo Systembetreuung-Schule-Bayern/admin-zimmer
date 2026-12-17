@@ -6,7 +6,7 @@ description: "Vorlage für eine Störungsmeldung an die Systembetreuung und eine
 
 # Vorlage: Störungsmeldung
 
-Zwei Vorlagen: eine für das **Kollegium** (Meldung an dich) und eine für **dich** (Meldung an den Sachaufwandsträger bzw. IT-Dienstleister). Die Bekanntmachung verlangt von dir ausdrücklich „qualifizierte Fehlerberichte“ an die technische IT-Administration (Nr. 2.3).
+Zwei Vorlagen: eine für das **Kollegium** (Meldung an die Systembetreuung) und eine für die **Systembetreuung** (Meldung an den Sachaufwandsträger bzw. IT-Dienstleister). Die Bekanntmachung verlangt von der Systembetreuung ausdrücklich „qualifizierte Fehlerberichte“ an die technische IT-Administration (Nr. 2.3).
 
 ---
 

@@ -6,10 +6,10 @@ description: "Datenschutz an bayerischen Schulen für Systembetreuer: Rechtsgrun
 
 # Datenschutz
 
-Pädagogische Systembetreuung und Datenschutzbeauftragter (DSB) sind **zwei verschiedene Ämter**. Sie dürfen nicht verwechselt werden. Für alle staatlichen Schulen sind Datenschutzbeauftragte bestellt, teils zuständig für mehrere Schulen. Laut Bekanntmachung bist du **Ansprechpartner** des DSB (Nr. 2.1), nicht sein Ersatz.
+Pädagogische Systembetreuung und Datenschutzbeauftragter (DSB) sind **zwei verschiedene Ämter**. Sie dürfen nicht verwechselt werden. Für alle staatlichen Schulen sind Datenschutzbeauftragte bestellt, teils zuständig für mehrere Schulen. Laut Bekanntmachung ist die Systembetreuung **Ansprechpartner** des DSB (Nr. 2.1), nicht sein Ersatz.
 
 :::tip Erfahrungstipp
-Übernimm als Systembetreuer möglichst nicht zusätzlich das Amt des Datenschutzbeauftragten. Der DSB soll gerade das kontrollieren, was die Systembetreuung einrichtet. Beides in einer Hand führt zu Konflikten.
+Die Systembetreuung sollte möglichst nicht zusätzlich das Amt des Datenschutzbeauftragten übernehmen. Der DSB soll gerade das kontrollieren, was die Systembetreuung einrichtet. Beides in einer Hand führt zu Konflikten.
 :::
 
 ---
@@ -22,7 +22,7 @@ Pädagogische Systembetreuung und Datenschutzbeauftragter (DSB) sind **zwei vers
 
 ---
 
-## Was dich als Systembetreuer betrifft
+## Was die Systembetreuung betrifft
 
 ### Berechtigungen
 Jede Schule braucht ein **Rollen- und Berechtigungskonzept**. Grundsatz: Jeder bekommt nur die Rechte, die er braucht. Das KM bietet dafür eine Muster-Berechtigungsmatrix an. [Zum Berechtigungsmanagement (KM)](https://www.km.bayern.de/gestalten/digitalisierung/datensicherheit/berechtigungsmanagement)

@@ -10,7 +10,7 @@ ByCS Drive ist der Cloud-Speicher der ByCS mit integriertem Office. Laut Kultusm
 
 ---
 
-## Was du regelmäßig prüfen solltest
+## Was regelmäßig geprüft werden sollte
 
 * Sind alle Personen und Gruppen angelegt?
 * Reicht der **Speicherplatz (Quota)**, vor allem bei Gruppen und Fachschaften?

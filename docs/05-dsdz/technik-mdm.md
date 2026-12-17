@@ -13,7 +13,7 @@ description: "DSDZ: technische Mindestkriterien für Schülergeräte und Verwalt
 Die Schule legt **technische Mindestkriterien** für die Schülergeräte fest, in Abstimmung mit dem **Sachaufwandsträger** und dem **Elternbeirat**. Typische Punkte sind z. B. Betriebssystem, Speicher und die Einbindung in ein MDM.
 
 :::tip Erfahrungstipp: ein Gerät für alle
-Setz dich unbedingt für ein **einheitliches Gerät** ein (ein Modell, ein Betriebssystem). Das macht dir das Leben deutlich leichter: gleiche Anleitungen, gleiches Zubehör, gleiche Fehler. Frei wählbare Geräte bedeuten ein Vielfaches an Support.
+Ein **einheitliches Gerät** (ein Modell, ein Betriebssystem) ist dringend zu empfehlen. Es erleichtert den Support erheblich: gleiche Anleitungen, gleiches Zubehör, gleiche Fehler. Frei wählbare Geräte bedeuten ein Vielfaches an Support.
 :::
 
 ---

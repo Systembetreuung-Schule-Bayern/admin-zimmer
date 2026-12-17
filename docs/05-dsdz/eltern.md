@@ -6,7 +6,7 @@ description: "DSDZ: Was Eltern wissen müssen, Ratenzahlung, Förderverein, Leih
 
 # Eltern und Finanzierung
 
-Bei der DSDZ kaufen die Eltern das Gerät. Entsprechend viele Fragen kommen von ihnen. Die Elternabende macht meist die Schulleitung oder Steuergruppe, du solltest aber die technischen Fragen beantworten können.
+Bei der DSDZ kaufen die Eltern das Gerät. Entsprechend viele Fragen kommen von ihnen. Die Elternabende gestaltet meist die Schulleitung oder Steuergruppe; die technischen Fragen sollte die Systembetreuung aber beantworten können.
 
 ---
 

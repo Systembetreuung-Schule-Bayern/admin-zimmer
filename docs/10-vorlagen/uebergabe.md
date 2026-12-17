@@ -6,7 +6,7 @@ description: "Checkliste für die Übergabe der Systembetreuung an einer bayeris
 
 # Übergabe-Checkliste
 
-Diese Liste kannst du beim Übergabegespräch mit deinem Vorgänger abhaken. Kopiere sie dir in ein eigenes Dokument und streiche, was an deiner Schule nicht vorhanden ist.
+Diese Liste dient zum Abhaken beim Übergabegespräch mit der bisherigen Systembetreuung. Am besten wird sie in ein eigenes Dokument übernommen und um alles gekürzt, was an der Schule nicht vorhanden ist.
 
 ---
 
@@ -29,7 +29,7 @@ Diese Liste kannst du beim Übergabegespräch mit deinem Vorgänger abhaken. Kop
 - [ ] Offene Tickets und laufende Beschaffungen
 - [ ] Medienkonzept der Schule
 
-## Fragen an den Vorgänger
+## Fragen an die bisherige Systembetreuung
 
 - [ ] Welche Aufgaben fallen regelmäßig an (wöchentlich, zum Schuljahreswechsel)?
 - [ ] Wo hakt es gerade technisch?
@@ -39,6 +39,6 @@ Diese Liste kannst du beim Übergabegespräch mit deinem Vorgänger abhaken. Kop
 ## Nach der Übergabe
 
 - [ ] Passwörter aller Administrator-Konten ändern
-- [ ] Zugänge des Vorgängers entfernen oder seine Rechte reduzieren
+- [ ] Zugänge der bisherigen Systembetreuung entfernen oder Rechte reduzieren
 - [ ] Neue Zugangsliste im Tresor hinterlegen
 - [ ] Kollegium informieren, wie die Systembetreuung erreichbar ist

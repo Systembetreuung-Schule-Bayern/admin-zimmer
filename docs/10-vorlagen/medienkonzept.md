@@ -8,7 +8,7 @@ description: "Gerüst für das Medienkonzept einer bayerischen Grund- oder Mitte
 
 Alle bayerischen Schulen haben ein **schuleigenes Medienkonzept**. Es besteht aus drei Teilen: **Mediencurriculum, Fortbildungsplanung und Ausstattungsplan**. Es ist kein einmaliges Papier, sondern wird laufend weiterentwickelt.
 
-Für dich ist vor allem der **Ausstattungsplan** wichtig: Er ist deine Grundlage für Gespräche mit dem Sachaufwandsträger, gerade jetzt, wo es mit dem [Vier-Säulen-Zuschuss](../03-finanzierung/foerderprogramme.md) keine Förderanträge mehr gibt.
+Für die Systembetreuung ist vor allem der **Ausstattungsplan** wichtig: Er ist die Grundlage für Gespräche mit dem Sachaufwandsträger, gerade jetzt, wo es mit dem [Vier-Säulen-Zuschuss](../03-finanzierung/foerderprogramme.md) keine Förderanträge mehr gibt.
 
 ---
 
@@ -53,7 +53,7 @@ Maßstab für die Ausstattung ist das [Votum](../06-technik/votum.md).
 
 Ein **Medienkonzept-Team** mit Schulleitung, Lehrkräften und idealerweise Sachaufwandsträger und Eltern. Die Systembetreuung gehört dazu, schreibt das Konzept aber nicht allein.
 
-**Selbstcheck:** Mit dem [Basis-Reflexionsbogen des ISB (PDF)](https://isb.bayern.de/fileadmin/reflexionsbogen_medienkonzept.pdf) prüft ihr, wo euer Konzept steht.
+**Selbstcheck:** Mit dem [Basis-Reflexionsbogen des ISB (PDF)](https://isb.bayern.de/fileadmin/reflexionsbogen_medienkonzept.pdf) lässt sich prüfen, wo das eigene Konzept steht.
 
 ---
 

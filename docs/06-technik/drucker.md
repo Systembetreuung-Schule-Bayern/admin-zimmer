@@ -13,7 +13,7 @@ description: "Drucker an Schulen: Empfehlungen aus dem Votum."
 * Gerätespezifikationen: Kapitel 8.15 (S. 118).
 
 :::tip Praxis-Tipp
-Empfehlenswert ist ein **Servicevertrag**, der Wartung und die **Lieferung von Toner bzw. Patronen** umfasst. Den schließt der **Sachaufwandsträger** ab, nicht du. Dein Teil: Störungen melden und darauf achten, dass Nachschub automatisch kommt.
+Empfehlenswert ist ein **Servicevertrag**, der Wartung und die **Lieferung von Toner bzw. Patronen** umfasst. Den Vertrag schließt der **Sachaufwandsträger** ab, nicht die Schule. Aufgabe der Systembetreuung ist es, Störungen zu melden und darauf zu achten, dass Nachschub automatisch geliefert wird.
 :::
 
 ---

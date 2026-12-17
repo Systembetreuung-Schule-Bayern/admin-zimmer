@@ -6,7 +6,7 @@ description: "Förderprogramme für die Schul-IT in Bayern: Vier-Säulen-Zuschus
 
 # Förderprogramme
 
-Gute Nachrichten: Der Freistaat Bayern und der Bund stellen Geld bereit, um Schulen technisch auszustatten. Die schlechte Nachricht: Das Geld geht an den **Sachaufwandsträger** (deine Gemeinde oder Stadt), nicht an die Schule. Du musst also eng mit ihm zusammenarbeiten.
+Der Freistaat Bayern und der Bund stellen Mittel für die technische Ausstattung von Schulen bereit. Diese Mittel gehen allerdings an den **Sachaufwandsträger** (Gemeinde, Stadt oder Schulverband), nicht an die Schule. Eine enge Zusammenarbeit mit ihm ist daher entscheidend.
 
 :::info Großer Umbruch zum 01.01.2027
 Ab 2027 ersetzt der **Vier-Säulen-Zuschuss** die bisherigen Einzelprogramme wie SchulMobE und das Medien- und KI-Budget. Statt vieler Anträge gibt es eine feste Pauschale pro Schüler.
@@ -53,11 +53,11 @@ Rund **207 Mio. € pro Jahr** aus dem Landeshaushalt, ergänzt um Bundesmittel 
 * Einzelne Schulen oder Personen haben **keinen Anspruch** auf bestimmte Geräte oder Ausstattung.
 * Ausgezahlt wird über das Landesamt für Schule, die erste Auszahlung laut Bayerischem Städtetag **ab Juli 2027**, berechnet nach den Schülerzahlen 2026/27.
 
-### Was heißt das für dich?
+### Was bedeutet das für die Schule?
 
-* Rechne aus, wie viel Geld für deine Schule kommt (**Schülerzahl × Betrag**). Bei einer Grundschule mit 200 Kindern sind das z. B. rund 21.900 € pro Jahr für die Säulen 1 bis 3.
-* Weil die Schule keinen Anspruch hat, zählt dein **Gespräch mit dem Sachaufwandsträger** mehr denn je. Komm mit einer konkreten, priorisierten Liste.
-* Die verbindlichen Haushaltsverhandlungen der Kommunen laufen oft im **Frühjahr** (das Schulamt Altötting nennt Ende April / Anfang Mai). Melde deinen Bedarf rechtzeitig vorher an.
+* Der Betrag für die eigene Schule lässt sich leicht berechnen (**Schülerzahl × Betrag**). Bei einer Grundschule mit 200 Kindern sind das z. B. rund 21.900 € pro Jahr für die Säulen 1 bis 3.
+* Weil die Schule keinen Anspruch hat, zählt das **Gespräch mit dem Sachaufwandsträger** mehr denn je. Eine konkrete, priorisierte Bedarfsliste ist dafür die beste Grundlage.
+* Die verbindlichen Haushaltsverhandlungen der Kommunen laufen oft im **Frühjahr** (das Schulamt Altötting nennt Ende April / Anfang Mai). Der Bedarf sollte rechtzeitig vorher gemeldet werden.
 
 ---
 
@@ -94,36 +94,36 @@ Zuschuss von **350 € pro Schülergerät** an die Eltern, an Mittelschulen in d
 * Gefördert werden u. a. Schulnetzwerke, WLAN, Server, Endgeräte und Lernplattformen. Antragsberechtigt sind die Schulträger, das Verfahren regeln die Länder.
 
 :::note Umsetzung in Bayern
-Bayern hat keine eigene DigitalPakt-2.0-Richtlinie. Die Bundesmittel ergänzen den **Vier-Säulen-Zuschuss** (siehe oben). Für dich gibt es also nichts gesondert zu beantragen.
+Bayern hat keine eigene DigitalPakt-2.0-Richtlinie. Die Bundesmittel ergänzen den **Vier-Säulen-Zuschuss** (siehe oben). Für die Schule gibt es also nichts gesondert zu beantragen.
 :::
 
 [Pressemitteilung des Bundes vom 19.08.2026](https://www.bmbfsfj.bund.de/bmbfsfj/aktuelles/pressemitteilungen/digitalpakt-2-0-startet-am-1-september-293650)
 
 ---
 
-## Überlebenstipps für dich als pädagogische Systembetreuung
+## Hinweise für die pädagogische Systembetreuung
 
-Damit diese Gelder auch wirklich an deiner Schule ankommen, solltest du folgende Punkte beachten:
+Damit die Mittel tatsächlich an der Schule ankommen, sind folgende Punkte hilfreich:
 
 ### 1. Den Sachaufwandsträger aktivieren
-Da der Sachaufwandsträger der offizielle Antragsteller für fast alle diese Programme ist, musst du dort aktiv anklopfen. Erkundige dich rechtzeitig (am besten im Frühjahr), welche Töpfe für deine Schule im laufenden oder kommenden Haushaltsjahr eingeplant sind.
+Da der Sachaufwandsträger für fast alle Programme der offizielle Antragsteller ist, lohnt es sich, aktiv auf ihn zuzugehen. Am besten wird frühzeitig (im Frühjahr) erfragt, welche Mittel für die Schule im laufenden oder kommenden Haushaltsjahr eingeplant sind.
 
-:::tip Unser Praxis-Tipp
-Gehe nicht mit einer bloßen Wunschliste zum IT-Verantwortlichen im Rathaus, sondern verknüpfe deine Hard- und Softwarewünsche direkt mit den Namen der passenden Förderprogramme. Das signalisiert Kompetenz und spart dem Sachaufwandsträger Recherchearbeit.
+:::tip Praxis-Tipp
+Statt einer bloßen Wunschliste empfiehlt es sich, die Hard- und Softwarewünsche direkt den passenden Förderprogrammen zuzuordnen. Das signalisiert Kompetenz und spart dem Sachaufwandsträger Recherchearbeit.
 :::
 
 ### 2. Pädagogisches Konzept bereithalten
 Viele Förderungen setzen voraus, dass die Schule ein klares medienpädagogisches Konzept vorweisen kann. 
 
 :::note Wichtig für den Erfolg
-Halte das Mediencurriculum deiner Schule stets aktuell. Wenn die Gemeinde den Antrag stellt, muss oft die pädagogische Notwendigkeit begründet werden. Wenn du diesen Textbaustein schon fertig parat hast, läuft der Prozess deutlich schneller.
+Das Mediencurriculum der Schule sollte stets aktuell sein. Stellt die Gemeinde einen Antrag, muss oft die pädagogische Notwendigkeit begründet werden. Liegt dieser Textbaustein bereits vor, läuft der Prozess deutlich schneller.
 :::
 
 ### 3. Geräteverwaltung (MDM) mitdenken
 Jedes geförderte iPad und jeder Laptop nützt nichts, wenn niemand die Geräte verwaltet. 
 
 :::danger Niemals ohne MDM beschaffen!
-Dränge beim Sachaufwandsträger darauf, dass bei Hardware-Beschaffungen (z. B. über den Vier-Säulen-Zuschuss) auch immer direkt die Lizenzen für ein Mobile Device Management (MDM) sowie Budgets für die professionelle IT-Wartung mitfinanziert werden. Reine Hardware ohne Management-Software wird im Schulalltag schnell unbrauchbar.
+Beim Sachaufwandsträger sollte darauf hingewirkt werden, dass bei Hardware-Beschaffungen (z. B. über den Vier-Säulen-Zuschuss) auch immer direkt die Lizenzen für ein Mobile Device Management (MDM) sowie Budgets für die professionelle IT-Wartung mitfinanziert werden. Reine Hardware ohne Management-Software wird im Schulalltag schnell unbrauchbar.
 :::
 ---
 

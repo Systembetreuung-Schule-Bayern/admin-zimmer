@@ -22,13 +22,13 @@ Die Bekanntmachung ist kurz und sollte in jedem Fall vollständig gelesen werden
 
 | Nr. | Bereich | Beispiele | Wer? |
 | :--- | :--- | :--- | :--- |
-| 2.1 | Organisatorisch-koordinierend | Ansprechpartner für Schulleitung und Datenschutzbeauftragten, Bedarf ermitteln, Zugänge verwalten | Du |
-| 2.2 | Pädagogisch-didaktisch | Beratung zu digitalen Medien, Kontakt zu Fachschaften, schulinterne Fortbildungen | Du |
-| 2.3 | Technisch-unterstützend (First-Level-Support) | Benutzersupport, Anleitungen, Fehlermeldungen weitergeben, kleine Störungen beheben | Du, „in vertretbarem Rahmen“ |
+| 2.1 | Organisatorisch-koordinierend | Ansprechpartner für Schulleitung und Datenschutzbeauftragten, Bedarf ermitteln, Zugänge verwalten | Systembetreuung |
+| 2.2 | Pädagogisch-didaktisch | Beratung zu digitalen Medien, Kontakt zu Fachschaften, schulinterne Fortbildungen | Systembetreuung |
+| 2.3 | Technisch-unterstützend (First-Level-Support) | Benutzersupport, Anleitungen, Fehlermeldungen weitergeben, kleine Störungen beheben | Systembetreuung, „in vertretbarem Rahmen“ |
 | 2.4 | Technische IT-Administration | Server, Netzwerk, Installation, Wartung | **Sachaufwandsträger** |
 
 :::warning Wichtig
-Nach Nr. 2.4 sollen Lehrkräfte **keine technischen Aufgaben übernehmen, die über den First-Level-Support hinausgehen**. Diesen Satz solltest du kennen, wenn es um die Abgrenzung zum Sachaufwandsträger geht.
+Nach Nr. 2.4 sollen Lehrkräfte **keine technischen Aufgaben übernehmen, die über den First-Level-Support hinausgehen**. Dieser Satz ist zentral, wenn es um die Abgrenzung zum Sachaufwandsträger geht.
 :::
 
 ---

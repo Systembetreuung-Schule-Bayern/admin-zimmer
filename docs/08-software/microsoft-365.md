@@ -12,7 +12,7 @@ Viele Schulen nutzen Microsoft 365, meist über eine Lizenz des Sachaufwandsträ
 
 ## Was das KM verlangt
 
-* Microsoft 365 darf nur **nach Härtung** gemäß dem Leitfaden des Kultusministeriums eingesetzt werden. Den Leitfaden bekommst du über das KM bzw. deinen Sachaufwandsträger.
+* Microsoft 365 darf nur **nach Härtung** gemäß dem Leitfaden des Kultusministeriums eingesetzt werden. Den Leitfaden stellen das KM bzw. der Sachaufwandsträger zur Verfügung.
 * **A3-Lizenzen** werden gegenüber A1 bevorzugt, weil sie mehr Einstellungen für Sicherheit und Datenschutz bieten.
 * Die allgemeinen Regeln für dienstliche Werkzeuge gelten auch hier, siehe [Was ist erlaubt?](./dienstliche-werkzeuge.md).
 
@@ -24,8 +24,8 @@ Ein geplanter Rahmenvertrag des Freistaats mit Microsoft für die **Landesverwal
 
 ## Praxis
 
-* Kläre mit dem Sachaufwandsträger, **wer** den Tenant administriert und **wer** die Härtung umsetzt. Das ist technische Administration und damit nicht deine Aufgabe.
-* Deine Rolle: Konten und Gruppen pflegen, Kollegium einweisen, Probleme sammeln und weitergeben.
+* Mit dem Sachaufwandsträger klären, **wer** den Tenant administriert und **wer** die Härtung umsetzt. Das ist technische Administration und damit nicht Aufgabe der Systembetreuung.
+* Rolle der Systembetreuung: Konten und Gruppen pflegen, Kollegium einweisen, Probleme sammeln und weitergeben.
 * Für viele Zwecke gibt es kostenfreie Alternativen in der [ByCS](../07-bycs/ueberblick.md).
 
 ---

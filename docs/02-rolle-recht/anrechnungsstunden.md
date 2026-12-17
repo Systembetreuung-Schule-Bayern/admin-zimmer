@@ -30,8 +30,8 @@ Die Mindeststunde gilt in der Praxis vermutlich weiterhin, ist aber **nicht klar
 ## Praxistipps
 
 * Eine Grund- und Mittelschule unter gemeinsamer Leitung zählt als **zwei** Schulen. Das ist ein gutes Argument im Gespräch mit der Schulleitung.
-* Dokumentiere deinen Aufwand (z. B. über das [Ticketsystem](../04-organisation/ticketsystem.md)). Mit Zahlen verhandelt es sich leichter.
-* Erfahrungswert: 1 Stunde ist der Normalfall, 2 bis 3 Stunden sind bei hohem Aufwand durchaus begründbar. Verkaufe dich nicht unter Wert!
+* Den eigenen Aufwand dokumentieren (z. B. über das [Ticketsystem](../04-organisation/ticketsystem.md)). Mit Zahlen verhandelt es sich leichter.
+* Erfahrungswert: 1 Stunde ist der Normalfall, 2 bis 3 Stunden sind bei hohem Aufwand durchaus begründbar.
 
 ---
 

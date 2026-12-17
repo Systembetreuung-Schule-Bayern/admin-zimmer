@@ -6,7 +6,7 @@ description: "Lehrerdienstgeräte an bayerischen Schulen: Ausgabe, Weisungsrecht
 
 # Lehrerdienstgeräte
 
-Die Ausgabe von Lehrerdienstgeräten landet oft bei der Systembetreuung. Das solltest du wissen:
+Die Ausgabe von Lehrerdienstgeräten liegt oft bei der Systembetreuung. Die wichtigsten Punkte:
 
 ---
 
