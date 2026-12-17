@@ -1,4 +1,5 @@
 ---
+title: "WLAN an Schulen"
 sidebar_position: 4
 sidebar_label: "WLAN"
 description: "WLAN an Schulen nach dem Votum: Access Point pro Raum, Verschlüsselung, Gäste-WLAN."

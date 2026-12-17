@@ -1,4 +1,5 @@
 ---
+title: "DSDZ: Eltern und Finanzierung"
 sidebar_position: 4
 sidebar_label: "Eltern und Finanzierung"
 description: "DSDZ: Was Eltern wissen müssen, Ratenzahlung, Förderverein, Leihgeräte bei sozialer Härte."

@@ -1,4 +1,5 @@
 ---
+title: "Anrechnungsstunden für die Systembetreuung"
 sidebar_position: 2
 sidebar_label: "Anrechnungsstunden"
 description: "Wie viele Anrechnungsstunden gibt es für die Systembetreuung an Grund- und Mittelschulen in Bayern? Rechtslage und Praxistipps."

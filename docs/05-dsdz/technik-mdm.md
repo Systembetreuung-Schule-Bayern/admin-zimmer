@@ -1,4 +1,5 @@
 ---
+title: "DSDZ: Geräte und MDM"
 sidebar_position: 2
 sidebar_label: "Geräte und MDM"
 description: "DSDZ: technische Mindestkriterien für Schülergeräte und Verwaltung über ein MDM."

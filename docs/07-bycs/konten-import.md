@@ -1,4 +1,5 @@
 ---
+title: "ByCS: Konten, Rollen und Schuljahreswechsel"
 sidebar_position: 2
 sidebar_label: "Konten und Schuljahreswechsel"
 description: "Benutzerkonten in der ByCS anlegen: ASV-Import, CSV, Rollen und Checkliste für den Schuljahresanfang."

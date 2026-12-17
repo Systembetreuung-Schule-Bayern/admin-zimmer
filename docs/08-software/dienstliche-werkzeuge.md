@@ -1,4 +1,5 @@
 ---
+title: "Dienstliche Software an Schulen: Was ist erlaubt?"
 sidebar_position: 1
 sidebar_label: "Was ist erlaubt?"
 description: "Welche digitalen Werkzeuge Lehrkräfte in Bayern dienstlich nutzen dürfen: Regeln für E-Mail, Messenger, Cloud und Videokonferenz."

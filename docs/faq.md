@@ -1,4 +1,5 @@
 ---
+title: "Häufige Fragen zur Systembetreuung"
 sidebar_position: 0.5
 sidebar_label: "Häufige Fragen"
 description: "Häufige Fragen zur Systembetreuung an Grund- und Mittelschulen in Bayern: Anrechnungsstunden, Aufgaben, Finanzierung, ByCS, DSDZ, Datenschutz."

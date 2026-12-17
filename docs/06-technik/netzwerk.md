@@ -1,4 +1,5 @@
 ---
+title: "Schulnetzwerk und Serverraum"
 sidebar_position: 3
 sidebar_label: "Netzwerk und Serverraum"
 description: "Schulnetz in Bayern: Trennung von Verwaltungs- und Unterrichtsnetz, VLANs, Nutzungsdauer der Komponenten."

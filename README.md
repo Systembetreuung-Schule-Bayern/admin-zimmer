@@ -60,8 +60,28 @@ Quelle: [GitHub Docs: Managing a custom domain](https://docs.github.com/en/pages
 ## Bei Google anmelden (Search Console)
 
 1. [search.google.com/search-console](https://search.google.com/search-console) öffnen, mit einem Google-Konto anmelden.
-2. Property vom Typ **„Domain“** hinzufügen und den angezeigten TXT-Eintrag beim Domain-Anbieter setzen.
-3. Unter „Sitemaps“ die Adresse `https://DEINE-DOMAIN/sitemap.xml` einreichen.
-4. Nach einigen Tagen unter „Seiten“ prüfen, ob alle Seiten indexiert sind.
+2. Property vom Typ **„Domain“** für `systembetreuung-bayern.de` hinzufügen. Google zeigt einen TXT-Eintrag (`google-site-verification=…`). Diesen bei Dynadot im DNS der Domain als **TXT-Eintrag für den Host `@`** ergänzen (die vorhandenen A-, AAAA-, CNAME- und GitHub-TXT-Einträge bleiben). Dann in der Search Console auf „Bestätigen“ klicken; die DNS-Änderung kann einige Minuten bis Stunden dauern.
+3. Unter „Sitemaps“ die Adresse `https://systembetreuung-bayern.de/sitemap.xml` einreichen.
+4. Unter „URL-Prüfung“ die Startseite prüfen und „Indexierung beantragen“ klicken (beschleunigt die erste Aufnahme).
+5. Nach einigen Tagen unter „Seiten“ prüfen, ob alle Seiten indexiert sind.
+
+Die Nebendomains brauchen keine eigene Property: Sie leiten per Weiterleitungsseite auf die Hauptdomain und verweisen per `canonical` darauf.
+
+## Bei Bing anmelden (Bing Webmaster Tools)
+
+Den Bing-Index nutzen auch andere Suchdienste mit, z. B. DuckDuckGo.
+
+1. [bing.com/webmasters](https://www.bing.com/webmasters) öffnen und anmelden.
+2. „Aus der Google Search Console importieren“ wählen. Damit werden Bestätigung und Sitemap übernommen, ein eigener DNS-Eintrag ist nicht nötig.
+
+## Was die Seite für Suchmaschinen mitbringt
+
+- `sitemap.xml` mit Änderungsdatum je Seite (aus der Git-Historie), ohne die Suchseite
+- `robots.txt` mit Verweis auf die Sitemap
+- `llms.txt`: Inhaltsübersicht für KI-Suchdienste, wird beim Build automatisch aus Titeln und Beschreibungen erzeugt (`src/plugins/llms-txt.js`)
+- je Seite: eigener Titel, `description`, `canonical`, Brotkrumen-Daten (schema.org); Startseite zusätzlich `WebSite`-Daten
+- Vorschaubild für geteilte Links: `static/img/og-bild.png` (1200 × 630 px)
+
+Bei neuen Seiten im Frontmatter immer `title` (aussagekräftig, mit Bezug zu Schule/Bayern, möglichst unter 45 Zeichen) und `description` (etwa 100 bis 160 Zeichen) setzen.
 
 Hinweis: `robots.txt` wird von Suchmaschinen nur im Hauptverzeichnis einer Domain gelesen. Sie wirkt also erst mit der eigenen Domain.

@@ -1,4 +1,5 @@
 ---
+title: "Lehrerdienstgeräte in Bayern"
 sidebar_position: 6
 sidebar_label: "Lehrerdienstgeräte"
 description: "Lehrerdienstgeräte an bayerischen Schulen: Ausgabe, Weisungsrecht, Haftung."

@@ -1,4 +1,5 @@
 ---
+title: "Sachaufwandsträger und Schul-IT"
 sidebar_position: 1
 sidebar_label: "Sachaufwandsträger"
 description: "Zusammenarbeit mit dem Sachaufwandsträger (Gemeinde, Stadt, Schulverband): Aufgabenteilung, Haushalt, externe IT-Dienstleister."
