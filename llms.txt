@@ -1,0 +1,76 @@
+# Systembetreuung kompakt
+
+> Infos für pädagogische Systembetreuer an Grund- und Mittelschulen in Bayern. Private, nicht-kommerzielle Seite eines Systembetreuers, kein Angebot des Kultusministeriums. Maßgeblich sind die auf den Seiten verlinkten amtlichen Quellen.
+
+## Einstieg
+
+- [Erste Schritte als Systembetreuer](https://systembetreuung-bayern.de/einstieg/erste-schritte): Neu als Systembetreuer an einer Grund- oder Mittelschule in Bayern? Die ersten Schritte nach der Amtsübernahme.
+
+## Rolle und Recht
+
+- [Anrechnungsstunden für die Systembetreuung](https://systembetreuung-bayern.de/rolle-recht/anrechnungsstunden): Wie viele Anrechnungsstunden gibt es für die Systembetreuung an Grund- und Mittelschulen in Bayern? Rechtslage und Praxistipps.
+- [Aufgaben der Systembetreuung (KMBek 2025)](https://systembetreuung-bayern.de/rolle-recht/aufgaben-dienstordnung): Aufgaben der pädagogischen Systembetreuung in Bayern laut Bekanntmachung „System- und Anwenderbetreuung an Schulen“ vom 20. Mai 2025.
+- [Datenschutz in der Systembetreuung](https://systembetreuung-bayern.de/rolle-recht/datenschutz): Datenschutz an bayerischen Schulen für Systembetreuer: Rechtsgrundlagen, Datenschutzbeauftragter, Berechtigungen, private Geräte.
+- [IT-Nutzungsordnung an Schulen](https://systembetreuung-bayern.de/rolle-recht/it-nutzung): Hinweise zur Nutzung der IT-Infrastruktur an bayerischen Schulen: Nutzungsordnung, Netztrennung, Haftung, Schulhomepage.
+
+## Finanzierung
+
+- [Förderprogramme für die Schul-IT in Bayern](https://systembetreuung-bayern.de/finanzierung/foerderprogramme): Förderprogramme für die Schul-IT in Bayern: Vier-Säulen-Zuschuss ab 2027 mit Beträgen für Grund- und Mittelschulen, SchulMobE, DigitalPakt 2.0.
+- [Sachaufwandsträger und Schul-IT](https://systembetreuung-bayern.de/finanzierung/sachaufwandstraeger): Zusammenarbeit mit dem Sachaufwandsträger (Gemeinde, Stadt, Schulverband): Aufgabenteilung, Haushalt, externe IT-Dienstleister.
+
+## Organisation
+
+- [IT-Dokumentation der Schule](https://systembetreuung-bayern.de/organisation/dokumentation): Was eine IT-Dokumentation an Grund- und Mittelschulen enthalten sollte und wo sie sicher abgelegt wird.
+- [Ticketsystem und Meldungen](https://systembetreuung-bayern.de/organisation/ticketsystem): Ein Ticketsystem für die Systembetreuung einführen: Möglichkeiten von Zettel bis Schulserver, Vor- und Nachteile.
+
+## Digitale Schule der Zukunft (DSDZ)
+
+- [DSDZ: Eltern und Finanzierung](https://systembetreuung-bayern.de/dsdz/eltern): DSDZ: Was Eltern wissen müssen, Ratenzahlung, Förderverein, Leihgeräte bei sozialer Härte.
+- [Digitale Schule der Zukunft (DSDZ): Grundlagen](https://systembetreuung-bayern.de/dsdz/grundlagen): Digitale Schule der Zukunft (DSDZ) an bayerischen Mittelschulen: Jahrgangsstufen, Zuschuss von 350 Euro, Voraussetzungen.
+- [DSDZ: Rechtliches zu Schülergeräten](https://systembetreuung-bayern.de/dsdz/rechtliches): DSDZ rechtlich: Nutzungsordnung, Kontrolle privater Schülergeräte, Einbehalten, Fotos und Datenschutz.
+- [DSDZ: Geräte und MDM](https://systembetreuung-bayern.de/dsdz/technik-mdm): DSDZ: technische Mindestkriterien für Schülergeräte und Verwaltung über ein MDM.
+
+## Technik
+
+- [Drucker an Schulen](https://systembetreuung-bayern.de/technik/drucker): Drucker an Schulen: Empfehlungen aus dem Votum.
+- [Technik im Klassenzimmer](https://systembetreuung-bayern.de/technik/klassenzimmer): Technik im Klassenzimmer nach dem Votum: Großbilddarstellung, Ton, Dokumentenkamera.
+- [Lehrerdienstgeräte in Bayern](https://systembetreuung-bayern.de/technik/lehrerdienstgeraete): Lehrerdienstgeräte an bayerischen Schulen: Ausgabe, Weisungsrecht, Haftung.
+- [Schulnetzwerk und Serverraum](https://systembetreuung-bayern.de/technik/netzwerk): Schulnetz in Bayern: Trennung von Verwaltungs- und Unterrichtsnetz, VLANs, Nutzungsdauer der Komponenten.
+- [Schulserver und MDM](https://systembetreuung-bayern.de/technik/schulserver-mdm): Schulserver, Cloud und Mobile Device Management (MDM) an Schulen nach dem Votum.
+- [Votum: Ausstattungsempfehlung für Schulen](https://systembetreuung-bayern.de/technik/votum): Das VOTUM 2026: offizielle Empfehlungen zur IT-Ausstattung von Schulen in Bayern.
+- [WLAN an Schulen](https://systembetreuung-bayern.de/technik/wlan): WLAN an Schulen nach dem Votum: Access Point pro Raum, Verschlüsselung, Gäste-WLAN.
+
+## BayernCloud Schule (ByCS)
+
+- [ByCS Drive](https://systembetreuung-bayern.de/bycs/drive): ByCS Drive an der Schule: Gruppen, Speicherplatz und Datenschutz.
+- [ByCS: Konten, Rollen und Schuljahreswechsel](https://systembetreuung-bayern.de/bycs/konten-import): Benutzerkonten in der ByCS anlegen: ASV-Import, CSV, Rollen und Checkliste für den Schuljahresanfang.
+- [ByCS-Lernplattform](https://systembetreuung-bayern.de/bycs/lernplattform): Die ByCS-Lernplattform (früher mebis) an Grund- und Mittelschulen: Aufgaben für die Systembetreuung.
+- [BayernCloud Schule (ByCS): Überblick](https://systembetreuung-bayern.de/bycs/ueberblick): Die Dienste der BayernCloud Schule (ByCS) im Überblick und wo ByCS-Admins Hilfe bekommen.
+
+## Software
+
+- [Dienstliche Software an Schulen: Was ist erlaubt?](https://systembetreuung-bayern.de/software/dienstliche-werkzeuge): Welche digitalen Werkzeuge Lehrkräfte in Bayern dienstlich nutzen dürfen: Regeln für E-Mail, Messenger, Cloud und Videokonferenz.
+- [Microsoft 365 an Schulen in Bayern](https://systembetreuung-bayern.de/software/microsoft-365): Microsoft 365 an bayerischen Grund- und Mittelschulen: Härtung, Lizenzen und was die Systembetreuung beachten muss.
+
+## Fortbildung und Beratung
+
+- [Beratung digitale Bildung](https://systembetreuung-bayern.de/fortbildung/beratung-digitale-bildung): Beratung digitale Bildung in Bayern: Aufgaben von iBdB und mBdB, Zuständigkeit für Grund- und Mittelschulen, Voraussetzungen.
+- [SCHULNETZ: Basisqualifizierung Systembetreuung](https://systembetreuung-bayern.de/fortbildung/schulnetz): SCHULNETZ 2.0 der ALP Dillingen: Basisqualifizierung für pädagogische Systembetreuer in Bayern.
+
+## Vorlagen und Checklisten
+
+- [Vorlage: Geräteinventar](https://systembetreuung-bayern.de/vorlagen/geraeteinventar): Vorlage für ein Geräteinventar der Schul-IT: welche Spalten sinnvoll sind und wie es aktuell bleibt.
+- [Leihgeräte und Lehrergeräte ausgeben](https://systembetreuung-bayern.de/vorlagen/leihgeraete): Ausgabe von Schülerleihgeräten und Lehrerdienstgeräten: Muster des Kultusministeriums und Checklisten für Ausgabe und Rückgabe.
+- [Gerüst: Medienkonzept](https://systembetreuung-bayern.de/vorlagen/medienkonzept): Gerüst für das Medienkonzept einer bayerischen Grund- oder Mittelschule: Mediencurriculum, Fortbildungsplanung, Ausstattungsplan.
+- [Vorlage: Störungsmeldung](https://systembetreuung-bayern.de/vorlagen/stoerungsmeldung): Vorlage für eine Störungsmeldung an die Systembetreuung und eine gute Fehlermeldung an den Sachaufwandsträger.
+- [Übergabe-Checkliste](https://systembetreuung-bayern.de/vorlagen/uebergabe): Checkliste für die Übergabe der Systembetreuung an einer bayerischen Grund- oder Mittelschule.
+- [Vorlage: Zugangsliste](https://systembetreuung-bayern.de/vorlagen/zugangsliste): Vorlage für eine Liste der Administrator-Zugänge an der Schule.
+
+## Häufige Fragen
+
+- [Häufige Fragen zur Systembetreuung](https://systembetreuung-bayern.de/faq): Häufige Fragen zur Systembetreuung an Grund- und Mittelschulen in Bayern: Anrechnungsstunden, Aufgaben, Finanzierung, ByCS, DSDZ, Datenschutz.
+
+## Optional
+
+- [Impressum](https://systembetreuung-bayern.de/impressum)
+- [Datenschutz](https://systembetreuung-bayern.de/datenschutz)
