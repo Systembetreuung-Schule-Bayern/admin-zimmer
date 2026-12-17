@@ -6,7 +6,7 @@ description: "Digitale Schule der Zukunft (DSDZ) an bayerischen Mittelschulen: J
 
 # Digitale Schule der Zukunft (DSDZ): Grundlagen
 
-Mit der DSDZ werden ganze Jahrgangsstufen **1:1 mit Schülergeräten** ausgestattet. Für dich als Systembetreuer ist das eines der größten Projekte überhaupt, weil plötzlich hunderte private Geräte ins Schulnetz kommen.
+Mit der DSDZ werden ganze Jahrgangsstufen **1:1 mit Schülergeräten** ausgestattet. Für die Systembetreuung ist das eines der größten Projekte überhaupt, weil plötzlich hunderte private Geräte ins Schulnetz kommen.
 
 ---
 
@@ -31,7 +31,7 @@ Mit der DSDZ werden ganze Jahrgangsstufen **1:1 mit Schülergeräten** ausgestat
 * Bestätigung der Teilnahme durch das Kultusministerium
 
 :::tip Praxis-Tipp
-Prüf das WLAN, bevor die Geräte kommen, nicht danach. 30 Tablets in einem Raum sind etwas anderes als 3 Lehrergeräte. Siehe [WLAN](../06-technik/wlan.md).
+Das WLAN sollte geprüft werden, bevor die Geräte kommen, nicht danach. 30 Tablets in einem Raum sind etwas anderes als 3 Lehrergeräte. Siehe [WLAN](../06-technik/wlan.md).
 :::
 
 ---

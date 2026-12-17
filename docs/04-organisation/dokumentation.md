@@ -1,12 +1,12 @@
 ---
 sidebar_position: 2
 sidebar_label: "IT-Dokumentation"
-description: "Was eine IT-Dokumentation an Grund- und Mittelschulen enthalten sollte und wo du sie sicher ablegst."
+description: "Was eine IT-Dokumentation an Grund- und Mittelschulen enthalten sollte und wo sie sicher abgelegt wird."
 ---
 
 # IT-Dokumentation der Schule
 
-Eine gute Dokumentation ist das Wichtigste, was du deinem Nachfolger (und dir selbst in einem Jahr) hinterlassen kannst. Sie muss nicht schön sein. Sie muss aktuell und auffindbar sein.
+Eine gute Dokumentation ist das Wichtigste, was man der Nachfolge (und sich selbst in einem Jahr) hinterlassen kann. Sie muss nicht schön sein. Sie muss aktuell und auffindbar sein.
 
 ---
 
@@ -20,7 +20,7 @@ Eine gute Dokumentation ist das Wichtigste, was du deinem Nachfolger (und dir se
 * **Wiederkehrende Aufgaben:** z. B. Schuljahreswechsel in der ByCS, Konten löschen, Geräte zurücksetzen, Lizenzverlängerungen.
 
 :::tip Praxis-Tipp
-Lege die Dokumentation dort ab, wo auch die Schulleitung im Notfall herankommt. Eine Liste, die nur auf deinem privaten Laptop liegt, hilft niemandem, wenn du krank bist.
+Die Dokumentation gehört an einen Ort, auf den auch die Schulleitung im Notfall zugreifen kann. Eine Liste, die nur auf einem privaten Laptop liegt, hilft bei Krankheit niemandem.
 :::
 
 ---
@@ -35,4 +35,4 @@ Lege die Dokumentation dort ab, wo auch die Schulleitung im Notfall herankommt. 
 
 ## Vorlagen
 
-Eine Übergabe-Checkliste und eine Vorlage für die Zugangsliste findest du unter [Vorlagen und Checklisten](../10-vorlagen/uebergabe.md).
+Eine Übergabe-Checkliste und eine Vorlage für die Zugangsliste stehen unter [Vorlagen und Checklisten](../10-vorlagen/uebergabe.md) bereit.

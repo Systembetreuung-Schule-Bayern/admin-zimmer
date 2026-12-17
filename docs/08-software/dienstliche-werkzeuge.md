@@ -12,7 +12,7 @@ Die häufigste Frage im Kollegium: „Darf ich das benutzen?“ Das Kultusminist
 
 ## Wer entscheidet?
 
-Die **Schule** (also die Schulleitung) entscheidet im gesetzlichen Rahmen, welche Daten mit welchem Werkzeug verarbeitet werden. Dazu gehört, die Muster-Verarbeitungsbeschreibungen des KM zu ergänzen und ins Verarbeitungsverzeichnis aufzunehmen. Als Systembetreuer berätst du dabei, die Entscheidung trifft die Schulleitung.
+Die **Schule** (also die Schulleitung) entscheidet im gesetzlichen Rahmen, welche Daten mit welchem Werkzeug verarbeitet werden. Dazu gehört, die Muster-Verarbeitungsbeschreibungen des KM zu ergänzen und ins Verarbeitungsverzeichnis aufzunehmen. Die Systembetreuung berät dabei, die Entscheidung trifft die Schulleitung.
 
 ---
 

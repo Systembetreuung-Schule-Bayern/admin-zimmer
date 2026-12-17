@@ -6,7 +6,7 @@ description: "Schulnetz in Bayern: Trennung von Verwaltungs- und Unterrichtsnetz
 
 # Netzwerk und Serverraum
 
-Das Netzwerk ist Sache des **Sachaufwandsträgers**. Du solltest aber wissen, wie es aufgebaut sein soll, damit du Fehler einordnen und sinnvoll melden kannst.
+Das Netzwerk ist Sache des **Sachaufwandsträgers**. Die Systembetreuung sollte aber wissen, wie es aufgebaut sein soll, um Fehler einordnen und sinnvoll melden zu können.
 
 ---
 
@@ -25,7 +25,7 @@ Das Netzwerk ist Sache des **Sachaufwandsträgers**. Du solltest aber wissen, wi
 ## Serverraum
 
 * Zugang so weit wie möglich **beschränken**, auch physisch (KM: Berechtigungsmanagement).
-* Du brauchst einen Schlüssel und solltest wissen, wo was steht. Netzwerkplan in die [IT-Dokumentation](../04-organisation/dokumentation.md).
+* Die Systembetreuung braucht einen Schlüssel und einen Überblick, wo was steht. Netzwerkplan in die [IT-Dokumentation](../04-organisation/dokumentation.md).
 
 ---
 

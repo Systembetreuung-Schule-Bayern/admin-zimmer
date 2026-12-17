@@ -6,7 +6,7 @@ description: "Beratung digitale Bildung in Bayern: Aufgaben von iBdB und mBdB, Z
 
 # Beratung digitale Bildung
 
-Du kommst nicht weiter? Dann sind die **Beraterinnen und Berater digitale Bildung** deine erste Anlaufstelle. Bayernweit gibt es rund 180 davon.
+Bei Fragen, die an der Schule nicht zu klären sind, sind die **Beraterinnen und Berater digitale Bildung** die erste Anlaufstelle. Bayernweit gibt es rund 180 davon.
 
 ---
 
@@ -19,7 +19,7 @@ Es gibt zwei Schwerpunkte, die als **Tandem** arbeiten:
 **Für Grund- und Mittelschulen** sind sie dem jeweiligen **Schulamt** zugeordnet. Zusätzlich gibt es Berater an den Regierungen, u. a. für Förderprogramme.
 
 :::tip Ansprechpartner finden
-Über die **[BdB-Suche auf klickpunkt.schule](https://klickpunktschule.bycs.de/bdb/1/-/-)** findest du die für deine Schule zuständigen Beraterinnen und Berater. Mehr Infos: [Beratung und Unterstützung](https://klickpunktschule.bycs.de/beratung-und-unterstuetzung)
+Über die **[BdB-Suche auf klickpunkt.schule](https://klickpunktschule.bycs.de/bdb/1/-/-)** lassen sich die für die eigene Schule zuständigen Beraterinnen und Berater finden. Mehr Infos: [Beratung und Unterstützung](https://klickpunktschule.bycs.de/beratung-und-unterstuetzung)
 :::
 
 ## Was sie machen

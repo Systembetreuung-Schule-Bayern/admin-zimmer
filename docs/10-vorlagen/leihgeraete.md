@@ -7,7 +7,7 @@ description: "Ausgabe von Schülerleihgeräten und Lehrerdienstgeräten: Muster 
 # Leihgeräte und Lehrergeräte ausgeben
 
 :::info DSDZ-Geräte sind keine Leihgeräte
-Geräte aus der [Digitalen Schule der Zukunft](../05-dsdz/grundlagen.md) **gehören den Eltern**. Dafür brauchst du keinen Leihvertrag, sondern die Nutzungsordnung der Schule. Diese Seite betrifft Geräte, die der **Schule bzw. dem Sachaufwandsträger** gehören.
+Geräte aus der [Digitalen Schule der Zukunft](../05-dsdz/grundlagen.md) **gehören den Eltern**. Dafür ist kein Leihvertrag nötig, sondern die Nutzungsordnung der Schule. Diese Seite betrifft Geräte, die der **Schule bzw. dem Sachaufwandsträger** gehören.
 :::
 
 ---
@@ -19,7 +19,7 @@ Das Kultusministerium stellt Muster bereit:
 * **[Nutzungsbedingungen für Schülerleihgeräte (Word)](https://www.km.bayern.de/download/4-24-02/Nutzungsbedingungen-f%C3%BCr-Sch%C3%BClerleihger%C3%A4te.docx)** – richtet sich an Erziehungsberechtigte und Schüler. Die Schulleitung füllt die Platzhalter aus, ggf. zusammen mit dem Sachaufwandsträger. Das unterschriebene Exemplar wird in der Schule abgeheftet.
 * **[Mindestsicherheitsstandards für Schülerleihgeräte (PDF)](https://www.km.bayern.de/download/4-24-02/Mindestsicherheitsstandards_Schuelerleihger%C3%A4te_Stand_01.04.2024.pdf)** – die Geräte müssen vor dem ersten Einsatz sicher konfiguriert werden.
 
-Nimm diese Muster als Grundlage, statt einen eigenen Vertrag zu schreiben. Wer Vertragspartner ist (Schule oder Sachaufwandsträger), stimmen Schulleitung und Sachaufwandsträger ab.
+Diese Muster sollten als Grundlage dienen, statt einen eigenen Vertrag zu entwerfen. Wer Vertragspartner ist (Schule oder Sachaufwandsträger), stimmen Schulleitung und Sachaufwandsträger ab.
 
 ### Checkliste Ausgabe
 

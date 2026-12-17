@@ -6,7 +6,7 @@ description: "Hinweise zur Nutzung der IT-Infrastruktur an bayerischen Schulen: 
 
 # IT-Nutzung und Nutzungsordnung
 
-Die Bekanntmachung **„Hinweise zur Nutzung der IT-Infrastruktur und des Internetzugangs an Schulen“** (BayMBl. 2022 Nr. 436, zuletzt geändert 2026) regelt die Grundlagen. Die wichtigsten Punkte für dich:
+Die Bekanntmachung **„Hinweise zur Nutzung der IT-Infrastruktur und des Internetzugangs an Schulen“** (BayMBl. 2022 Nr. 436, zuletzt geändert 2026) regelt die Grundlagen. Die wichtigsten Punkte für die Systembetreuung:
 
 ---
 

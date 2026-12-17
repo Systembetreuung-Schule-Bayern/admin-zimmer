@@ -21,12 +21,12 @@ Die Basisqualifizierung besteht aus **vier Modulen**:
 3. Medienerziehung
 4. Mediendidaktik
 
-Zuerst gibt es einen **Online-Selbstlernkurs**, danach **Präsenzlehrgänge**. Anschließend kannst du vertiefen: Technik, Medienpädagogik oder Teamorganisation.
+Zuerst gibt es einen **Online-Selbstlernkurs**, danach **Präsenzlehrgänge**. Anschließend ist eine Vertiefung möglich: Technik, Medienpädagogik oder Teamorganisation.
 
 **Anmeldung:** über [FIBS](https://fibs.alp.dillingen.de), die Fortbildungsplattform in Bayern.
 
 :::tip
-Der Besuch aller Module ist in jedem Fall empfehlenswert! Neben dem Inhalt ist der Austausch mit Kollegen aus anderen Schulen Gold wert.
+Der Besuch aller Module ist in jedem Fall empfehlenswert. Neben den Inhalten ist der Austausch mit Kolleginnen und Kollegen anderer Schulen besonders wertvoll.
 :::
 
 ---
@@ -34,4 +34,4 @@ Der Besuch aller Module ist in jedem Fall empfehlenswert! Neben dem Inhalt ist d
 ## Weitere Fortbildungen
 
 * **ByCS:** Selbstlernkurs für ByCS-Admins und tägliche Online-Sprechstunde der ALP, siehe [ByCS](../07-bycs/ueberblick.md).
-* **Regionale Fortbildungen:** über die Beratung digitale Bildung deines Schulamts, siehe [Beratung digitale Bildung](./beratung-digitale-bildung.md).
+* **Regionale Fortbildungen:** über die Beratung digitale Bildung des Schulamts, siehe [Beratung digitale Bildung](./beratung-digitale-bildung.md).

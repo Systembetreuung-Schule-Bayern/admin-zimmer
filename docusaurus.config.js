@@ -41,7 +41,6 @@ const config = {
           sidebarPath: './sidebars.js',
           // ZAUBERTRICK: Die Dokumentation liegt nun direkt auf der Startseite (/)
           routeBasePath: '/', 
-          editUrl: 'https://github.com/Systembetreuung-Schule-Bayern/admin-zimmer/tree/main/',
         },
         blog: false, // Deaktiviert den Blog, da wir nur die Doku wollen
         sitemap: {
@@ -122,12 +121,6 @@ const config = {
         {label: 'Vorlagen', to: '/vorlagen/uebergabe', position: 'left'},
         {label: 'FAQ', to: '/faq', position: 'left'},
         {type: 'search', position: 'right'},
-        {
-          href: 'https://github.com/Systembetreuung-Schule-Bayern/admin-zimmer',
-          position: 'right',
-          className: 'navbar-github',
-          'aria-label': 'Quelltext auf GitHub',
-        },
       ],
     },
     footer: {
@@ -147,13 +140,6 @@ const config = {
             {label: 'Kultusministerium', href: 'https://www.km.bayern.de'},
             {label: 'BayernCloud Schule', href: 'https://www.bycs.de'},
             {label: 'SCHULNETZ (ALP)', href: 'https://schulnetz.alp.dillingen.de'},
-          ],
-        },
-        {
-          title: 'Mitmachen',
-          items: [
-            {label: 'Quelltext auf GitHub', href: 'https://github.com/Systembetreuung-Schule-Bayern/admin-zimmer'},
-            {label: 'Fehler melden', href: 'https://github.com/Systembetreuung-Schule-Bayern/admin-zimmer/issues'},
           ],
         },
         {

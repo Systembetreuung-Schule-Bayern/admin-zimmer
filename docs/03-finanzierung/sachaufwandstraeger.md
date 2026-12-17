@@ -6,9 +6,9 @@ description: "Zusammenarbeit mit dem Sachaufwandsträger (Gemeinde, Stadt, Schul
 
 # Der Sachaufwandsträger
 
-In diesem Artikel erfährst du alles Wichtige über die Zusammenarbeit mit dem Sachaufwandsträger und wie du gemeinsam die IT-Infrastruktur deiner Schule zukunftsfähig gestaltest.
+Diese Seite beschreibt die Zusammenarbeit mit dem Sachaufwandsträger und wie sich die IT-Infrastruktur der Schule gemeinsam zukunftsfähig gestalten lässt.
 
-Bei Grund- und Mittelschulen in Bayern ist der Sachaufwandsträger in der Regel die **Gemeinde, der Markt, die Stadt** oder ein zusammengeschlossener **Schulverband**. Für dich als Systembetreuung ist er der wichtigste Partner, wenn es um Hardware, Softwarelizenzen und die technische Infrastruktur geht.
+Bei Grund- und Mittelschulen in Bayern ist der Sachaufwandsträger in der Regel die **Gemeinde, der Markt, die Stadt** oder ein zusammengeschlossener **Schulverband**. Für die Systembetreuung ist er der wichtigste Partner, wenn es um Hardware, Softwarelizenzen und die technische Infrastruktur geht.
 
 ---
 
@@ -18,14 +18,14 @@ Die Aufgabenverteilung zwischen Schule (Freistaat Bayern / Lehrkräfte) und Sach
 
 Vereinfacht lässt sich sagen: **Die Schule pädagogisiert, der Sachaufwandsträger technisiert.**
 
-| Bereich | Pädagogische Systembetreuung (Schule / Du) | Technische Systembetreuung (Sachaufwandsträger / IT) |
+| Bereich | Pädagogische Systembetreuung (Schule) | Technische Systembetreuung (Sachaufwandsträger / IT) |
 | :--- | :--- | :--- |
 | **Zuständigkeit** | Didaktisch-pädagogisches Konzept | Bereitstellung & Wartung der Infrastruktur |
 | **Typische Aufgaben** | <ul><li>Einweisung des Kollegiums</li><li>Vergabe von pädagogischen Rechten</li><li>Beratung bei Softwareauswahl</li></ul> | <ul><li>Beschaffung von PCs, Tablets & Servern</li><li>Netzwerk- und WLAN-Einrichtung</li><li>Updates & Datensicherung (Backup)</li></ul> |
 | **Schnittstelle** | Erfassung von Fehlern, Weitergabe an den IT-Ansprechpartner | Behebung von tiefergehenden Hard- und Softwareproblemen |
 
 :::info Wichtig zu wissen
-Alles, was über die reine Nutzung und einfache First-Level-Tätigkeiten (wie z. B. das Zurücksetzen eines Schülerpassworts) hinausgeht, liegt in der Verantwortung des Sachaufwandsträgers. Du musst und darfst keine Server eigenmächtig konfigurieren oder Netzwerkkabel im Gebäude verlegen.
+Alles, was über die reine Nutzung und einfache First-Level-Tätigkeiten (wie z. B. das Zurücksetzen eines Schülerpassworts) hinausgeht, liegt in der Verantwortung des Sachaufwandsträgers. Server eigenmächtig zu konfigurieren oder Netzwerkkabel im Gebäude zu verlegen, gehört ausdrücklich nicht zu den Aufgaben der Systembetreuung.
 In der Praxis wird man als Systembetreuer auch mal die eine oder andere Aufgabe des Sachaufwandsträgers übernehmen. Die Zeit, die es braucht, um ein vernünftiges Ticket zu schreiben, ist oft dieselbe, wenn man das Problem direkt selbst löst.
 :::
 
@@ -33,13 +33,13 @@ In der Praxis wird man als Systembetreuer auch mal die eine oder andere Aufgabe 
 
 ## Tipps für eine gelungene Zusammenarbeit
 
-Die Erfahrung zeigt: Die IT einer Schule steht und fällt mit der Beziehung zwischen der Schulleitung, dir (als pädagogischer Systembetreuung) und den IT-Verantwortlichen im Rathaus. 
+Die Erfahrung zeigt: Die IT einer Schule steht und fällt mit der Beziehung zwischen Schulleitung, pädagogischer Systembetreuung und den IT-Verantwortlichen im Rathaus. 
 
 ### 1. Kurze Wege, aber datenschutzkonform
 Ein schneller Kommunikationskanal bewirkt Wunder. 
 
-:::tip Unser Praxis-Tipp
-Nutze für den schnellen Dienstweg idealerweise DSGVO-konforme Dienste wie die Schul-E-Mail, ein gemeinsames Ticketsystem oder vereinbare feste Telefonzeiten mit den Technikern.
+:::tip Praxis-Tipp
+Für den schnellen Dienstweg eignen sich DSGVO-konforme Dienste wie die Schul-E-Mail, ein gemeinsames Ticketsystem oder feste Telefonzeiten mit den Technikern.
 :::
 
 :::danger Achtung bei WhatsApp
@@ -50,8 +50,8 @@ Auch wenn es pragmatisch erscheint: Die Absprache über private WhatsApp-Gruppen
 Wenn  größere Anschaffungen geplant sind (z. B. einen neuen Satz iPads, Beamer oder die Modernisierung des Computerraums), laufen diese Gelder über den Haushalt der Gemeinde.
 
 :::note Pro-Tipp für die Budgetierung
-Kommunen planen ihre Haushalte meist im **Herbst** für das darauffolgende Jahr. Melde größere Wünsche daher rechtzeitig im **Frühjahr oder Sommer** an, damit die IT-Verantwortlichen die Kosten rechtzeitig in den Haushaltsplan einstellen können. Eine Anschaffung ist natürlich nie garantiert, aber auch der ITler der Gemeinde will i.d.R. nur das Beste für die Ausstattung.
+Kommunen planen ihre Haushalte meist im **Herbst** für das darauffolgende Jahr. Größere Wünsche sollten daher rechtzeitig im **Frühjahr oder Sommer** angemeldet werden, damit die IT-Verantwortlichen die Kosten rechtzeitig in den Haushaltsplan einstellen können. Eine Anschaffung ist natürlich nie garantiert, aber auch der ITler der Gemeinde will i.d.R. nur das Beste für die Ausstattung.
 :::
 
 ### 3. Einbindung externer Dienstleister
-Häufig lagert der Sachaufwandsträger den technischen Support ganz oder teilweise an externe IT-Firmen aus. Lasse dir die direkten Kontaktdaten und Zuständigkeiten dieser Dienstleister geben. So kannst du bei einem Netzausfall im Schulhaus oder anderen dringlichen Problemen direkt dort nachfragen, anstatt den Umweg über den Sachaufwandträger gehen zu müssen. 
+Häufig lagert der Sachaufwandsträger den technischen Support ganz oder teilweise an externe IT-Firmen aus. Es empfiehlt sich, die direkten Kontaktdaten und Zuständigkeiten dieser Dienstleister zu erfragen. So kann bei einem Netzausfall im Schulhaus oder anderen dringlichen Problemen direkt dort nachgefragt werden, ohne Umweg über den Sachaufwandsträger. 

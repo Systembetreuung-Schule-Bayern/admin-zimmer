@@ -31,7 +31,7 @@ Neu zum Schuljahr 2026/27 sind u. a. eine Desktop-App für ViKo, KI-Funktionen i
 
 ## Hilfe für ByCS-Admins
 
-* **E-Mail-Support:** support@bycs.de. Schreibe **„ByCS-Administration“** in den Betreff, dann wird die Anfrage bevorzugt bearbeitet.
+* **E-Mail-Support:** support@bycs.de. Mit **„ByCS-Administration“** im Betreff wird die Anfrage bevorzugt bearbeitet.
 * **Telefon nur für ByCS-Admins:** 089 660677071 (für dringende Fragen zur Nutzerdatenpflege)
 * **Anleitungen:** Bereich „ByCS-Admins“ auf [bycs.de](https://www.bycs.de)
 * **Selbstlernkurs für ByCS-Admins:** [bycs.link/Zertifikatskurs-neu](https://bycs.link/Zertifikatskurs-neu)
@@ -39,7 +39,7 @@ Neu zum Schuljahr 2026/27 sind u. a. eine Desktop-App für ViKo, KI-Funktionen i
 * **Austausch:** schule.digital-Community
 
 :::note Stand
-Angaben laut Kontaktbrief des ISB vom 20.07.2026. Telefonnummern und Links ändern sich gelegentlich. Prüfe im Zweifel auf bycs.de.
+Angaben laut Kontaktbrief des ISB vom 20.07.2026. Telefonnummern und Links ändern sich gelegentlich. Im Zweifel gilt der aktuelle Stand auf bycs.de.
 :::
 
 ---
