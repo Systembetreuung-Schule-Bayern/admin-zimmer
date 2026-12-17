@@ -31,13 +31,7 @@ Weitere Informationen: [GitHub General Privacy Statement](https://docs.github.co
 
 ## 3. Weiterleitungsdomains
 
-Die Adressen systembetreuung-schule-bayern.de, systembetreuung-schule.de und it-schule-bayern.de leiten automatisch auf diese Seite weiter. Die Weiterleitung übernimmt der Domain-Anbieter **Dynadot Inc.** (USA). Rufen Sie eine dieser Adressen auf, verarbeitet Dynadot dabei technisch notwendige Daten wie Ihre IP-Adresse und Angaben zu Ihrem Browser.
-
-**Rechtsgrundlage** ist Art. 6 Abs. 1 lit. f DSGVO. Mein berechtigtes Interesse ist, dass die Seite auch unter diesen Adressen erreichbar ist.
-
-Dynadot ist nicht unter dem EU-U.S. Data Privacy Framework zertifiziert. Für die USA besteht für Dynadot also kein Angemessenheitsbeschluss. Wenn Sie das vermeiden möchten, rufen Sie die Seite direkt unter **systembetreuung-bayern.de** auf. Dann ist Dynadot nicht beteiligt.
-
-Weitere Informationen: [Datenschutzerklärung von Dynadot](https://www.dynadot.com/terms-of-use?redirect=part2).
+Die Adressen systembetreuung-schule-bayern.de, systembetreuung-schule.de und it-schule-bayern.de leiten automatisch auf diese Seite weiter. Die Weiterleitungsseiten liegen ebenfalls bei GitHub Pages. Es gilt deshalb dasselbe wie in Abschnitt 2.
 
 ## 4. Keine Cookies, kein Tracking
 
