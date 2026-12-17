@@ -1,30 +1,469 @@
-/**
- * Any CSS included here will be global. The classic template
- * bundles Infima by default. Infima is a CSS framework designed to
- * work well for content-centric websites.
+/*
+ * Gestaltung Admin-Zimmer
+ * Ruhige, technische Optik: kühles Grau-Blau, ein Akzent (Petrol / Cyan), IBM Plex.
+ * Alle Farben stehen hier als Variablen, getrennt für Hell- und Dunkelmodus.
  */
 
-/* You can override the default Infima variables here. */
 :root {
-  --ifm-color-primary: #2e8555;
-  --ifm-color-primary-dark: #29784c;
-  --ifm-color-primary-darker: #277148;
-  --ifm-color-primary-darkest: #205d3b;
-  --ifm-color-primary-light: #33925d;
-  --ifm-color-primary-lighter: #359962;
-  --ifm-color-primary-lightest: #3cad6e;
-  --ifm-code-font-size: 95%;
-  --docusaurus-highlighted-code-line-bg: rgba(0, 0, 0, 0.1);
+  /* Grundfarben hell */
+  --az-bg: #f5f7f9;
+  --az-surface: #ffffff;
+  --az-ink: #18222f;
+  --az-body: #2f3a48;
+  --az-muted: #5c6878;
+  --az-line: #dfe4ea;
+  --az-hover: #edf2f5;
+  --az-grid-dot: #c6d3dc;
+  --az-accent-soft: #e4f0f3;
+
+  /* Akzent Petrol */
+  --ifm-color-primary: #1d6f86;
+  --ifm-color-primary-dark: #1a6479;
+  --ifm-color-primary-darker: #195e72;
+  --ifm-color-primary-darkest: #144d5e;
+  --ifm-color-primary-light: #207a93;
+  --ifm-color-primary-lighter: #22809a;
+  --ifm-color-primary-lightest: #2791ae;
+
+  --ifm-background-color: var(--az-bg);
+  --ifm-background-surface-color: var(--az-surface);
+  --ifm-font-color-base: var(--az-body);
+  --ifm-heading-color: var(--az-ink);
+  --ifm-color-emphasis-300: var(--az-line);
+  --ifm-toc-border-color: var(--az-line);
+  --ifm-hr-border-color: var(--az-line);
+  --ifm-table-border-color: var(--az-line);
+  --ifm-table-stripe-background: transparent;
+  --ifm-table-head-background: var(--az-hover);
+
+  /* Schrift */
+  --ifm-font-family-base: 'IBM Plex Sans', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  --ifm-heading-font-family: var(--ifm-font-family-base);
+  --ifm-font-family-monospace: 'IBM Plex Mono', ui-monospace, 'SFMono-Regular', Consolas, monospace;
+  --ifm-font-size-base: 106.25%; /* 17px */
+  --ifm-line-height-base: 1.68;
+  --ifm-heading-font-weight: 600;
+  --ifm-h1-font-size: 2.25rem;
+  --ifm-h2-font-size: 1.5rem;
+  --ifm-h3-font-size: 1.2rem;
+  --ifm-h4-font-size: 1.05rem;
+  --ifm-font-weight-bold: 600;
+  --ifm-code-font-size: 90%;
+  --ifm-code-background: var(--az-hover);
+  --ifm-code-border-radius: 4px;
+
+  /* Elemente */
+  --ifm-navbar-height: 3.75rem;
+  --ifm-navbar-background-color: rgba(245, 247, 249, 0.85);
+  --ifm-navbar-shadow: none;
+  --ifm-navbar-link-color: var(--az-body);
+  --ifm-global-radius: 8px;
+  --ifm-button-border-radius: 8px;
+  --ifm-link-decoration: none;
+  --ifm-link-hover-decoration: underline;
+  --ifm-menu-color: var(--az-body);
+  --ifm-menu-color-background-active: var(--az-accent-soft);
+  --ifm-menu-color-background-hover: var(--az-hover);
+  --ifm-footer-background-color: var(--az-surface);
+  --docusaurus-highlighted-code-line-bg: rgba(29, 111, 134, 0.1);
+  --doc-sidebar-width: 290px !important;
 }
 
-/* For readability concerns, you should choose a lighter palette in dark mode. */
-[data-theme='dark'] {
-  --ifm-color-primary: #25c2a0;
-  --ifm-color-primary-dark: #21af90;
-  --ifm-color-primary-darker: #1fa588;
-  --ifm-color-primary-darkest: #1a8870;
-  --ifm-color-primary-light: #29d5b0;
-  --ifm-color-primary-lighter: #32d8b4;
-  --ifm-color-primary-lightest: #4fddbf;
-  --docusaurus-highlighted-code-line-bg: rgba(0, 0, 0, 0.3);
+html[data-theme='dark'] {
+  /* Grundfarben dunkel: tiefes Schiefer-Blau statt Schwarz */
+  --az-bg: #0f1620;
+  --az-surface: #141d29;
+  --az-ink: #e6ebf1;
+  --az-body: #c4ced9;
+  --az-muted: #8e9cae;
+  --az-line: #243142;
+  --az-hover: #1b2634;
+  --az-grid-dot: #2c3c50;
+  --az-accent-soft: #17303a;
+
+  /* Akzent Cyan, gedämpft */
+  --ifm-color-primary: #6cc3d5;
+  --ifm-color-primary-dark: #52b8cd;
+  --ifm-color-primary-darker: #45b2c9;
+  --ifm-color-primary-darkest: #3299ae;
+  --ifm-color-primary-light: #86cedd;
+  --ifm-color-primary-lighter: #93d3e1;
+  --ifm-color-primary-lightest: #b9e3ec;
+
+  --ifm-background-color: var(--az-bg);
+  --ifm-background-surface-color: var(--az-surface);
+  --ifm-font-color-base: var(--az-body);
+  --ifm-heading-color: var(--az-ink);
+  --ifm-color-emphasis-300: var(--az-line);
+  --ifm-toc-border-color: var(--az-line);
+  --ifm-hr-border-color: var(--az-line);
+  --ifm-table-border-color: var(--az-line);
+  --ifm-table-head-background: var(--az-hover);
+  --ifm-menu-color: var(--az-body);
+  --ifm-menu-color-background-active: var(--az-accent-soft);
+  --ifm-menu-color-background-hover: var(--az-hover);
+  --ifm-footer-background-color: var(--az-surface);
+  --ifm-navbar-link-color: var(--az-body);
+  --ifm-navbar-background-color: rgba(15, 22, 32, 0.82);
+  --ifm-code-background: #1b2634;
+  --docusaurus-highlighted-code-line-bg: rgba(108, 195, 213, 0.12);
+}
+
+/* ---------- Grundlayout ---------- */
+
+body {
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+}
+
+::selection {
+  background: var(--az-accent-soft);
+  color: var(--az-ink);
+}
+
+:focus-visible {
+  outline: 2px solid var(--ifm-color-primary);
+  outline-offset: 2px;
+  border-radius: 4px;
+}
+
+/* ---------- Navigationsleiste ---------- */
+
+.navbar {
+  border-bottom: 1px solid var(--az-line);
+  -webkit-backdrop-filter: saturate(160%) blur(10px);
+  backdrop-filter: saturate(160%) blur(10px);
+}
+
+.navbar__brand {
+  margin-right: 1.5rem;
+}
+
+.navbar__logo {
+  height: 1.75rem;
+}
+
+.navbar__title {
+  font-weight: 600;
+  letter-spacing: -0.01em;
+  color: var(--az-ink);
+}
+
+.navbar__link {
+  font-size: 0.95rem;
+  font-weight: 500;
+}
+
+/* Suchfeld/Schalter dezenter */
+.navbar .clean-btn {
+  border-radius: 8px;
+}
+
+/* ---------- Seitenleiste ---------- */
+
+.theme-doc-sidebar-container {
+  border-right: 1px solid var(--az-line) !important;
+}
+
+.menu {
+  padding: 1rem 0.75rem !important;
+  font-size: 0.925rem;
+}
+
+.menu__link {
+  border-radius: 6px;
+  padding: 0.35rem 0.75rem;
+  line-height: 1.4;
+}
+
+.menu__list-item-collapsible {
+  border-radius: 6px;
+}
+
+/* Hauptkapitel kräftiger, Unterseiten ruhiger */
+.theme-doc-sidebar-menu > .menu__list-item > .menu__list-item-collapsible > .menu__link,
+.theme-doc-sidebar-menu > .menu__list-item > .menu__link {
+  font-weight: 500;
+  color: var(--az-ink);
+}
+
+.menu__list .menu__list {
+  margin-top: 0.15rem;
+  margin-left: 0.9rem;
+  padding-left: 0.4rem;
+  border-left: 1px solid var(--az-line);
+}
+
+.menu__link--active:not(.menu__link--sublist) {
+  font-weight: 500;
+  color: var(--ifm-color-primary);
+}
+
+/* ---------- Inhalt ---------- */
+
+.theme-doc-markdown {
+  max-width: 46rem;
+}
+
+.markdown h1:first-child {
+  margin-bottom: 1.25rem;
+  letter-spacing: -0.02em;
+  line-height: 1.15;
+}
+
+.markdown h2 {
+  margin-top: 2.75rem;
+  letter-spacing: -0.01em;
+}
+
+.markdown h3 {
+  margin-top: 2rem;
+}
+
+.markdown > p,
+.markdown li {
+  color: var(--az-body);
+}
+
+.markdown a:not(.button):not(.az-plain) {
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.2em;
+  text-decoration-color: color-mix(in srgb, var(--ifm-color-primary) 40%, transparent);
+}
+
+.markdown a:not(.button):not(.az-plain):hover {
+  text-decoration-color: currentColor;
+}
+
+/* Trennlinien zurückhaltend */
+.markdown hr {
+  margin: 2.5rem 0;
+  border: 0;
+  border-top: 1px solid var(--az-line);
+  background: none;
+  height: 0;
+}
+
+/* Zitate / Hinweise im Fließtext: nur Linie, keine Box */
+.markdown blockquote {
+  margin: 1.5rem 0;
+  padding: 0.25rem 0 0.25rem 1.1rem;
+  border-left: 3px solid var(--ifm-color-primary);
+  background: none;
+  color: var(--az-body);
+}
+
+/* Tabellen: luftig, nur horizontale Linien */
+.markdown table {
+  display: table;
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.95rem;
+}
+
+.markdown table thead tr {
+  border-bottom: 1px solid var(--az-line);
+}
+
+.markdown table th {
+  font-weight: 600;
+  color: var(--az-ink);
+  text-align: left;
+}
+
+.markdown table th,
+.markdown table td {
+  border: 0;
+  border-bottom: 1px solid var(--az-line);
+  padding: 0.65rem 0.9rem;
+  vertical-align: top;
+}
+
+.markdown table tr {
+  border: 0;
+  background: transparent;
+}
+
+@media (max-width: 700px) {
+  .markdown table {
+    display: block;
+    overflow-x: auto;
+  }
+}
+
+/* Code */
+code {
+  border: 0;
+  padding: 0.1em 0.35em;
+}
+
+.theme-code-block {
+  border: 1px solid var(--az-line);
+  box-shadow: none !important;
+}
+
+/* Hinweisboxen (Admonitions): flach, linke Linie, keine Symbole-Flut */
+.theme-admonition {
+  border: 1px solid var(--az-line);
+  border-left-width: 3px;
+  border-radius: 8px;
+  background: var(--az-surface);
+  box-shadow: none;
+  color: var(--az-body);
+}
+
+.theme-admonition [class*='admonitionHeading'] {
+  text-transform: none;
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: var(--az-ink);
+}
+
+.theme-admonition-note,
+.theme-admonition-info {
+  border-left-color: var(--ifm-color-primary);
+}
+
+.theme-admonition-tip {
+  border-left-color: #3f9b6e;
+}
+
+.theme-admonition-warning {
+  border-left-color: #c58a2b;
+}
+
+.theme-admonition-danger {
+  border-left-color: #c0504a;
+}
+
+/* Inhaltsverzeichnis rechts */
+.table-of-contents {
+  font-size: 0.85rem;
+}
+
+.table-of-contents__link {
+  color: var(--az-muted);
+}
+
+.table-of-contents__link--active {
+  color: var(--ifm-color-primary);
+  font-weight: 500;
+}
+
+/* Vor/zurück-Navigation und Kategorieübersichten flach halten */
+.pagination-nav__link,
+.card {
+  border: 1px solid var(--az-line);
+  border-radius: 10px;
+  background: var(--az-surface);
+  box-shadow: none;
+  transition: border-color 120ms ease;
+}
+
+.pagination-nav__link:hover,
+a.card:hover {
+  border-color: var(--ifm-color-primary);
+}
+
+.pagination-nav__sublabel {
+  color: var(--az-muted);
+  font-size: 0.8rem;
+}
+
+.theme-edit-this-page,
+.theme-last-updated {
+  font-size: 0.875rem;
+}
+
+/* Startseite: Brotkrumen überflüssig */
+.docs-doc-id-index .theme-doc-breadcrumbs {
+  display: none;
+}
+
+/* Knopf zum Einklappen der Seitenleiste */
+.theme-doc-sidebar-container button[class*='collapseSidebarButton'] {
+  background: transparent;
+  border-top: 1px solid var(--az-line);
+}
+
+.theme-doc-sidebar-container button[class*='collapseSidebarButton']:hover {
+  background: var(--az-hover);
+}
+
+/* Breadcrumbs */
+.breadcrumbs__link {
+  font-size: 0.85rem;
+  border-radius: 6px;
+}
+
+/* ---------- Schaltflächen ---------- */
+
+.button {
+  font-weight: 500;
+  padding: 0.6rem 1.15rem;
+  transition: background-color 120ms ease, border-color 120ms ease;
+}
+
+.button--primary {
+  color: #fff;
+}
+
+[data-theme='dark'] .button--primary {
+  color: #0f1620;
+}
+
+.button.button--secondary {
+  background: transparent;
+  border: 1px solid var(--az-line);
+  color: var(--az-ink);
+}
+
+.button.button--secondary:hover {
+  background: var(--az-hover);
+  border-color: var(--az-muted);
+  color: var(--az-ink);
+}
+
+/* ---------- Fußzeile ---------- */
+
+.footer {
+  border-top: 1px solid var(--az-line);
+  background-color: var(--az-surface);
+  color: var(--az-muted);
+  font-size: 0.9rem;
+  padding-top: 2.5rem;
+}
+
+.footer__title {
+  color: var(--az-ink);
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+.footer__link-item {
+  color: var(--az-muted);
+}
+
+.footer__link-item:hover {
+  color: var(--ifm-color-primary);
+}
+
+.footer__copyright {
+  color: var(--az-muted);
+  font-size: 0.8rem;
+}
+
+/* Externe-Link-Pfeil in der Fußzeile ausblenden */
+.footer svg[class*='iconExternalLink'] {
+  display: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    transition: none !important;
+  }
 }

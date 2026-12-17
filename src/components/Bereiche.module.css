@@ -1,0 +1,74 @@
+/* Inhaltsverzeichnis der Kapitel: Liste statt Kartenraster */
+.liste {
+  list-style: none;
+  margin: 0 0 1.75rem;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  column-gap: 2rem;
+  border-top: 1px solid var(--az-line);
+}
+
+.liste li {
+  margin: 0;
+  border-bottom: 1px solid var(--az-line);
+}
+
+.eintrag {
+  display: flex;
+  gap: 1rem;
+  align-items: baseline;
+  padding: 0.95rem 0.6rem;
+  margin: 0 -0.6rem;
+  border-radius: 8px;
+  color: inherit;
+  text-decoration: none;
+  transition: background-color 120ms ease;
+}
+
+.eintrag:hover {
+  text-decoration: none;
+  color: inherit;
+  background-color: var(--az-hover);
+}
+
+.nr {
+  flex: none;
+  width: 1.6rem;
+  font-family: var(--ifm-font-family-monospace);
+  font-size: 0.8rem;
+  color: var(--az-muted);
+}
+
+.text {
+  display: flex;
+  flex-direction: column;
+  gap: 0.15rem;
+}
+
+.titel {
+  font-weight: 600;
+  color: var(--az-ink);
+}
+
+.eintrag:hover .titel {
+  color: var(--ifm-color-primary);
+}
+
+.frage {
+  font-size: 0.925rem;
+  line-height: 1.45;
+  color: var(--az-muted);
+}
+
+@media (max-width: 860px) {
+  .liste {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .eintrag {
+    transition: none;
+  }
+}

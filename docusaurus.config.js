@@ -7,7 +7,7 @@ import {themes as githubThemes} from 'prism-react-renderer';
 const config = {
   title: 'Admin-Zimmer',
   tagline: 'Infos für pädagogische Systembetreuer an Grund- und Mittelschulen in Bayern',
-  favicon: 'img/favicon.ico',
+  favicon: 'img/favicon.svg',
 
   // Setze hier deine exakte GitHub-Webseiten-URL ein
   url: 'https://systembetreuung-bayern.de',
@@ -49,7 +49,7 @@ const config = {
           priority: 0.5,
         },
         theme: {
-          customCss: './src/css/custom.css',
+          customCss: ['./src/css/fonts.css', './src/css/custom.css'],
         },
       }),
     ],
@@ -61,6 +61,9 @@ const config = {
       {name: 'description', content: 'Admin-Zimmer: Praxiswissen für pädagogische Systembetreuer an Grund- und Mittelschulen in Bayern. Rechtsgrundlagen, Förderprogramme, ByCS, DSDZ, Technik und Checklisten.'},
       {name: 'keywords', content: 'Systembetreuung, Systembetreuer, pädagogische Systembetreuung, Bayern, Grundschule, Mittelschule, ByCS, mebis, DSDZ, SchulMobE, Vier-Säulen-Zuschuss, Schul-IT'},
     ],
+    colorMode: {
+      respectPrefersColorScheme: true,
+    },
     docs: {
       sidebar: {
         hideable: true,
@@ -72,6 +75,9 @@ const config = {
       logo: {
         alt: 'Admin-Zimmer Logo',
         src: 'img/logo.svg',
+        srcDark: 'img/logo-dark.svg',
+        width: 28,
+        height: 28,
       },
       items: [
         // Der Reiter "Wissen" ist hier entfernt, da die Doku jetzt die gesamte Seite ist.
@@ -83,7 +89,7 @@ const config = {
       ],
     },
     footer: {
-      style: 'dark',
+      style: 'light',
       links: [
         {
           title: 'Rechtliches',
@@ -105,7 +111,7 @@ const config = {
     },
     prism: {
       theme: githubThemes.github,
-      darkTheme: githubThemes.dracula,
+      darkTheme: githubThemes.oceanicNext,
     },
   },
 };
