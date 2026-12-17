@@ -2,7 +2,7 @@
 
 Infoseite für pädagogische Systembetreuer an Grund- und Mittelschulen in Bayern. Gebaut mit [Docusaurus](https://docusaurus.io/).
 
-Live: https://systembetreuung-schule-bayern.github.io/admin-zimmer/
+Live: https://systembetreuung-bayern.de (Weiterleitungen: systembetreuung-schule-bayern.de, systembetreuung-schule.de)
 
 ## So funktioniert das Veröffentlichen
 
@@ -15,7 +15,7 @@ Lokal testen (Node 20):
 
 ```bash
 npm ci
-npm start        # Vorschau unter http://localhost:3000/admin-zimmer/
+npm start        # Vorschau unter http://localhost:3000/
 npm run build    # vollständiger Build mit Linkprüfung
 ```
 
@@ -54,7 +54,7 @@ Quelle: [GitHub Docs: Managing a custom domain](https://docs.github.com/en/pages
    | AAAA | @ | 2606:50c0:8003::153 |
    | CNAME | www | systembetreuung-schule-bayern.github.io |
 
-5. **Seite umstellen** (macht Claude per Pull Request): in `docusaurus.config.js` `url` auf die neue Domain und `baseUrl` auf `/` setzen, Datei `static/CNAME` mit dem Domainnamen anlegen, Sitemap-Adresse in `static/robots.txt` anpassen.
+5. **Seite umstellen** (erledigt): `url` = `https://systembetreuung-bayern.de`, `baseUrl` = `/`, Datei `static/CNAME`, Sitemap-Adresse in `static/robots.txt`.
 6. Nach bis zu 24 Stunden unter Settings → Pages **„Enforce HTTPS“** aktivieren.
 
 ## Bei Google anmelden (Search Console)
