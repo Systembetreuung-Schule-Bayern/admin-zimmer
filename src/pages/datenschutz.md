@@ -1,6 +1,6 @@
 ---
 title: Datenschutzerklärung
-description: Datenschutzerklärung des Admin-Zimmers
+description: Datenschutzerklärung von Systembetreuung kompakt
 ---
 
 # Datenschutzerklärung

@@ -5,9 +5,9 @@ import {themes as githubThemes} from 'prism-react-renderer';
 
 /** @type {import('@docusaurus/types').Config} */
 const config = {
-  title: 'Admin-Zimmer',
+  title: 'Systembetreuung kompakt',
   tagline: 'Infos für pädagogische Systembetreuer an Grund- und Mittelschulen in Bayern',
-  favicon: 'img/favicon.ico',
+  favicon: 'img/favicon.svg',
 
   // Setze hier deine exakte GitHub-Webseiten-URL ein
   url: 'https://systembetreuung-bayern.de',
@@ -49,18 +49,41 @@ const config = {
           priority: 0.5,
         },
         theme: {
-          customCss: './src/css/custom.css',
+          customCss: ['./src/css/fonts.css', './src/css/custom.css'],
         },
       }),
+    ],
+  ],
+
+  clientModules: ['./src/clientModules/detailsAnker.js'],
+
+  themes: [
+    [
+      // Suche läuft komplett im Browser: Der Suchindex wird beim Build erzeugt und mit ausgeliefert.
+      '@easyops-cn/docusaurus-search-local',
+      {
+        hashed: true,
+        language: ['de'],
+        docsRouteBasePath: '/',
+        indexBlog: false,
+        indexPages: false,
+        searchBarShortcutHint: true,
+        searchBarPosition: 'right',
+        highlightSearchTermsOnTargetPage: false,
+        explicitSearchResultPath: true,
+      },
     ],
   ],
 
   themeConfig: {
     // Standard-Metadaten für Suchmaschinen (jede Seite kann eine eigene description im Frontmatter haben)
     metadata: [
-      {name: 'description', content: 'Admin-Zimmer: Praxiswissen für pädagogische Systembetreuer an Grund- und Mittelschulen in Bayern. Rechtsgrundlagen, Förderprogramme, ByCS, DSDZ, Technik und Checklisten.'},
+      {name: 'description', content: 'Systembetreuung kompakt: Praxiswissen für pädagogische Systembetreuer an Grund- und Mittelschulen in Bayern. Rechtsgrundlagen, Förderprogramme, ByCS, DSDZ, Technik und Checklisten.'},
       {name: 'keywords', content: 'Systembetreuung, Systembetreuer, pädagogische Systembetreuung, Bayern, Grundschule, Mittelschule, ByCS, mebis, DSDZ, SchulMobE, Vier-Säulen-Zuschuss, Schul-IT'},
     ],
+    colorMode: {
+      respectPrefersColorScheme: true,
+    },
     docs: {
       sidebar: {
         hideable: true,
@@ -68,28 +91,54 @@ const config = {
     },
     // Hier wird das obere Menü (Navbar) definiert
     navbar: {
-      title: 'Admin-Zimmer',
+      title: 'Systembetreuung kompakt',
+      hideOnScroll: false,
       logo: {
-        alt: 'Admin-Zimmer Logo',
+        alt: '',
         src: 'img/logo.svg',
+        srcDark: 'img/logo-dark.svg',
+        width: 28,
+        height: 28,
       },
       items: [
-        // Der Reiter "Wissen" ist hier entfernt, da die Doku jetzt die gesamte Seite ist.
+        {
+          type: 'dropdown',
+          label: 'Themen',
+          position: 'left',
+          items: [
+            {label: 'Einstieg', to: '/einstieg/erste-schritte'},
+            {label: 'Rolle und Recht', to: '/rolle-recht/aufgaben-dienstordnung'},
+            {label: 'Finanzierung', to: '/finanzierung/foerderprogramme'},
+            {label: 'Organisation', to: '/organisation/ticketsystem'},
+            {label: 'DSDZ', to: '/dsdz/grundlagen'},
+            {label: 'Technik', to: '/technik/votum'},
+            {label: 'ByCS', to: '/bycs/ueberblick'},
+            {label: 'Software', to: '/software/dienstliche-werkzeuge'},
+            {label: 'Fortbildung und Beratung', to: '/fortbildung/schulnetz'},
+            {label: 'Vorlagen und Checklisten', to: '/vorlagen/uebergabe'},
+          ],
+        },
+        {label: 'Erste Schritte', to: '/einstieg/erste-schritte', position: 'left'},
+        {label: 'Vorlagen', to: '/vorlagen/uebergabe', position: 'left'},
+        {label: 'FAQ', to: '/faq', position: 'left'},
+        {type: 'search', position: 'right'},
         {
           href: 'https://github.com/Systembetreuung-Schule-Bayern/admin-zimmer',
-          label: 'GitHub',
           position: 'right',
+          className: 'navbar-github',
+          'aria-label': 'Quelltext auf GitHub',
         },
       ],
     },
     footer: {
-      style: 'dark',
+      style: 'light',
       links: [
         {
-          title: 'Rechtliches',
+          title: 'Einstieg',
           items: [
-            {label: 'Impressum', to: '/impressum'},
-            {label: 'Datenschutz', to: '/datenschutz'},
+            {label: 'Erste Schritte im Amt', to: '/einstieg/erste-schritte'},
+            {label: 'Häufige Fragen', to: '/faq'},
+            {label: 'Vorlagen und Checklisten', to: '/vorlagen/uebergabe'},
           ],
         },
         {
@@ -100,12 +149,26 @@ const config = {
             {label: 'SCHULNETZ (ALP)', href: 'https://schulnetz.alp.dillingen.de'},
           ],
         },
+        {
+          title: 'Mitmachen',
+          items: [
+            {label: 'Quelltext auf GitHub', href: 'https://github.com/Systembetreuung-Schule-Bayern/admin-zimmer'},
+            {label: 'Fehler melden', href: 'https://github.com/Systembetreuung-Schule-Bayern/admin-zimmer/issues'},
+          ],
+        },
+        {
+          title: 'Rechtliches',
+          items: [
+            {label: 'Impressum', to: '/impressum'},
+            {label: 'Datenschutz', to: '/datenschutz'},
+          ],
+        },
       ],
-      copyright: `Copyright © ${new Date().getFullYear()} Admin-Zimmer. Systembetreuung Schule Bayern.`,
+      copyright: `© ${new Date().getFullYear()} Systembetreuung kompakt. Private Seite eines Systembetreuers, kein Angebot des Kultusministeriums.`,
     },
     prism: {
       theme: githubThemes.github,
-      darkTheme: githubThemes.dracula,
+      darkTheme: githubThemes.oceanicNext,
     },
   },
 };

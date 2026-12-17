@@ -1,0 +1,12 @@
+/*
+ * Schriften werden selbst gehostet (npm-Pakete @fontsource, OFL-Lizenz) und beim Build
+ * mit ausgeliefert. Es werden keine Schriften von Servern Dritter geladen.
+ * Nur der Zeichensatz "latin" (enthält ä, ö, ü, ß, €).
+ */
+@import '@fontsource/ibm-plex-sans/latin-400.css';
+@import '@fontsource/ibm-plex-sans/latin-400-italic.css';
+@import '@fontsource/ibm-plex-sans/latin-500.css';
+@import '@fontsource/ibm-plex-sans/latin-600.css';
+@import '@fontsource/ibm-plex-mono/latin-400.css';
+@import '@fontsource/ibm-plex-mono/latin-500.css';
+@import '@fontsource/ibm-plex-mono/latin-600.css';

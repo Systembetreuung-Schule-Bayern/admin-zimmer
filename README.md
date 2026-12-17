@@ -1,4 +1,4 @@
-# Admin-Zimmer
+# Systembetreuung kompakt
 
 Infoseite für pädagogische Systembetreuer an Grund- und Mittelschulen in Bayern. Gebaut mit [Docusaurus](https://docusaurus.io/).
 
