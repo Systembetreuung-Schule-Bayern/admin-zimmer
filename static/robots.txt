@@ -1,4 +1,6 @@
 User-agent: *
 Allow: /
+# Seite der Volltextsuche: keine eigenen Inhalte
+Disallow: /search
 
 Sitemap: https://systembetreuung-bayern.de/sitemap.xml

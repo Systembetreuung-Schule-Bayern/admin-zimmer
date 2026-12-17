@@ -1,4 +1,5 @@
 ---
+title: "Förderprogramme für die Schul-IT in Bayern"
 sidebar_position: 2
 sidebar_label: "Förderprogramme"
 description: "Förderprogramme für die Schul-IT in Bayern: Vier-Säulen-Zuschuss ab 2027 mit Beträgen für Grund- und Mittelschulen, SchulMobE, DigitalPakt 2.0."

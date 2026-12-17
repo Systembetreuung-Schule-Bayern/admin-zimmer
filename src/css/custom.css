@@ -790,3 +790,12 @@ html[data-theme='dark'] .button--primary {
     white-space: nowrap;
   }
 }
+
+/* Änderungsdatum („Letztes Update am …“): auf der Startseite ausblenden, auf Inhaltsseiten dezent */
+html.docs-doc-id-index .theme-doc-footer {
+  display: none;
+}
+.theme-last-updated {
+  color: var(--az-muted);
+  font-size: 0.85rem;
+}

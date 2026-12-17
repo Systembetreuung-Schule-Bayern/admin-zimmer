@@ -1,4 +1,5 @@
 ---
+title: "Digitale Schule der Zukunft (DSDZ): Grundlagen"
 sidebar_position: 1
 sidebar_label: "Grundlagen"
 description: "Digitale Schule der Zukunft (DSDZ) an bayerischen Mittelschulen: Jahrgangsstufen, Zuschuss von 350 Euro, Voraussetzungen."

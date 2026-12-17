@@ -1,4 +1,5 @@
 ---
+title: "DSDZ: Rechtliches zu Schülergeräten"
 sidebar_position: 3
 sidebar_label: "Rechtliches"
 description: "DSDZ rechtlich: Nutzungsordnung, Kontrolle privater Schülergeräte, Einbehalten, Fotos und Datenschutz."

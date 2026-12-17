@@ -30,6 +30,10 @@ const config = {
   i18n: {
     defaultLocale: 'de',
     locales: ['de'],
+    // de-DE ergibt <html lang="de-DE"> und og:locale de_DE
+    localeConfigs: {
+      de: {htmlLang: 'de-DE'},
+    },
   },
 
   presets: [
@@ -40,12 +44,18 @@ const config = {
         docs: {
           sidebarPath: './sidebars.js',
           // ZAUBERTRICK: Die Dokumentation liegt nun direkt auf der Startseite (/)
-          routeBasePath: '/', 
+          routeBasePath: '/',
+          // Datum der letzten Änderung (aus der Git-Historie) auf jeder Seite und als lastmod in der Sitemap
+          showLastUpdateTime: true,
         },
         blog: false, // Deaktiviert den Blog, da wir nur die Doku wollen
         sitemap: {
-          changefreq: 'weekly',
-          priority: 0.5,
+          // Google wertet changefreq und priority nicht aus, lastmod dagegen schon (wenn es stimmt)
+          lastmod: 'date',
+          changefreq: null,
+          priority: null,
+          // Die Suchseite ist für Suchmaschinen nicht relevant
+          ignorePatterns: ['/search'],
         },
         theme: {
           customCss: ['./src/css/fonts.css', './src/css/custom.css'],
@@ -53,6 +63,8 @@ const config = {
       }),
     ],
   ],
+
+  plugins: ['./src/plugins/llms-txt.js'],
 
   clientModules: ['./src/clientModules/detailsAnker.js'],
 
@@ -75,10 +87,13 @@ const config = {
   ],
 
   themeConfig: {
-    // Standard-Metadaten für Suchmaschinen (jede Seite kann eine eigene description im Frontmatter haben)
+    // Vorschaubild für geteilte Links (Messenger, E-Mail, soziale Netzwerke), 1200 × 630 px
+    image: 'img/og-bild.png',
+    // Standard-Metadaten für Suchmaschinen (jede Seite hat eine eigene description im Frontmatter)
     metadata: [
+      {property: 'og:site_name', content: 'Systembetreuung kompakt'},
+      {property: 'og:image:alt', content: 'Systembetreuung kompakt: Praxiswissen für pädagogische Systembetreuer an Schulen in Bayern'},
       {name: 'description', content: 'Systembetreuung kompakt: Praxiswissen für pädagogische Systembetreuer an Grund- und Mittelschulen in Bayern. Rechtsgrundlagen, Förderprogramme, ByCS, DSDZ, Technik und Checklisten.'},
-      {name: 'keywords', content: 'Systembetreuung, Systembetreuer, pädagogische Systembetreuung, Bayern, Grundschule, Mittelschule, ByCS, mebis, DSDZ, SchulMobE, Vier-Säulen-Zuschuss, Schul-IT'},
     ],
     colorMode: {
       respectPrefersColorScheme: true,

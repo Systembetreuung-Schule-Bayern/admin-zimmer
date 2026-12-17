@@ -1,4 +1,5 @@
 ---
+title: "Datenschutz in der Systembetreuung"
 sidebar_position: 3
 sidebar_label: "Datenschutz"
 description: "Datenschutz an bayerischen Schulen für Systembetreuer: Rechtsgrundlagen, Datenschutzbeauftragter, Berechtigungen, private Geräte."

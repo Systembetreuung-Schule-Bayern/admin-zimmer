@@ -1,5 +1,6 @@
 import React from 'react';
 import Link from '@docusaurus/Link';
+import Head from '@docusaurus/Head';
 import useDocusaurusContext from '@docusaurus/useDocusaurusContext';
 import {useAllDocsData} from '@docusaurus/plugin-content-docs/client';
 import {Search, ArrowUpRight, Check} from 'lucide-react';
@@ -219,8 +220,21 @@ function Hinweise() {
 export default function Startseite() {
   const {siteConfig} = useDocusaurusContext();
   const {zaehler, gesamt} = useSeitenProKapitel();
+  // Strukturierte Daten (schema.org) für die Startseite: Name der Website und Sprache,
+  // damit Suchmaschinen den Seitennamen „Systembetreuung kompakt“ korrekt anzeigen.
+  const webseite = {
+    '@context': 'https://schema.org',
+    '@type': 'WebSite',
+    name: siteConfig.title,
+    url: `${siteConfig.url}/`,
+    inLanguage: 'de-DE',
+    description: siteConfig.tagline,
+  };
   return (
     <div className={styles.seite}>
+      <Head>
+        <script type="application/ld+json">{JSON.stringify(webseite)}</script>
+      </Head>
       <Hero titel={siteConfig.title} seiten={gesamt} />
       <Kapitel zaehler={zaehler} />
       <Schnellzugriff />
