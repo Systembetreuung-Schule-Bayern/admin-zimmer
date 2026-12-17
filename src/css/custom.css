@@ -553,6 +553,92 @@ code {
   border-left-color: #f85149;
 }
 
+/* Aufklapp-Boxen (z. B. FAQ): Frage deutlich als Zeile, Antwort darunter abgesetzt */
+.theme-doc-markdown details {
+  --docusaurus-details-decoration-color: var(--az-line);
+  margin: 0 0 0.6rem;
+  padding: 0;
+  border: 1px solid var(--az-line);
+  border-radius: 12px;
+  background: var(--az-surface);
+  color: var(--az-body);
+  box-shadow: none;
+  transition: border-color 150ms ease;
+  scroll-margin-top: calc(var(--ifm-navbar-height) + 1rem);
+}
+
+.theme-doc-markdown details:hover {
+  border-color: var(--az-line-strong);
+}
+
+.theme-doc-markdown details[data-collapsed='false'] {
+  border-color: color-mix(in srgb, var(--ifm-color-primary) 55%, var(--az-line));
+}
+
+.theme-doc-markdown details > summary {
+  position: relative;
+  padding: 0.95rem 3rem 0.95rem 1.15rem;
+  font-weight: 600;
+  font-size: 1rem;
+  line-height: 1.45;
+  color: var(--az-ink);
+  cursor: pointer;
+  list-style: none;
+}
+
+.theme-doc-markdown details > summary::-webkit-details-marker {
+  display: none;
+}
+
+/* Pfeil rechts statt Dreieck links */
+.theme-doc-markdown details > summary::before {
+  content: '';
+  position: absolute;
+  left: auto;
+  right: 1.2rem;
+  top: 50%;
+  width: 0.55rem;
+  height: 0.55rem;
+  margin-top: -0.4rem;
+  border: solid var(--az-muted);
+  border-width: 0 2px 2px 0;
+  transform: rotate(45deg) !important;
+  transition: transform 200ms ease, border-color 150ms ease;
+}
+
+.theme-doc-markdown details[data-collapsed='false'] > summary::before {
+  transform: rotate(225deg) !important;
+  margin-top: -0.1rem;
+  border-color: var(--ifm-color-primary);
+}
+
+.theme-doc-markdown details > summary:hover {
+  color: var(--ifm-color-primary);
+}
+
+.theme-doc-markdown details > div > div {
+  margin-top: 0 !important;
+  padding: 0.9rem 1.15rem 1rem !important;
+  border-top: 1px solid var(--az-line) !important;
+  background: var(--az-bg);
+  border-radius: 0 0 12px 12px;
+}
+
+.theme-doc-markdown details > div > div > p:last-child {
+  margin-bottom: 0;
+  font-size: 0.92rem;
+  color: var(--az-muted);
+}
+
+.theme-doc-markdown details > div > div > p:only-child {
+  font-size: inherit;
+  color: var(--az-body);
+}
+
+.theme-doc-markdown h2 + details {
+  margin-top: 1rem;
+}
+
 /* Inhaltsverzeichnis rechts */
 .table-of-contents {
   font-size: 0.84rem;

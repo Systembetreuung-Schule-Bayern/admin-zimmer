@@ -55,6 +55,8 @@ const config = {
     ],
   ],
 
+  clientModules: ['./src/clientModules/detailsAnker.js'],
+
   themes: [
     [
       // Suche läuft komplett im Browser: Der Suchindex wird beim Build erzeugt und mit ausgeliefert.
