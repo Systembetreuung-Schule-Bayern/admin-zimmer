@@ -5,19 +5,21 @@ description: Impressum des Admin-Zimmers
 
 # Impressum
 
-:::danger Platzhalter
-Diese Seite ist noch nicht ausgefüllt. Bitte vor der Veröffentlichung ergänzen und alle Angaben in eckigen Klammern ersetzen.
-:::
+**Angaben gemäß § 5 DDG und verantwortlich für den Inhalt nach § 18 Abs. 2 MStV:**
 
-**Verantwortlich für den Inhalt** (§ 18 Abs. 2 MStV):
+Vinzenz Maximilian Stefan Mareis<br/>
+Systembetreuung-Schule-Bayern<br/>
+c/o Online-Impressum 14241<br/>
+Europaring 90<br/>
+53757 Sankt Augustin
 
-[Vorname Nachname]
-[Straße Hausnummer]
-[PLZ Ort]
+**Kontakt:**<br/>
+E-Mail: [systembetreuung-schule-bayern@mail.online-impressum.de](mailto:systembetreuung-schule-bayern@mail.online-impressum.de)<br/>
+Zweiter Kontaktweg und geprüftes Impressum: [mein.online-impressum.de/systembetreuung-schule-bayern](https://mein.online-impressum.de/systembetreuung-schule-bayern/#impressum)
 
-**Kontakt:**
-E-Mail: [E-Mail-Adresse]
-[Zweiter Kontaktweg, z. B. Telefon oder Kontaktformular]
+**Zuständige Aufsichtsbehörde:** Bayerische Landeszentrale für neue Medien (BLM), [blm.de](https://www.blm.de)
+
+Ich bin nicht bereit oder verpflichtet, an Streitbeilegungsverfahren vor einer Verbraucherschlichtungsstelle teilzunehmen.
 
 ---
 
