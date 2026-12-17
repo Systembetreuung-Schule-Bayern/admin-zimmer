@@ -44,15 +44,15 @@ function Hero({titel, seiten}) {
       <div className={styles.heroText}>
         <p className={styles.badge}>
           <span className={styles.badgePunkt} aria-hidden="true" />
-          Für pädagogische Systembetreuer an Grund- und Mittelschulen in Bayern
+          Pädagogische Systembetreuung an Grund- und Mittelschulen in Bayern
         </p>
         <h1 className={styles.titel}>
           {titel}
           <span className={styles.cursor} aria-hidden="true" />
         </h1>
         <p className={styles.lead}>
-          Der digitale Werkzeugkasten für Bayerns Grund- und Mittelschulen.
-          Von einem Systembetreuer. Für Systembetreuer.
+          Praxiswissen zur pädagogischen Systembetreuung: Rechtsgrundlagen, Finanzierung,
+          Technik, ByCS und Vorlagen, kompakt aufbereitet und mit Quellen belegt.
         </p>
 
         <Link to="/search" className={styles.suche} onClick={sucheOeffnen}>
@@ -98,7 +98,7 @@ function Hero({titel, seiten}) {
             ))}
           </ul>
           <Link className={styles.terminalLink} to="/einstieg/erste-schritte">
-            Ganze Anleitung öffnen
+            Zur vollständigen Anleitung
             <ArrowUpRight size={16} aria-hidden="true" />
           </Link>
         </div>
@@ -112,7 +112,7 @@ function Kapitel({zaehler}) {
     <section className={styles.abschnitt} aria-labelledby="kapitel">
       <div className={styles.abschnittKopf}>
         <h2 id="kapitel">Was findest du hier?</h2>
-        <p>Zehn Kapitel, sortiert nach den Fragen, die im Schulalltag wirklich kommen.</p>
+        <p>Zehn Kapitel, geordnet nach den Fragen, die im Schulalltag tatsächlich auftreten.</p>
       </div>
       <ul className={styles.karten}>
         {KAPITEL.map(({nr, ordner, titel, frage, to, Icon, breit}) => (
@@ -174,25 +174,25 @@ function Ziele() {
   return (
     <section className={styles.abschnitt} aria-labelledby="ziele">
       <div className={styles.abschnittKopf}>
-        <h2 id="ziele">Worum es hier geht</h2>
+        <h2 id="ziele">Ziel dieser Seite</h2>
         <p>
-          Die Systembetreuung an Schulen ist oft ein Spagat zwischen Technik, Pädagogik und
-          Bürokratie. Diese Seite soll vor allem Kolleginnen und Kollegen helfen, die neu im Amt
-          sind, und natürlich allen Interessierten.
+          Die pädagogische Systembetreuung verbindet Technik, Pädagogik und Verwaltung. Diese
+          Seite bündelt das dafür nötige Wissen an einem Ort, insbesondere für alle, die das Amt
+          neu übernehmen.
         </p>
       </div>
       <div className={styles.ziele}>
         <div>
-          <h3>Wissen bündeln statt isolieren</h3>
-          <p>Schluss mit verstreuten PDFs, veralteten E-Mails und Insellösungen. Hier entsteht ein zentraler Ort für alle relevanten Informationen.</p>
+          <h3>Wissen bündeln</h3>
+          <p>Informationen aus Bekanntmachungen, Förderrichtlinien und Fachstellen an einem zentralen Ort statt verteilt auf PDFs und E-Mails.</p>
         </div>
         <div>
-          <h3>Praxisnah unterstützen</h3>
-          <p>Rechtliche Vorgaben und technische Anleitungen, übersetzt in konkrete, leicht verständliche Checklisten für den Schulalltag.</p>
+          <h3>Praxisnah aufbereiten</h3>
+          <p>Rechtliche Vorgaben und technische Abläufe, übersetzt in konkrete Anleitungen und Checklisten für den Schulalltag.</p>
         </div>
         <div>
-          <h3>Zeit sparen und entlasten</h3>
-          <p>Bewährte Abläufe, etwa für Software-Rollouts oder die Organisation, damit mehr Zeit für das Wesentliche bleibt.</p>
+          <h3>Entlasten</h3>
+          <p>Bewährte Abläufe für Organisation, Ausstattung und Software-Verteilung sparen Zeit, die im Unterricht fehlt.</p>
         </div>
       </div>
     </section>
@@ -203,23 +203,23 @@ function Hinweise() {
   return (
     <section className={styles.hinweise}>
       <div className={styles.hinweis}>
-        <h2 className={styles.klein}>Vorab-Klartext</h2>
+        <h2 className={styles.klein}>Einordnung</h2>
         <p>
-          Ich bin kein Ministerium, kein Anwalt und kein Schulamt. Ich bin dein Kollege aus der
-          Schule nebenan. Alles hier sind persönliche Ratschläge und Best Practices aus meiner
-          Erfahrung. Jede Seite nennt ihre Quellen. Wo etwas noch nicht sicher belegt ist, steht
-          ein Hinweis dabei.
+          Diese Seite ist ein privates Angebot aus der Praxis der Systembetreuung. Sie ist keine
+          Veröffentlichung des Kultusministeriums oder eines Schulamts und keine Rechtsberatung.
+          Jede Seite nennt ihre Quellen; nicht sicher belegte Aussagen sind gekennzeichnet.
+          Verbindlich sind die jeweils zitierten Vorschriften.
         </p>
       </div>
       <div className={styles.hinweis}>
-        <h2 className={styles.klein}>Im Aufbau, mach mit</h2>
+        <h2 className={styles.klein}>Laufend erweitert</h2>
         <p>
-          Die Struktur steht, viele Unterseiten werden in den kommenden Wochen fertig. Du hast
-          Ergänzungen, Korrekturen oder Tipps für alle? Immer her damit.
+          Die Kapitel sind bereits weitgehend mit Inhalten gefüllt und werden fortlaufend ergänzt
+          und aktualisiert. Hinweise, Korrekturen und Ergänzungen sind willkommen.
         </p>
         <a className={styles.githubLink} href={GITHUB} target="_blank" rel="noopener noreferrer">
           <Github size={16} aria-hidden="true" />
-          Auf GitHub mitarbeiten
+          Auf GitHub beitragen
         </a>
       </div>
     </section>
