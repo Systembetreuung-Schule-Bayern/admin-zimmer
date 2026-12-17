@@ -1,6 +1,6 @@
 ---
 title: Impressum
-description: Impressum des Admin-Zimmers
+description: Impressum von Systembetreuung kompakt
 ---
 
 # Impressum

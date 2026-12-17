@@ -1,21 +1,28 @@
 /*
- * Gestaltung Admin-Zimmer
- * Angelehnt an aitmpl.com (Terminal-Optik, Farben dort aus docs/css/styles.css),
+ * Gestaltung Systembetreuung kompakt
+ * Angelehnt an aitmpl.com (Terminal-Optik; Farben aus deren docs/css/styles.css),
  * aber ruhiger: Überschriften und Navigation in IBM Plex Mono, Fließtext in IBM Plex Sans.
- * Alle Farben stehen hier als Variablen, getrennt für Hell- und Dunkelmodus.
+ * Alle Farben stehen hier als Variablen (--az-…), getrennt für Hell- und Dunkelmodus.
  */
 
 :root {
   /* Grundfarben hell */
   --az-bg: #ffffff;
   --az-surface: #f6f8fa;
+  --az-terminal: #ffffff;
   --az-ink: #1f2328;
   --az-body: #2f363d;
   --az-muted: #59636e;
-  --az-line: #d0d7de;
+  --az-line: #d8dee4;
+  --az-line-strong: #c5ced6;
   --az-hover: #eff2f5;
-  --az-grid-dot: #d0d7de;
+  --az-grid-line: rgba(31, 35, 40, 0.06);
+  --az-glow: rgba(213, 116, 85, 0.18);
   --az-accent-soft: #fbeee9;
+  --az-shadow-sm: 0 1px 2px rgba(31, 35, 40, 0.06);
+  --az-shadow-md: 0 6px 20px -8px rgba(31, 35, 40, 0.18);
+  --az-shadow-lg: 0 24px 48px -20px rgba(31, 35, 40, 0.25);
+  --az-font-mono: 'IBM Plex Mono', ui-monospace, 'SFMono-Regular', Consolas, monospace;
 
   /* Akzent Terrakotta (dunkler als im Dunkelmodus, damit der Kontrast reicht) */
   --ifm-color-primary: #b4532f;
@@ -26,21 +33,10 @@
   --ifm-color-primary-lighter: #cb623c;
   --ifm-color-primary-lightest: #d27857;
 
-  --ifm-background-color: var(--az-bg);
-  --ifm-background-surface-color: var(--az-surface);
-  --ifm-font-color-base: var(--az-body);
-  --ifm-heading-color: var(--az-ink);
-  --ifm-color-emphasis-300: var(--az-line);
-  --ifm-toc-border-color: var(--az-line);
-  --ifm-hr-border-color: var(--az-line);
-  --ifm-table-border-color: var(--az-line);
-  --ifm-table-stripe-background: transparent;
-  --ifm-table-head-background: var(--az-hover);
-
   /* Schrift */
   --ifm-font-family-base: 'IBM Plex Sans', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
-  --ifm-heading-font-family: 'IBM Plex Mono', ui-monospace, 'SFMono-Regular', Consolas, monospace;
-  --ifm-font-family-monospace: 'IBM Plex Mono', ui-monospace, 'SFMono-Regular', Consolas, monospace;
+  --ifm-heading-font-family: var(--az-font-mono);
+  --ifm-font-family-monospace: var(--az-font-mono);
   --ifm-font-size-base: 106.25%; /* 17px */
   --ifm-line-height-base: 1.68;
   --ifm-heading-font-weight: 600;
@@ -49,39 +45,38 @@
   --ifm-h3-font-size: 1.15rem;
   --ifm-h4-font-size: 1.05rem;
   --ifm-font-weight-bold: 600;
-  --ifm-code-font-size: 90%;
-  --ifm-code-background: var(--az-hover);
-  --ifm-code-border-radius: 4px;
+  --ifm-code-font-size: 88%;
+  --ifm-code-border-radius: 5px;
 
   /* Elemente */
-  --ifm-navbar-height: 3.75rem;
-  --ifm-navbar-background-color: rgba(255, 255, 255, 0.85);
+  --ifm-navbar-height: 4rem;
   --ifm-navbar-shadow: none;
-  --ifm-navbar-link-color: var(--az-body);
-  --ifm-global-radius: 8px;
-  --ifm-button-border-radius: 8px;
+  --ifm-navbar-padding-horizontal: 1.5rem;
+  --ifm-global-radius: 10px;
+  --ifm-button-border-radius: 10px;
   --ifm-link-decoration: none;
   --ifm-link-hover-decoration: underline;
-  --ifm-menu-color: var(--az-body);
-  --ifm-menu-color-background-active: var(--az-accent-soft);
-  --ifm-menu-color-background-hover: var(--az-hover);
-  --ifm-footer-background-color: var(--az-surface);
-  --docusaurus-highlighted-code-line-bg: rgba(180, 83, 47, 0.1);
-  --az-font-mono: 'IBM Plex Mono', ui-monospace, 'SFMono-Regular', Consolas, monospace;
-  --doc-sidebar-width: 290px !important;
+  --ifm-dropdown-background-color: var(--az-bg);
+  --doc-sidebar-width: 280px !important;
 }
 
 html[data-theme='dark'] {
   /* Grundfarben dunkel (wie aitmpl.com) */
   --az-bg: #0d1117;
   --az-surface: #161b22;
+  --az-terminal: #0d1117;
   --az-ink: #e6edf3;
   --az-body: #c9d1d9;
   --az-muted: #7d8590;
-  --az-line: #30363d;
+  --az-line: #262c35;
+  --az-line-strong: #30363d;
   --az-hover: #1c2128;
-  --az-grid-dot: #30363d;
+  --az-grid-line: rgba(201, 209, 217, 0.05);
+  --az-glow: rgba(213, 116, 85, 0.16);
   --az-accent-soft: #2a1d19;
+  --az-shadow-sm: 0 1px 2px rgba(1, 4, 9, 0.5);
+  --az-shadow-md: 0 8px 24px -10px rgba(1, 4, 9, 0.8);
+  --az-shadow-lg: 0 30px 60px -24px rgba(1, 4, 9, 0.9);
 
   /* Akzent Terrakotta wie aitmpl.com */
   --ifm-color-primary: #d57455;
@@ -91,7 +86,11 @@ html[data-theme='dark'] {
   --ifm-color-primary-light: #da8567;
   --ifm-color-primary-lighter: #dd8e72;
   --ifm-color-primary-lightest: #e4a894;
+}
 
+/* Infima-Variablen aus den eigenen Farben ableiten (gilt für beide Modi) */
+:root,
+html[data-theme='dark'] {
   --ifm-background-color: var(--az-bg);
   --ifm-background-surface-color: var(--az-surface);
   --ifm-font-color-base: var(--az-body);
@@ -100,15 +99,19 @@ html[data-theme='dark'] {
   --ifm-toc-border-color: var(--az-line);
   --ifm-hr-border-color: var(--az-line);
   --ifm-table-border-color: var(--az-line);
-  --ifm-table-head-background: var(--az-hover);
+  --ifm-table-stripe-background: transparent;
+  --ifm-table-head-background: var(--az-surface);
+  --ifm-code-background: var(--az-hover);
   --ifm-menu-color: var(--az-body);
+  --ifm-menu-color-active: var(--ifm-color-primary);
   --ifm-menu-color-background-active: var(--az-accent-soft);
   --ifm-menu-color-background-hover: var(--az-hover);
-  --ifm-footer-background-color: var(--az-surface);
+  --ifm-navbar-background-color: color-mix(in srgb, var(--az-bg) 78%, transparent);
   --ifm-navbar-link-color: var(--az-body);
-  --ifm-navbar-background-color: rgba(22, 27, 34, 0.88);
-  --ifm-code-background: #1c2128;
-  --docusaurus-highlighted-code-line-bg: rgba(213, 116, 85, 0.14);
+  --ifm-navbar-link-hover-color: var(--az-ink);
+  --ifm-footer-background-color: var(--az-surface);
+  --ifm-dropdown-background-color: var(--az-bg);
+  --docusaurus-highlighted-code-line-bg: color-mix(in srgb, var(--ifm-color-primary) 14%, transparent);
 }
 
 /* ---------- Grundlayout ---------- */
@@ -120,7 +123,7 @@ body {
 }
 
 ::selection {
-  background: var(--az-accent-soft);
+  background: color-mix(in srgb, var(--ifm-color-primary) 28%, transparent);
   color: var(--az-ink);
 }
 
@@ -130,37 +133,178 @@ body {
   border-radius: 4px;
 }
 
-/* ---------- Navigationsleiste ---------- */
+/* ---------- Kopfleiste ---------- */
 
 .navbar {
   border-bottom: 1px solid var(--az-line);
-  -webkit-backdrop-filter: saturate(160%) blur(10px);
-  backdrop-filter: saturate(160%) blur(10px);
+  -webkit-backdrop-filter: saturate(180%) blur(14px);
+  backdrop-filter: saturate(180%) blur(14px);
 }
 
 .navbar__brand {
-  margin-right: 1.5rem;
+  margin-right: 2rem;
 }
 
 .navbar__logo {
-  height: 1.75rem;
+  height: 1.9rem;
+  margin-right: 0.6rem;
 }
 
 .navbar__title {
   font-family: var(--az-font-mono);
+  font-size: 0.98rem;
   font-weight: 600;
-  letter-spacing: -0.01em;
+  letter-spacing: -0.03em;
   color: var(--az-ink);
 }
 
-.navbar__link {
-  font-size: 0.95rem;
+.navbar__item.navbar__link,
+.navbar__items .dropdown > .navbar__link {
+  margin: 0 0.1rem;
+  padding: 0.4rem 0.75rem;
+  border-radius: 8px;
+  font-size: 0.92rem;
   font-weight: 500;
+  color: var(--az-muted);
+  transition: color 120ms ease, background-color 120ms ease;
 }
 
-/* Suchfeld/Schalter dezenter */
-.navbar .clean-btn {
+.navbar__item.navbar__link:hover,
+.navbar__items .dropdown > .navbar__link:hover {
+  color: var(--az-ink);
+  background: var(--az-hover);
+  text-decoration: none;
+}
+
+.navbar__link--active {
+  color: var(--az-ink) !important;
+}
+
+/* Themen-Menü */
+.dropdown__menu {
+  min-width: 16rem;
+  padding: 0.4rem;
+  border: 1px solid var(--az-line-strong);
+  border-radius: 12px;
+  box-shadow: var(--az-shadow-lg);
+}
+
+.dropdown__link {
+  padding: 0.45rem 0.7rem;
   border-radius: 8px;
+  font-size: 0.92rem;
+  color: var(--az-body);
+}
+
+.dropdown__link:hover {
+  background: var(--az-hover);
+  color: var(--az-ink);
+}
+
+.dropdown__link--active {
+  background: var(--az-accent-soft);
+  color: var(--ifm-color-primary);
+}
+
+/* GitHub-Symbol rechts */
+.navbar-github {
+  display: flex;
+  align-items: center;
+  padding: 0.4rem !important;
+}
+
+.navbar-github::before {
+  content: '';
+  width: 1.3rem;
+  height: 1.3rem;
+  background-color: var(--az-muted);
+  -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M8 0c4.42 0 8 3.58 8 8a8.013 8.013 0 0 1-5.45 7.59c-.4.08-.55-.17-.55-.38 0-.27.01-1.13.01-2.2 0-.75-.25-1.23-.54-1.48 1.78-.2 3.65-.88 3.65-3.95 0-.88-.31-1.59-.82-2.15.08-.2.36-1.02-.08-2.12 0 0-.67-.22-2.2.82-.64-.18-1.32-.27-2-.27-.68 0-1.36.09-2 .27-1.53-1.03-2.2-.82-2.2-.82-.44 1.1-.16 1.92-.08 2.12-.51.56-.82 1.28-.82 2.15 0 3.06 1.86 3.75 3.64 3.95-.23.2-.44.55-.51 1.07-.46.21-1.61.55-2.33-.66-.15-.24-.6-.83-1.23-.82-.67.01-.27.38.01.53.34.19.73.9.82 1.13.16.45.68 1.31 2.69.94 0 .67.01 1.3.01 1.49 0 .21-.15.45-.55.38A7.995 7.995 0 0 1 0 8c0-4.42 3.58-8 8-8Z'/%3E%3C/svg%3E") center / contain no-repeat;
+  mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M8 0c4.42 0 8 3.58 8 8a8.013 8.013 0 0 1-5.45 7.59c-.4.08-.55-.17-.55-.38 0-.27.01-1.13.01-2.2 0-.75-.25-1.23-.54-1.48 1.78-.2 3.65-.88 3.65-3.95 0-.88-.31-1.59-.82-2.15.08-.2.36-1.02-.08-2.12 0 0-.67-.22-2.2.82-.64-.18-1.32-.27-2-.27-.68 0-1.36.09-2 .27-1.53-1.03-2.2-.82-2.2-.82-.44 1.1-.16 1.92-.08 2.12-.51.56-.82 1.28-.82 2.15 0 3.06 1.86 3.75 3.64 3.95-.23.2-.44.55-.51 1.07-.46.21-1.61.55-2.33-.66-.15-.24-.6-.83-1.23-.82-.67.01-.27.38.01.53.34.19.73.9.82 1.13.16.45.68 1.31 2.69.94 0 .67.01 1.3.01 1.49 0 .21-.15.45-.55.38A7.995 7.995 0 0 1 0 8c0-4.42 3.58-8 8-8Z'/%3E%3C/svg%3E") center / contain no-repeat;
+  transition: background-color 120ms ease;
+}
+
+.navbar-github:hover::before {
+  background-color: var(--az-ink);
+}
+
+/* Hell/Dunkel-Schalter */
+.navbar button[class*='toggleButton'] {
+  border-radius: 8px;
+  color: var(--az-muted);
+}
+
+.navbar button[class*='toggleButton']:hover {
+  background: var(--az-hover);
+  color: var(--az-ink);
+}
+
+/* Suchfeld (lokale Suche) */
+.navbar__search-input {
+  width: 15rem;
+  height: 2.35rem;
+  padding: 0 0.75rem 0 2.25rem;
+  border: 1px solid var(--az-line-strong);
+  border-radius: 10px;
+  background-color: var(--az-surface);
+  font-family: var(--ifm-font-family-base);
+  font-size: 0.9rem;
+  color: var(--az-ink);
+  transition: border-color 120ms ease, box-shadow 120ms ease;
+}
+
+.navbar__search-input::placeholder {
+  color: var(--az-muted);
+}
+
+.navbar__search-input:focus {
+  outline: none;
+  border-color: var(--ifm-color-primary);
+  box-shadow: 0 0 0 3px color-mix(in srgb, var(--ifm-color-primary) 18%, transparent);
+}
+
+.navbar__search kbd,
+.navbar [class*='searchHintContainer'] kbd {
+  border: 1px solid var(--az-line);
+  border-radius: 5px;
+  background: var(--az-bg);
+  box-shadow: none;
+  font-family: var(--az-font-mono);
+  color: var(--az-muted);
+}
+
+/* Trefferliste der Suche: aktiver Treffer dezent statt vollflächig */
+:root,
+html[data-theme='dark'] {
+  --search-local-highlight-color: var(--az-accent-soft);
+  --search-local-hit-active-color: var(--az-ink);
+  --search-local-hit-background: var(--az-surface);
+  --search-local-hit-color: var(--az-body);
+  --search-local-muted-color: var(--az-muted);
+  --search-local-hit-shadow: none;
+}
+
+.navbar [class*='suggestion'][class*='cursor'] {
+  outline: 1px solid color-mix(in srgb, var(--ifm-color-primary) 55%, transparent);
+}
+
+.navbar [class*='suggestion'] mark {
+  background: none;
+  color: var(--ifm-color-primary);
+  text-decoration: none;
+  font-weight: 600;
+}
+
+/* Trefferliste der Suche */
+.navbar [class*='dropdownMenu'] {
+  border: 1px solid var(--az-line-strong);
+  border-radius: 12px !important;
+  background: var(--az-bg) !important;
+  box-shadow: var(--az-shadow-lg) !important;
+}
+
+/* Mobiles Menü */
+.navbar-sidebar {
+  background: var(--az-bg);
 }
 
 /* ---------- Seitenleiste ---------- */
@@ -170,37 +314,90 @@ body {
 }
 
 .menu {
-  padding: 1rem 0.75rem !important;
-  font-size: 0.925rem;
+  padding: 1.25rem 0.85rem !important;
+  font-size: 0.92rem;
 }
 
 .menu__link {
-  border-radius: 6px;
-  padding: 0.35rem 0.75rem;
+  border-radius: 8px;
+  padding: 0.38rem 0.75rem;
   line-height: 1.4;
+  color: var(--az-body);
+}
+
+.menu__link:hover {
+  color: var(--az-ink);
 }
 
 .menu__list-item-collapsible {
-  border-radius: 6px;
+  border-radius: 8px;
 }
 
-/* Hauptkapitel kräftiger, Unterseiten ruhiger */
+.menu__list-item:not(:first-child) {
+  margin-top: 0.12rem;
+}
+
+/* Hauptkapitel in Mono, Unterseiten ruhiger */
 .theme-doc-sidebar-menu > .menu__list-item > .menu__list-item-collapsible > .menu__link,
 .theme-doc-sidebar-menu > .menu__list-item > .menu__link {
+  font-family: var(--az-font-mono);
+  font-size: 0.86rem;
   font-weight: 500;
+  letter-spacing: -0.01em;
   color: var(--az-ink);
 }
 
 .menu__list .menu__list {
-  margin-top: 0.15rem;
-  margin-left: 0.9rem;
-  padding-left: 0.4rem;
+  margin: 0.2rem 0 0.4rem 0.95rem;
+  padding-left: 0.5rem;
   border-left: 1px solid var(--az-line);
+}
+
+.menu__list .menu__list .menu__link {
+  font-size: 0.9rem;
+  color: var(--az-muted);
+}
+
+.menu__list .menu__list .menu__link:hover {
+  color: var(--az-ink);
 }
 
 .menu__link--active:not(.menu__link--sublist) {
   font-weight: 500;
-  color: var(--ifm-color-primary);
+  color: var(--ifm-color-primary) !important;
+  background: var(--az-accent-soft);
+}
+
+.menu__caret:before,
+.menu__link--sublist-caret:after {
+  opacity: 0.55;
+}
+
+/* Knopf zum Einklappen der Seitenleiste */
+.theme-doc-sidebar-container button[class*='collapseSidebarButton'] {
+  background: transparent;
+  border-top: 1px solid var(--az-line);
+}
+
+.theme-doc-sidebar-container button[class*='collapseSidebarButton']:hover {
+  background: var(--az-hover);
+}
+
+/* ---------- Startseite (Doku-Seite ohne Seitenleiste) ---------- */
+
+.docs-doc-id-index .theme-doc-breadcrumbs,
+.docs-doc-id-index .theme-doc-footer {
+  display: none;
+}
+
+.docs-doc-id-index main > .container {
+  max-width: 100%;
+  padding: 0 1.5rem;
+  overflow-x: clip;
+}
+
+.docs-doc-id-index .theme-doc-markdown {
+  max-width: none;
 }
 
 /* ---------- Inhalt ---------- */
@@ -211,13 +408,13 @@ body {
 
 .markdown h1:first-child {
   margin-bottom: 1.25rem;
-  letter-spacing: -0.03em;
-  line-height: 1.15;
+  letter-spacing: -0.04em;
+  line-height: 1.12;
 }
 
 .markdown h2 {
   margin-top: 2.75rem;
-  letter-spacing: -0.02em;
+  letter-spacing: -0.03em;
 }
 
 .markdown h2,
@@ -227,7 +424,7 @@ body {
 }
 
 .markdown h3 {
-  margin-top: 2rem;
+  letter-spacing: -0.02em;
 }
 
 .markdown > p,
@@ -235,18 +432,17 @@ body {
   color: var(--az-body);
 }
 
-.markdown a:not(.button):not(.az-plain) {
+.markdown a:not(.button):not([class*='karte']):not([class*='listeLink']):not([class*='suche']):not([class*='terminalLink']):not([class*='githubLink']) {
   text-decoration: underline;
   text-decoration-thickness: 1px;
   text-underline-offset: 0.2em;
   text-decoration-color: color-mix(in srgb, var(--ifm-color-primary) 40%, transparent);
 }
 
-.markdown a:not(.button):not(.az-plain):hover {
+.markdown a:hover {
   text-decoration-color: currentColor;
 }
 
-/* Trennlinien zurückhaltend */
 .markdown hr {
   margin: 2.5rem 0;
   border: 0;
@@ -255,7 +451,7 @@ body {
   height: 0;
 }
 
-/* Zitate / Hinweise im Fließtext: nur Linie, keine Box */
+/* Zitate: nur Linie, keine Box */
 .markdown blockquote {
   margin: 1.5rem 0;
   padding: 0.25rem 0 0.25rem 1.1rem;
@@ -264,16 +460,20 @@ body {
   color: var(--az-body);
 }
 
-/* Tabellen: luftig, nur horizontale Linien */
+/* Tabellen: gerahmt, abgerundet, nur horizontale Linien innen */
 .markdown table {
   display: table;
   width: 100%;
-  border-collapse: collapse;
-  font-size: 0.95rem;
+  border-collapse: separate;
+  border-spacing: 0;
+  border: 1px solid var(--az-line);
+  border-radius: 12px;
+  overflow: hidden;
+  font-size: 0.94rem;
 }
 
 .markdown table thead tr {
-  border-bottom: 1px solid var(--az-line);
+  background: var(--az-surface);
 }
 
 .markdown table th {
@@ -286,8 +486,12 @@ body {
 .markdown table td {
   border: 0;
   border-bottom: 1px solid var(--az-line);
-  padding: 0.65rem 0.9rem;
+  padding: 0.7rem 1rem;
   vertical-align: top;
+}
+
+.markdown table tbody tr:last-child td {
+  border-bottom: 0;
 }
 
 .markdown table tr {
@@ -304,20 +508,21 @@ body {
 
 /* Code */
 code {
-  border: 0;
-  padding: 0.1em 0.35em;
+  border: 1px solid var(--az-line);
+  padding: 0.08em 0.35em;
 }
 
 .theme-code-block {
   border: 1px solid var(--az-line);
+  border-radius: 12px !important;
   box-shadow: none !important;
 }
 
-/* Hinweisboxen (Admonitions): flach, linke Linie, keine Symbole-Flut */
+/* Hinweisboxen (Admonitions): flach, linke Linie */
 .theme-admonition {
   border: 1px solid var(--az-line);
   border-left-width: 3px;
-  border-radius: 8px;
+  border-radius: 12px;
   background: var(--az-surface);
   box-shadow: none;
   color: var(--az-body);
@@ -325,7 +530,8 @@ code {
 
 .theme-admonition [class*='admonitionHeading'] {
   text-transform: none;
-  font-size: 0.95rem;
+  font-family: var(--az-font-mono);
+  font-size: 0.92rem;
   font-weight: 600;
   color: var(--az-ink);
 }
@@ -336,24 +542,30 @@ code {
 }
 
 .theme-admonition-tip {
-  border-left-color: #3f9b6e;
+  border-left-color: #3fb950;
 }
 
 .theme-admonition-warning {
-  border-left-color: #c58a2b;
+  border-left-color: #d29922;
 }
 
 .theme-admonition-danger {
-  border-left-color: #c0504a;
+  border-left-color: #f85149;
 }
 
 /* Inhaltsverzeichnis rechts */
 .table-of-contents {
-  font-size: 0.85rem;
+  font-size: 0.84rem;
+  border-left: 1px solid var(--az-line) !important;
 }
 
 .table-of-contents__link {
   color: var(--az-muted);
+}
+
+.table-of-contents__link:hover {
+  color: var(--az-ink);
+  text-decoration: none;
 }
 
 .table-of-contents__link--active {
@@ -361,19 +573,32 @@ code {
   font-weight: 500;
 }
 
-/* Vor/zurück-Navigation und Kategorieübersichten flach halten */
+/* Brotkrumen */
+.breadcrumbs__link {
+  font-size: 0.85rem;
+  border-radius: 6px;
+  color: var(--az-muted);
+}
+
+.breadcrumbs__item--active .breadcrumbs__link {
+  background: var(--az-accent-soft);
+  color: var(--ifm-color-primary);
+}
+
+/* Vor/zurück und Kategorie-Übersichten als Karten */
 .pagination-nav__link,
 .card {
   border: 1px solid var(--az-line);
-  border-radius: 10px;
+  border-radius: 14px;
   background: var(--az-surface);
   box-shadow: none;
-  transition: border-color 120ms ease;
+  transition: border-color 150ms ease, box-shadow 150ms ease;
 }
 
 .pagination-nav__link:hover,
 a.card:hover {
-  border-color: var(--ifm-color-primary);
+  border-color: color-mix(in srgb, var(--ifm-color-primary) 60%, var(--az-line));
+  box-shadow: var(--az-shadow-md);
 }
 
 .pagination-nav__sublabel {
@@ -381,53 +606,44 @@ a.card:hover {
   font-size: 0.8rem;
 }
 
+.pagination-nav__label {
+  font-family: var(--az-font-mono);
+  font-weight: 500;
+  font-size: 0.95rem;
+}
+
 .theme-edit-this-page,
 .theme-last-updated {
   font-size: 0.875rem;
-}
-
-/* Startseite: Brotkrumen überflüssig */
-.docs-doc-id-index .theme-doc-breadcrumbs {
-  display: none;
-}
-
-/* Knopf zum Einklappen der Seitenleiste */
-.theme-doc-sidebar-container button[class*='collapseSidebarButton'] {
-  background: transparent;
-  border-top: 1px solid var(--az-line);
-}
-
-.theme-doc-sidebar-container button[class*='collapseSidebarButton']:hover {
-  background: var(--az-hover);
-}
-
-/* Breadcrumbs */
-.breadcrumbs__link {
-  font-size: 0.85rem;
-  border-radius: 6px;
 }
 
 /* ---------- Schaltflächen ---------- */
 
 .button {
   font-family: var(--az-font-mono);
-  font-size: 0.9rem;
   font-weight: 500;
-  padding: 0.6rem 1.15rem;
-  transition: background-color 120ms ease, border-color 120ms ease;
+  font-size: 0.9rem;
+  letter-spacing: -0.01em;
+  transition: background-color 120ms ease, border-color 120ms ease, box-shadow 120ms ease;
+}
+
+.button--lg {
+  padding: 0.75rem 1.35rem;
+  font-size: 0.95rem;
 }
 
 .button--primary {
   color: #fff;
+  box-shadow: 0 6px 18px -8px color-mix(in srgb, var(--ifm-color-primary) 70%, transparent);
 }
 
-[data-theme='dark'] .button--primary {
+html[data-theme='dark'] .button--primary {
   color: #0d1117;
 }
 
 .button.button--secondary {
-  background: transparent;
-  border: 1px solid var(--az-line);
+  background: var(--az-bg);
+  border: 1px solid var(--az-line-strong);
   color: var(--az-ink);
 }
 
@@ -444,22 +660,31 @@ a.card:hover {
   background-color: var(--az-surface);
   color: var(--az-muted);
   font-size: 0.9rem;
-  padding-top: 2.5rem;
+  padding: 3.5rem 1.5rem 2.5rem;
 }
 
 .footer__title {
   font-family: var(--az-font-mono);
   color: var(--az-ink);
-  font-size: 0.9rem;
+  font-size: 0.85rem;
   font-weight: 600;
+  margin-bottom: 0.9rem;
 }
 
 .footer__link-item {
   color: var(--az-muted);
+  line-height: 2;
 }
 
 .footer__link-item:hover {
   color: var(--ifm-color-primary);
+  text-decoration: none;
+}
+
+.footer__bottom {
+  margin-top: 2.5rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid var(--az-line);
 }
 
 .footer__copyright {
@@ -467,7 +692,6 @@ a.card:hover {
   font-size: 0.8rem;
 }
 
-/* Externe-Link-Pfeil in der Fußzeile ausblenden */
 .footer svg[class*='iconExternalLink'] {
   display: none;
 }
@@ -477,5 +701,27 @@ a.card:hover {
   *::before,
   *::after {
     transition: none !important;
+    animation: none !important;
+  }
+}
+
+/* Schmale Bildschirme: Name in der Kopfleiste kleiner, damit die Suche Platz hat */
+@media (max-width: 480px) {
+  .navbar {
+    padding-left: 0.75rem;
+    padding-right: 0.75rem;
+  }
+  .navbar__brand {
+    margin-right: 0.5rem;
+    min-width: 0;
+  }
+  .navbar__logo {
+    margin-right: 0.45rem;
+  }
+  .navbar__title {
+    font-size: 0.84rem;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
   }
 }
