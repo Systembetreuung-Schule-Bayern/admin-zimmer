@@ -21,8 +21,8 @@ Die ehrliche Antwort zuerst: **Eine feste, bayernweit garantierte Stundenzahl gi
 
 Laut einer Antwort des Kultusministeriums im Landtag (2021) erhält jede **selbstständige** Grund- bzw. Mittelschule **mindestens eine Anrechnungsstunde** für die Systembetreuung. Grund- und Mittelschulen unter gemeinsamer Leitung werden **getrennt** berechnet. Die Regierungen haben zusätzlich ein Kontingent für besondere Fälle. Einen Schlüssel nach Gerätezahl gibt es nicht.
 
-:::warning Stand prüfen
-Diese Angabe stammt von 2021 und stützt sich auf eine Bekanntmachung von 2019. Ob sie unverändert gilt, ist hier noch nicht geprüft. Frag im Zweifel bei deinem Schulamt nach.
+:::warning Nicht klar belegt
+Die Mindeststunde gilt in der Praxis vermutlich weiterhin, ist aber **nicht klar belegt**: Die einzige Quelle ist eine Antwort des Ministeriums von 2021, die sich auf eine Bekanntmachung von 2019 stützt. Eine aktuelle Fundstelle nach der neuen Bekanntmachung von 2025 ist hier nicht bekannt.
 :::
 
 ---

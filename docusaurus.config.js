@@ -10,9 +10,9 @@ const config = {
   favicon: 'img/favicon.ico',
 
   // Setze hier deine exakte GitHub-Webseiten-URL ein
-  url: 'https://systembetreuung-schule-bayern.github.io',
+  url: 'https://systembetreuung-bayern.de',
   // Der Ordnername deines Repositories auf GitHub
-  baseUrl: '/admin-zimmer/',
+  baseUrl: '/',
 
   // GitHub-Pages-Einstellungen
   organizationName: 'Systembetreuung-Schule-Bayern',

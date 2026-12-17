@@ -1,0 +1,58 @@
+---
+sidebar_position: 5
+sidebar_label: "Leihgeräte und Lehrergeräte"
+description: "Ausgabe von Schülerleihgeräten und Lehrerdienstgeräten: Muster des Kultusministeriums und Checklisten für Ausgabe und Rückgabe."
+---
+
+# Leihgeräte und Lehrergeräte ausgeben
+
+:::info DSDZ-Geräte sind keine Leihgeräte
+Geräte aus der [Digitalen Schule der Zukunft](../05-dsdz/grundlagen.md) **gehören den Eltern**. Dafür brauchst du keinen Leihvertrag, sondern die Nutzungsordnung der Schule. Diese Seite betrifft Geräte, die der **Schule bzw. dem Sachaufwandsträger** gehören.
+:::
+
+---
+
+## Schülerleihgeräte
+
+Das Kultusministerium stellt Muster bereit:
+
+* **[Nutzungsbedingungen für Schülerleihgeräte (Word)](https://www.km.bayern.de/download/4-24-02/Nutzungsbedingungen-f%C3%BCr-Sch%C3%BClerleihger%C3%A4te.docx)** – richtet sich an Erziehungsberechtigte und Schüler. Die Schulleitung füllt die Platzhalter aus, ggf. zusammen mit dem Sachaufwandsträger. Das unterschriebene Exemplar wird in der Schule abgeheftet.
+* **[Mindestsicherheitsstandards für Schülerleihgeräte (PDF)](https://www.km.bayern.de/download/4-24-02/Mindestsicherheitsstandards_Schuelerleihger%C3%A4te_Stand_01.04.2024.pdf)** – die Geräte müssen vor dem ersten Einsatz sicher konfiguriert werden.
+
+Nimm diese Muster als Grundlage, statt einen eigenen Vertrag zu schreiben. Wer Vertragspartner ist (Schule oder Sachaufwandsträger), stimmen Schulleitung und Sachaufwandsträger ab.
+
+### Checkliste Ausgabe
+
+- [ ] Gerät im MDM, konfiguriert nach den Mindeststandards
+- [ ] Nutzungsbedingungen unterschrieben zurück
+- [ ] Inventarnummer und Seriennummer notiert ([Geräteinventar](./geraeteinventar.md))
+- [ ] Zubehör (Ladegerät, Hülle, Stift) notiert
+- [ ] Schüler kurz eingewiesen (Anmeldung, Laden, wohin bei Problemen)
+
+### Checkliste Rückgabe
+
+- [ ] Gerät und Zubehör vollständig?
+- [ ] Sichtprüfung auf Schäden, ggf. dokumentieren und an die Schulleitung melden
+- [ ] Gerät über das MDM **zurücksetzen**
+- [ ] Rückgabe im Inventar eintragen
+
+---
+
+## Lehrerdienstgeräte: Übergabeprotokoll
+
+| Feld | Eintrag |
+| :--- | :--- |
+| Lehrkraft | |
+| Gerät, Modell | |
+| Seriennummer / Inventarnr. | |
+| Zubehör | |
+| Ausgabe am | |
+| Zustand bei Ausgabe | |
+| Unterschrift Lehrkraft | |
+| Rückgabe am / Zustand | |
+
+Hintergrund zu Weisungsrecht und Haftung: [Lehrerdienstgeräte](../06-technik/lehrerdienstgeraete.md).
+
+---
+
+**Quelle:** [KM: Schülerleihgeräte](https://www.km.bayern.de/gestalten/digitalisierung/datensicherheit/schuelerleihgeraete)

@@ -13,7 +13,7 @@ description: "Drucker an Schulen: Empfehlungen aus dem Votum."
 * Gerätespezifikationen: Kapitel 8.15 (S. 118).
 
 :::tip Praxis-Tipp
-Wenige große, geleaste Geräte mit Wartungsvertrag machen dir weniger Arbeit als viele kleine Drucker in jedem Raum.
+Empfehlenswert ist ein **Servicevertrag**, der Wartung und die **Lieferung von Toner bzw. Patronen** umfasst. Den schließt der **Sachaufwandsträger** ab, nicht du. Dein Teil: Störungen melden und darauf achten, dass Nachschub automatisch kommt.
 :::
 
 ---
