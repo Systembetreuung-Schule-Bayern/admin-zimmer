@@ -488,7 +488,7 @@
   color: var(--az-body);
 }
 
-.githubLink {
+.kontaktLink {
   display: inline-flex;
   align-items: center;
   gap: 0.45rem;
