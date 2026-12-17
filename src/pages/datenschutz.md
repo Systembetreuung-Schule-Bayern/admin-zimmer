@@ -5,17 +5,15 @@ description: Datenschutzerklärung des Admin-Zimmers
 
 # Datenschutzerklärung
 
-:::danger Entwurf
-Bitte vor der Veröffentlichung die Angaben in eckigen Klammern ersetzen. Falls du die Datenschutzerklärung über einen externen Dienst erstellst, ersetzt sie diesen Entwurf.
-:::
-
 ## 1. Verantwortlicher
 
 Verantwortlich für die Datenverarbeitung auf dieser Webseite ist:
 
-[Vorname Nachname]
-[Anschrift wie im Impressum]
-E-Mail: [E-Mail-Adresse]
+Vinzenz Maximilian Stefan Mareis<br/>
+c/o Online-Impressum 14241<br/>
+Europaring 90<br/>
+53757 Sankt Augustin<br/>
+E-Mail: [systembetreuung-schule-bayern@mail.online-impressum.de](mailto:systembetreuung-schule-bayern@mail.online-impressum.de)
 
 Dies ist ein privates, nicht-kommerzielles Informationsangebot.
 
@@ -49,4 +47,4 @@ Sie haben das Recht auf Auskunft (Art. 15 DSGVO), Berichtigung (Art. 16), Lösch
 
 Sie können sich außerdem bei einer Datenschutz-Aufsichtsbehörde beschweren. Für nicht-öffentliche Stellen in Bayern ist das das **Bayerische Landesamt für Datenschutzaufsicht (BayLDA)**: [www.lda.bayern.de](https://www.lda.bayern.de).
 
-Stand: [Monat Jahr]
+Stand: Dezember 2026
