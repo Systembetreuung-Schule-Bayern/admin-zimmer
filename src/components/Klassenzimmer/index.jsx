@@ -1,4 +1,4 @@
-import React, {useEffect, useRef, useState} from 'react';
+import React, {useCallback, useEffect, useRef, useState} from 'react';
 import Link from '@docusaurus/Link';
 import clsx from 'clsx';
 import {Monitor, Volume2, Cable, Laptop, Wifi, Sun, ArrowRight, X} from 'lucide-react';
@@ -8,6 +8,33 @@ import Ansicht3D from './ansicht3d';
 import styles from './styles.module.css';
 
 const ICONS = {bild: Monitor, ton: Volume2, anschluss: Cable, arbeitsplatz: Laptop, netz: Wifi, raum: Sun};
+
+// Echtes 3D (three.js) nur im Browser nachladen; bis dahin und ohne WebGL die SVG-Ansicht zeigen
+function webglMoeglich() {
+  try {
+    const c = document.createElement('canvas');
+    return !!(window.WebGLRenderingContext && (c.getContext('webgl2') || c.getContext('webgl')));
+  } catch (e) {
+    return false;
+  }
+}
+
+function Modell3D(props) {
+  const [Komp, setKomp] = useState(null);
+  const [fehler, setFehler] = useState(false);
+  const beiFehler = useCallback(() => setFehler(true), []);
+  useEffect(() => {
+    if (!webglMoeglich()) {
+      setFehler(true);
+      return;
+    }
+    import('./webgl')
+      .then((m) => setKomp(() => m.default))
+      .catch(() => setFehler(true));
+  }, []);
+  if (Komp && !fehler) return <Komp {...props} onFehler={beiFehler} />;
+  return <Ansicht3D {...props} />;
+}
 
 const bereichVon = (id) => BEREICHE.find((b) => b.id === id);
 const komponente = (id) => KOMPONENTEN.find((k) => k.id === id);
@@ -123,9 +150,9 @@ function Kachel({aktiv, bereich, setAktiv, setBereich}) {
     <div className={styles.kachel} ref={ref}>
       <h3 className={styles.kachelTitel}>So funktioniert das Modell</h3>
       <p>
-        Das Modell zeigt ein voll ausgestattetes Klassenzimmer, Rückwand und Türwand sind weggelassen. Ein Klick auf
+        Das Modell zeigt ein voll ausgestattetes Klassenzimmer. Wände auf der Seite des Betrachters werden ausgeblendet. Ein Klick auf
         eine Nummer oder ein Gerät öffnet hier eine Kachel mit dem Bereich, den wichtigsten Punkten aus dem Votum und
-        einer Empfehlung. Die Knöpfe über dem Modell drehen und vergrößern es, „Grundriss“ zeigt die Ansicht von oben.
+        einer Empfehlung. Das Modell lässt sich mit Maus oder Finger drehen und vergrößern, „Grundriss“ zeigt die Ansicht von oben.
       </p>
       <p className={styles.weiterTitel}>Oder direkt einen Bereich wählen</p>
       <div className={styles.chips}>
@@ -186,7 +213,7 @@ export default function Klassenzimmer() {
       <div className={styles.raster}>
         <div className={styles.planRahmen}>
           {ansicht === '3d' ? (
-            <Ansicht3D aktiv={aktiv} bereich={bereich} onWahl={wahl} />
+            <Modell3D aktiv={aktiv} bereich={bereich} onWahl={wahl} />
           ) : (
             <Grundriss aktiv={aktiv} bereich={bereich} onWahl={wahl} />
           )}

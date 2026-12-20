@@ -110,7 +110,7 @@ function wandPunkte(wand, a1, a2, z1, z2) {
 }
 
 // Position der Nummern (Weltkoordinaten)
-const MARKEN = {
+export const MARKEN = {
   display: [5.35, 0, 2.3],
   empfaenger: [6.0, 0.1, 0.45],
   doku: [7.85, 1.6, 1.55],

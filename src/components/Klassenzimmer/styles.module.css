@@ -637,3 +637,66 @@
   stroke: rgba(0, 0, 0, 0.25);
   stroke-width: 1;
 }
+
+/* ---------- WebGL-Ansicht ---------- */
+
+.webgl {
+  position: relative;
+  border-radius: 8px;
+  overflow: hidden;
+  background: radial-gradient(ellipse at 50% 40%, var(--az-bg), var(--az-surface));
+}
+
+.leinwand {
+  display: block;
+  cursor: grab;
+}
+
+.leinwand:active {
+  cursor: grabbing;
+}
+
+.markenEbene {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+
+.marke3d {
+  position: absolute;
+  top: 0;
+  left: 0;
+  pointer-events: auto;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 1.75rem;
+  height: 1.75rem;
+  border: 2px solid var(--az-bg);
+  border-radius: 999px;
+  background: var(--az-ink);
+  color: var(--az-bg);
+  font-family: var(--az-font-mono);
+  font-size: 0.8rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.15s, opacity 0.2s;
+}
+
+.marke3d:hover,
+.marke3d:focus-visible,
+.marke3dAn {
+  background: var(--ifm-color-primary);
+  color: #fff;
+  outline: none;
+  box-shadow: 0 0 0 4px var(--az-glow);
+}
+
+@media (max-width: 700px) {
+  .marke3d {
+    width: 1.45rem;
+    height: 1.45rem;
+    font-size: 0.68rem;
+    border-width: 1.5px;
+  }
+}
