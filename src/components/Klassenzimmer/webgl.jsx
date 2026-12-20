@@ -21,12 +21,12 @@ const v3 = (x, y, z) => new THREE.Vector3(x - W / 2, z, y - D / 2);
 const FARBEN = {
   hell: {
     boden: '#e4e8ec', wand: '#f3f4f6', holz: '#d8bf98', holzDunkel: '#b99b72', stuhl: '#7d8a97', metall: '#9aa4ae',
-    schrank: '#c3ccd5', tafel: '#2f5d4a', seitentafel: '#3d6f5a', fenster: '#9ccbe8', tuer: '#c2a985',
+    schrank: '#c3ccd5', tafel: '#2f5d4a', whiteboard: '#fbfcfd', fenster: '#9ccbe8', tuer: '#c2a985',
     schirm: '#16191d', geraet: '#4a525b', welle: '#d57455',
   },
   dunkel: {
     boden: '#1a2027', wand: '#2a3039', holz: '#7a6548', holzDunkel: '#5e4d37', stuhl: '#4a5561', metall: '#5c6670',
-    schrank: '#3d4650', tafel: '#2a5242', seitentafel: '#336050', fenster: '#5a86a3', tuer: '#6b5a44',
+    schrank: '#3d4650', tafel: '#2a5242', whiteboard: '#b9c2cb', fenster: '#5a86a3', tuer: '#6b5a44',
     schirm: '#05080c', geraet: '#3a414a', welle: '#d57455',
   },
 };
@@ -49,21 +49,24 @@ function bauteile() {
   for (const [y1, y2] of [[1.2, 2.6], [3.0, 4.4], [4.8, 6.2]]) q('fenster', 'fenster', -0.02, y1, 0.9, 0.05, y2 - y1, 1.6, {an: 'links'});
   q(null, 'tuer', W - 0.03, 6.4, 0, 0.05, 1.0, 2.1, {an: 'rechts'});
 
-  // Stirnwand: Tafel, Großbildschirm mit Seitentafeln, Lautsprecher, Empfänger, Bedienfeld
-  q('tafel', 'tafel', 1.0, 0, 0.9, 2.6, 0.04, 1.2);
-  q('display', 'seitentafel', 3.9, 0, 0.85, 0.5, 0.04, 1.07);
-  q('display', 'seitentafel', 6.3, 0, 0.85, 0.5, 0.04, 1.07);
-  q('display', 'schirm', 4.4, 0, 0.85, 1.9, 0.09, 1.07, {rahmen: true});
-  q('ton', 'technik', 3.95, 0, 2.2, 0.35, 0.22, 0.42);
-  q('ton', 'technik', 6.4, 0, 2.2, 0.35, 0.22, 0.42);
-  q('empfaenger', 'technik', 5.15, 0, 0.6, 0.4, 0.08, 0.15);
-  q('steuerung', 'technik', 8.2, 0, 1.1, 0.25, 0.04, 0.35);
+  // Stirnwand: Tafel, höhenverstellbarer Großbildschirm (Pylonen) mit klappbaren Seitenflügeln, Lautsprecher, Empfänger, Bedienfeld
+  q('tafel', 'tafel', 0.6, 0, 0.9, 2.4, 0.04, 1.2);
+  q('display', 'metall', 4.25, 0, 0, 0.06, 0.07, 2.25);
+  q('display', 'metall', 6.35, 0, 0, 0.06, 0.07, 2.25);
+  q('display', 'schirm', 4.33, 0, 0.85, 2.0, 0.09, 1.12, {rahmen: true});
+  q('display', 'whiteboard', 0, 0, 0.85, 0.55, 0.03, 1.12, {rahmen: 'metall', fluegel: {hx: 4.28, hy: 0.1, richtung: -1}});
+  q('display', 'whiteboard', 0, 0, 0.85, 0.55, 0.03, 1.12, {rahmen: 'metall', fluegel: {hx: 6.38, hy: 0.1, richtung: 1}});
+  q('ton', 'technik', 3.25, 0, 2.2, 0.35, 0.22, 0.42);
+  q('ton', 'technik', 7.05, 0, 2.2, 0.35, 0.22, 0.42);
+  q('empfaenger', 'technik', 5.6, 0, 0.6, 0.4, 0.08, 0.15);
+  q('steuerung', 'technik', 8.45, 0, 1.1, 0.25, 0.04, 0.35);
 
-  // Kabelweg (im Boden und in der Wand)
-  q('kabelweg', 'technik', 7.17, 0.6, 0, 0.06, 0.7, 0.012);
-  q('kabelweg', 'technik', 5.32, 0.57, 0, 1.91, 0.06, 0.012);
-  q('kabelweg', 'technik', 5.32, 0.0, 0, 0.06, 0.6, 0.012);
-  q('kabelweg', 'technik', 5.32, 0.0, 0, 0.06, 0.02, 0.6);
+  // Kabelweg: vom Pult zur Seitenwand, im Kabelkanal an der Wand entlang zum Großbildschirm (nichts liegt am Boden)
+  q('kabelweg', 'technik', 8.84, 1.67, 0.56, 0.14, 0.06, 0.05);
+  q('kabelweg', 'technik', 8.91, 1.67, 0.08, 0.07, 0.06, 0.5);
+  q('kabelweg', 'technik', 8.91, 0.0, 0.02, 0.07, 1.73, 0.07);
+  q('kabelweg', 'technik', 5.3, 0.0, 0.02, 3.68, 0.07, 0.07);
+  q('kabelweg', 'technik', 5.3, 0.0, 0.09, 0.06, 0.07, 0.76);
 
   // Ladeschrank
   q('schueler', 'schrank', 0.05, 6.6, 0, 0.6, 1.2, 1.0);
@@ -83,18 +86,22 @@ function bauteile() {
     }
   }
 
-  // Pult: Platte, Wangen, Sichtblende; darauf Laptop, Dokumentenkamera, Anschlussfeld; darunter Umschalter
-  q('pult', 'holz', 6.4, 1.3, 0.74, 1.6, 0.8, 0.04);
-  q('pult', 'holzDunkel', 6.42, 1.32, 0, 0.04, 0.76, 0.74);
-  q('pult', 'holzDunkel', 7.94, 1.32, 0, 0.04, 0.76, 0.74);
-  q('pult', 'holzDunkel', 6.46, 2.05, 0.42, 1.48, 0.03, 0.32);
-  q('pult', 'geraet', 6.6, 1.55, 0.78, 0.45, 0.3, 0.02);
-  q('pult', 'schirm', 6.6, 1.5, 0.8, 0.45, 0.02, 0.3, {kipp: true});
-  q('doku', 'technik', 7.5, 1.45, 0.78, 0.2, 0.25, 0.03);
-  q('doku', 'technik', 7.58, 1.48, 0.81, 0.04, 0.04, 0.47);
-  q('doku', 'technik', 7.52, 1.5, 1.25, 0.16, 0.3, 0.06);
-  q('anschlussfeld', 'technik', 7.1, 1.86, 0.78, 0.45, 0.16, 0.04);
-  q('umschalter', 'technik', 6.9, 1.85, 0.25, 0.4, 0.2, 0.1);
+  // Pult an der Seitenwand, Blick in die Klasse: Platte, Wangen, Sichtblende zur Klasse; Lehrerstuhl zwischen Pult und Stirnwand
+  q('pult', 'holz', 7.3, 1.3, 0.74, 1.6, 0.8, 0.04);
+  q('pult', 'holzDunkel', 7.32, 1.32, 0, 0.04, 0.76, 0.74);
+  q('pult', 'holzDunkel', 8.84, 1.32, 0, 0.04, 0.76, 0.74);
+  q('pult', 'holzDunkel', 7.36, 2.05, 0.42, 1.48, 0.03, 0.32);
+  q('pult', 'stuhl', 7.9, 0.8, 0.43, 0.4, 0.38, 0.03);
+  q('pult', 'stuhl', 7.9, 0.74, 0.43, 0.4, 0.03, 0.42);
+  q('pult', 'metall', 8.08, 0.97, 0, 0.04, 0.04, 0.43);
+  // Laptop: Tastatur zur Lehrkraft, Bildschirm zur Klasse hin aufgeklappt
+  q('pult', 'geraet', 7.65, 1.45, 0.78, 0.45, 0.28, 0.02);
+  q('pult', 'schirm', 7.65, 1.74, 0.8, 0.45, 0.02, 0.3, {kipp: true});
+  q('doku', 'technik', 8.4, 1.62, 0.78, 0.2, 0.22, 0.03);
+  q('doku', 'technik', 8.48, 1.76, 0.81, 0.04, 0.04, 0.47);
+  q('doku', 'technik', 8.42, 1.45, 1.25, 0.16, 0.33, 0.06);
+  q('anschlussfeld', 'technik', 7.38, 1.5, 0.78, 0.16, 0.45, 0.04);
+  q('umschalter', 'technik', 7.9, 1.85, 0.25, 0.4, 0.18, 0.1);
 
   return t;
 }
@@ -165,15 +172,22 @@ export default function WebGLModell({aktiv, bereich, onWahl, onFehler}) {
       m.scale.set(b.w, b.h, b.d);
       m.position.copy(v3(b.x + b.w / 2, b.y + b.d / 2, b.z + b.h / 2));
       if (b.kipp) {
-        // Laptop-Bildschirm leicht nach hinten geneigt
+        // Laptop-Bildschirm leicht zur Klasse hin geneigt
         m.position.copy(v3(b.x + b.w / 2, b.y, b.z + b.h / 2));
-        m.rotation.x = -0.25;
+        m.rotation.x = 0.25;
+      }
+      if (b.fluegel) {
+        // Seitenflügel am Pylon, etwas in den Raum aufgeklappt
+        const {hx, hy, richtung} = b.fluegel;
+        const a = 0.26;
+        m.position.copy(v3(hx + richtung * Math.cos(a) * b.w / 2, hy + Math.sin(a) * b.w / 2, b.z + b.h / 2));
+        m.rotation.y = richtung < 0 ? a : -a;
       }
       m.userData = {id: b.id, farbe: b.farbe, wand: b.wand, an: b.an};
       if (b.wand) waende[b.wand] = m;
       if (b.rahmen) {
         const rahmen = new THREE.LineSegments(new THREE.EdgesGeometry(geo), new THREE.LineBasicMaterial());
-        rahmen.userData.rahmen = true;
+        rahmen.userData.rahmen = b.rahmen;
         m.add(rahmen);
       }
       scene.add(m);
@@ -192,7 +206,7 @@ export default function WebGLModell({aktiv, bereich, onWahl, onFehler}) {
         const k = m.userData.farbe;
         if (!k) continue;
         m.material.color.set(k === 'technik' ? a : f[k]);
-        m.children.forEach((c) => c.userData.rahmen && c.material.color.set(a));
+        m.children.forEach((c) => c.userData.rahmen && c.material.color.set(c.userData.rahmen === 'metall' ? f.metall : a));
       }
     };
     faerben();
@@ -220,6 +234,8 @@ export default function WebGLModell({aktiv, bereich, onWahl, onFehler}) {
       for (const [name, [n, abstand]] of Object.entries(NORMALE)) {
         const m = waende[name];
         const draussen = camera.position.dot(n) > abstand;
+        // three.js baut den Shader bei einem Wechsel von "transparent" nur mit needsUpdate neu
+        if (m.material.transparent !== draussen) m.material.needsUpdate = true;
         m.material.transparent = draussen;
         m.material.opacity = draussen ? 0.08 : 1;
         m.material.depthWrite = !draussen;
@@ -345,7 +361,9 @@ export default function WebGLModell({aktiv, bereich, onWahl, onFehler}) {
         m.material.emissive.copy(an ? a : new THREE.Color(0x000000));
         m.material.emissiveIntensity = an ? 0.45 : 0;
         if (!m.userData.wand) {
-          m.material.transparent = dimm || m === welle;
+          const transparent = dimm || m === welle;
+          if (m.material.transparent !== transparent) m.material.needsUpdate = true;
+          m.material.transparent = transparent;
           m.material.opacity = m === welle ? 0.12 : dimm ? 0.35 : 1;
         }
       }

@@ -700,3 +700,19 @@
     border-width: 1.5px;
   }
 }
+
+/* Klappbare Seitenflügel (Whiteboard) am Großbildschirm */
+.whiteboard {
+  fill: #fbfcfd;
+  stroke: var(--az-muted);
+  stroke-width: 1;
+}
+
+:global(html[data-theme='dark']) .whiteboard {
+  fill: #b9c2cb;
+}
+
+.aktiv .whiteboard,
+.hervor .whiteboard {
+  filter: drop-shadow(0 0 6px var(--ifm-color-primary));
+}

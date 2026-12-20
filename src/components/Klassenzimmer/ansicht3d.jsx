@@ -111,18 +111,18 @@ function wandPunkte(wand, a1, a2, z1, z2) {
 
 // Position der Nummern (Weltkoordinaten)
 export const MARKEN = {
-  display: [5.35, 0, 2.3],
-  empfaenger: [6.0, 0.1, 0.45],
-  doku: [7.85, 1.6, 1.55],
-  ton: [3.6, 0, 2.75],
-  anschlussfeld: [7.75, 2.05, 1.05],
-  umschalter: [6.5, 2.4, 0.35],
-  kabelweg: [5.8, 0.6, 0],
-  pult: [8.3, 1.5, 0.95],
-  steuerung: [8.75, 0, 1.75],
+  display: [5.33, 0, 2.45],
+  empfaenger: [5.8, 0.1, 0.45],
+  doku: [8.5, 1.5, 1.6],
+  ton: [3.42, 0, 2.75],
+  anschlussfeld: [7.46, 1.72, 1.0],
+  umschalter: [8.1, 2.35, 0.35],
+  kabelweg: [8.96, 0.9, 0.15],
+  pult: [8.75, 2.1, 0.95],
+  steuerung: [8.57, 0, 1.75],
   ap: [4.9, 4.0, 2.95],
   schueler: [2.4, 7.6, 1.15],
-  tafel: [2.3, 0, 2.45],
+  tafel: [1.8, 0, 2.45],
   fenster: [0, 3.7, 2.8],
 };
 
@@ -159,25 +159,34 @@ function szene(r) {
   }
   if (voll.includes('rechts')) quad('rechts', null, 6.4, 7.4, 0, 2.1, styles.tuer3d);
 
-  // Tafel und Seitentafeln
-  quad('vorne', 'tafel', 1.0, 3.6, 0.9, 2.1, styles.tafel);
-  quad('vorne', 'display', 3.9, 4.4, 0.85, 1.92, styles.seitentafel);
-  quad('vorne', 'display', 6.3, 6.8, 0.85, 1.92, styles.seitentafel);
+  // Tafel
+  quad('vorne', 'tafel', 0.6, 3.0, 0.9, 2.1, styles.tafel);
+  // Großbildschirm an Pylonen (höhenverstellbar) mit aufgeklappten Seitenflügeln
+  const fluegel = (hx, ax) =>
+    anWand('vorne', 'display', <polygon className={styles.whiteboard} points={pts([hx, 0.1, 0.85], [ax, 0.24, 0.85], [ax, 0.24, 1.97], [hx, 0.1, 1.97])} />);
+  anWand('vorne', 'display', box(r, pts, {x: 4.25, y: 0, z: 0, w: 0.06, d: 0.07, h: 2.25}, 'stuhl'));
+  anWand('vorne', 'display', box(r, pts, {x: 6.35, y: 0, z: 0, w: 0.06, d: 0.07, h: 2.25}, 'stuhl'));
+  fluegel(4.28, 3.75);
+  fluegel(6.38, 6.91);
   // Geräte an der Stirnwand
-  anWand('vorne', 'display', box(r, pts, {x: 4.4, y: 0, z: 0.85, w: 1.9, d: 0.08, h: 1.07}, 'bildschirm'));
-  anWand('vorne', 'ton', box(r, pts, {x: 3.95, y: 0, z: 2.2, w: 0.35, d: 0.2, h: 0.42}, 'technik'));
-  anWand('vorne', 'ton', box(r, pts, {x: 6.4, y: 0, z: 2.2, w: 0.35, d: 0.2, h: 0.42}, 'technik'));
-  anWand('vorne', 'steuerung', box(r, pts, {x: 8.2, y: 0, z: 1.1, w: 0.25, d: 0.04, h: 0.35}, 'technik'));
-  anWand('vorne', 'empfaenger', box(r, pts, {x: 5.15, y: 0, z: 0.6, w: 0.4, d: 0.08, h: 0.15}, 'technik'));
+  anWand('vorne', 'display', box(r, pts, {x: 4.33, y: 0, z: 0.85, w: 2.0, d: 0.08, h: 1.12}, 'bildschirm'));
+  anWand('vorne', 'ton', box(r, pts, {x: 3.25, y: 0, z: 2.2, w: 0.35, d: 0.2, h: 0.42}, 'technik'));
+  anWand('vorne', 'ton', box(r, pts, {x: 7.05, y: 0, z: 2.2, w: 0.35, d: 0.2, h: 0.42}, 'technik'));
+  anWand('vorne', 'steuerung', box(r, pts, {x: 8.45, y: 0, z: 1.1, w: 0.25, d: 0.04, h: 0.35}, 'technik'));
+  anWand('vorne', 'empfaenger', box(r, pts, {x: 5.6, y: 0, z: 0.6, w: 0.4, d: 0.08, h: 0.15}, 'technik'));
 
-  // Kabelweg im Boden und in der Wand
-  const kabel = pts([7.2, 1.3, 0], [7.2, 0.6, 0], [5.35, 0.6, 0], [5.35, 0.02, 0], [5.35, 0.02, 0.6]);
-  add('kabelweg', -50, 0, (
-    <g>
-      <polyline className={styles.kabel} points={kabel} />
-      <polyline className={styles.kabelKlick} points={kabel} />
-    </g>
-  ));
+  // Kabelweg: Pult -> Seitenwand -> Kabelkanal an der Wand entlang -> Großbildschirm
+  const kabelTeil = (wand, punkte) => {
+    const k = pts(...punkte);
+    anWand(wand, 'kabelweg', (
+      <g>
+        <polyline className={styles.kabel} points={k} />
+        <polyline className={styles.kabelKlick} points={k} />
+      </g>
+    ));
+  };
+  kabelTeil('vorne', [[8.96, 0.04, 0.05], [5.33, 0.04, 0.05], [5.33, 0.04, 0.85]]);
+  kabelTeil('rechts', [[8.84, 1.7, 0.6], [8.96, 1.7, 0.6], [8.96, 1.7, 0.05], [8.96, 0.04, 0.05]]);
 
   // WLAN-Ausleuchtung am Boden
   const [ax, ay] = P(4.5, 4, 0);
@@ -202,16 +211,18 @@ function szene(r) {
     }
   }
 
-  // Pult mit Laptop, Dokumentenkamera, Anschlussfeld; Umschalter darunter
-  const tp = tiefe(7.2, 1.7);
-  add('pult', tp, 0, box(r, pts, {x: 6.4, y: 1.3, w: 1.6, d: 0.8, h: 0.78}, 'moebel'));
-  add('pult', tp, 1, box(r, pts, {x: 6.6, y: 1.5, z: 0.78, w: 0.45, d: 0.3, h: 0.02}, 'geraet'));
-  add('pult', tp, 2, <polygon className={styles.laptop} points={pts([6.6, 1.5, 0.8], [7.05, 1.5, 0.8], [7.05, 1.47, 1.1], [6.6, 1.47, 1.1])} />);
-  add('doku', tp, 1, box(r, pts, {x: 7.5, y: 1.45, z: 0.78, w: 0.2, d: 0.25, h: 0.03}, 'technik'));
-  add('doku', tp, 2, <polyline className={styles.arm} points={pts([7.6, 1.5, 0.81], [7.6, 1.5, 1.28], [7.6, 1.72, 1.3])} />);
-  add('doku', tp, 3, box(r, pts, {x: 7.52, y: 1.66, z: 1.22, w: 0.16, d: 0.14, h: 0.07}, 'technik'));
-  add('anschlussfeld', tp, 1, box(r, pts, {x: 7.1, y: 1.86, z: 0.78, w: 0.45, d: 0.16, h: 0.04}, 'technik'));
-  add('umschalter', tiefe(7.1, 2.2), 0, box(r, pts, {x: 6.9, y: 2.12, z: 0.25, w: 0.4, d: 0.18, h: 0.1}, 'technik', styles.halbtransparent));
+  // Pult an der Seitenwand, Blick in die Klasse; Lehrerstuhl zwischen Pult und Stirnwand
+  B('pult', {x: 7.9, y: 0.74, z: 0.45, w: 0.4, d: 0.04, h: 0.42}, 'stuhl');
+  B('pult', {x: 7.9, y: 0.8, w: 0.4, d: 0.38, h: 0.45}, 'stuhl');
+  const tp = tiefe(8.1, 1.7);
+  add('pult', tp, 0, box(r, pts, {x: 7.3, y: 1.3, w: 1.6, d: 0.8, h: 0.78}, 'moebel'));
+  add('pult', tp, 1, box(r, pts, {x: 7.65, y: 1.45, z: 0.78, w: 0.45, d: 0.28, h: 0.02}, 'geraet'));
+  add('pult', tp, 2, <polygon className={styles.laptop} points={pts([7.65, 1.73, 0.8], [8.1, 1.73, 0.8], [8.1, 1.8, 1.1], [7.65, 1.8, 1.1])} />);
+  add('doku', tp, 1, box(r, pts, {x: 8.4, y: 1.62, z: 0.78, w: 0.2, d: 0.22, h: 0.03}, 'technik'));
+  add('doku', tp, 2, <polyline className={styles.arm} points={pts([8.5, 1.75, 0.81], [8.5, 1.75, 1.28], [8.5, 1.53, 1.3])} />);
+  add('doku', tp, 3, box(r, pts, {x: 8.42, y: 1.45, z: 1.22, w: 0.16, d: 0.14, h: 0.07}, 'technik'));
+  add('anschlussfeld', tp, 1, box(r, pts, {x: 7.38, y: 1.5, z: 0.78, w: 0.16, d: 0.45, h: 0.04}, 'technik'));
+  add('umschalter', tiefe(8.1, 2.2), 0, box(r, pts, {x: 7.9, y: 2.12, z: 0.25, w: 0.4, d: 0.18, h: 0.1}, 'technik', styles.halbtransparent));
 
   // Access Point an der Decke (über allem)
   const [dx, dy] = P(4.5, 4, H);
