@@ -214,9 +214,19 @@
 }
 
 .terminalTitel {
-  font-family: var(--az-font-mono);
   font-size: 0.8rem;
   color: var(--az-muted);
+}
+
+.terminalInhalt .terminalUeberschrift {
+  margin: 0 0 0.35rem;
+  font-size: 1.25rem;
+}
+
+.terminalLinks {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 1.5rem;
 }
 
 .terminalInhalt {
@@ -225,14 +235,8 @@
 
 .prompt {
   margin: 0 0 1.1rem;
-  font-family: var(--az-font-mono);
-  font-size: 0.85rem;
+  font-size: 0.95rem;
   color: var(--az-muted);
-}
-
-.promptZeichen {
-  color: var(--ifm-color-primary);
-  margin-right: 0.35rem;
 }
 
 .checkliste {

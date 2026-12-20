@@ -1,5 +1,5 @@
 ---
-title: "Votum: Ausstattungsempfehlung für Schulen"
+title: "VOTUM 2026: Ausstattungsempfehlung für Schulen in Bayern"
 sidebar_position: 1
 sidebar_label: "Votum: die Ausstattungsempfehlung"
 description: "Das VOTUM 2026: offizielle Empfehlungen zur IT-Ausstattung von Schulen in Bayern."

@@ -17,12 +17,12 @@ export const KAPITEL = [
   {nr: '10', ordner: 'vorlagen', titel: 'Vorlagen und Checklisten', frage: 'Gibt es eine Checkliste oder Vorlage?', to: '/vorlagen/uebergabe', Icon: FileText, breit: true},
 ];
 
-// Aus docs/01-einstieg/erste-schritte.md, Abschnitt „Übersicht der Sofort-Maßnahmen“
+// Kurzfassung von docs/01-einstieg/erste-schritte.md, Abschnitt „Das Wichtigste in den ersten Tagen“
 export const SOFORT = [
-  {titel: 'Erstes Gespräch', text: 'Übernahme und Besonderheiten der Schule kennen'},
-  {titel: 'Zugangssicherung', text: 'Master-Passwörter und Admin-Zugänge übernehmen'},
-  {titel: 'Bestandsaufnahme', text: 'Server, Netzwerke und Lizenzen sichten'},
-  {titel: 'Kontaktdaten', text: 'Sachaufwandsträger und Dienstleister hinterlegen'},
+  {titel: 'Mit der bisherigen Systembetreuung sprechen', text: 'Was läuft an der Schule wie, was ist zu beachten?'},
+  {titel: 'Passwörter und Zugänge übernehmen', text: 'Für alle wichtigen Systeme, z. B. Schulserver und ByCS'},
+  {titel: 'Überblick verschaffen', text: 'Welche Geräte, Server und Programme gibt es an der Schule?'},
+  {titel: 'Ansprechpartner notieren', text: 'Wer ist bei der Gemeinde bzw. Stadt und bei der IT-Firma zuständig?'},
 ];
 
 export const VORLAGEN = [
