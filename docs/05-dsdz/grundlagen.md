@@ -1,43 +1,83 @@
 ---
-title: "Digitale Schule der Zukunft (DSDZ): Grundlagen"
+title: "Digitale Schule der Zukunft (DSDZ): Überblick"
 sidebar_position: 1
-sidebar_label: "Grundlagen"
-description: "Digitale Schule der Zukunft (DSDZ) in Bayern: teilnehmende Schularten, Jahrgangsstufen, Zuschuss von 350 Euro, Voraussetzungen."
+sidebar_label: "Überblick"
+description: "Digitale Schule der Zukunft (DSDZ) in Bayern kompakt: Schularten, Jahrgangsstufen, 350 Euro Zuschuss, Teilnahmevoraussetzungen und was auf die Systembetreuung zukommt."
 ---
 
-# Digitale Schule der Zukunft (DSDZ): Grundlagen
+# DSDZ im Überblick
 
-Mit der DSDZ werden ganze Jahrgangsstufen **1:1 mit Schülergeräten** ausgestattet. Für die Systembetreuung ist das eines der größten Projekte überhaupt, weil plötzlich hunderte private Geräte ins Schulnetz kommen.
+Bei der **Digitalen Schule der Zukunft (DSDZ)** werden ganze Jahrgangsstufen **1:1 mit Tablets oder Notebooks** ausgestattet. Die Eltern kaufen die Geräte, der Freistaat gibt einen Zuschuss. Rechtsgrundlage ist die Bekanntmachung des Kultusministeriums (KMBek) vom 31.05.2024, zuletzt geändert am 18.02.2026. Sie gilt bis 31.12.2028.
+
+<div className="az-kennzahlen">
+  <div><strong>350 €</strong><span>Zuschuss pro Gerät, einmalig</span></div>
+  <div><strong>2 neue</strong><span>Jahrgangsstufen pro Schuljahr, bestehende laufen weiter</span></div>
+  <div><strong>10 Zoll</strong><span>Mindestgröße des Bildschirms</span></div>
+  <div><strong>1 MBit/s</strong><span>Internet pro Schüler (Richtwert)</span></div>
+</div>
 
 ---
 
-## Das Wichtigste in Kürze
+## Wer kann teilnehmen?
 
-* **Wer?** Mittel-, Real- und Wirtschaftsschulen, Schulen besonderer Art, Gymnasien und Freie Waldorfschulen. **Grundschulen, Förderschulen und berufliche Schulen nehmen nicht teil.**
-* **Welche Klassen?** Pro Schuljahr bis zu zwei Jahrgangsstufen: an Mittel-, Real- und Wirtschaftsschulen aus **7 und 8**, an Gymnasien und Freien Waldorfschulen aus **7 bis 10**. In der Regel beginnt die Ausstattung ab Jahrgangsstufe 8, ab Jahrgangsstufe 7 nur, wenn das pädagogische Konzept der Schule das vorsieht und es im Medienkonzept festgehalten ist.
-* **Wer kauft?** Die **Eltern** (bzw. volljährige Schüler). Das Gerät gehört ihnen.
-* **Zuschuss:** **350 € pro Gerät**, das sind etwa 50 % des Gerätepreises.
-* **Sachaufwandsträger:** muss der Teilnahme zustimmen, vor allem der Einbindung privater Geräte in die IT. Er ist **nicht** verpflichtet, Geräte zu kaufen.
+Pro Schuljahr können Klassen aus **bis zu zwei Jahrgangsstufen neu** einsteigen. Klassen, die schon ausgestattet sind, bleiben beim Vorrücken 1:1-Klassen und **laufen bis zum Ende der Schulzeit weiter** (KMBek Nr. 6.1.2).
+
+| Schulart | Neueinstieg möglich in Jgst. | 1:1-Klassen dann bis Jgst. |
+| :--- | :--- | :--- |
+| Mittelschule | 7 und 8 | 9, im M-Zweig 10 |
+| Realschule, Wirtschaftsschule | 7 und 8 | 10 (bzw. bis zum Abschluss) |
+| Schule besonderer Art | 7 und 8 | bis zum Abschluss |
+| Gymnasium | 7 bis 10 | 13 |
+| Freie Waldorfschule | 7 bis 10 | bis zum Abschluss |
+
+* **In der Regel ab Jahrgangsstufe 8.** Ab Jahrgangsstufe 7 nur, wenn das pädagogische Konzept der Schule es vorsieht und es im **Medienkonzept** festgehalten ist.
+* **Jahrgangsstufen 5 und 6** sollen schrittweise an das digitale Lernen herangeführt werden, vor allem mit **schulischen Leihgeräten**.
+* **Übergangsregel:** In den Schuljahren 2025/26 und 2026/27 ist ein geförderter Einstieg schon ab Jahrgangsstufe 5 möglich, für Schulen, die spätestens seit 2025/26 teilnehmen, und nur, wenn es im pädagogischen Konzept und im Medienkonzept steht.
+* **Nicht beteiligt** sind Grundschulen, Förderschulen und berufliche Schulen.
+* Die Teilnahme ist für die Schule **freiwillig** und wird **jedes Jahr neu** im Schulportal angemeldet. Das Kultusministerium bestätigt sie im Rahmen der verfügbaren Haushaltsmittel.
 
 ---
 
 ## Voraussetzungen für die Teilnahme
 
-* Zustimmung des Sachaufwandsträgers
-* Technische Voraussetzungen, die bestätigt werden müssen:
-  * Breitband (Richtwert: **1 MBit/s pro Schüler**)
-  * **flächendeckendes WLAN**
-  * Lademöglichkeiten
-  * Bildschirmübertragung (Screen Mirroring) im Klassenzimmer
-* Bestätigung der Teilnahme durch das Kultusministerium
+Alle Punkte müssen erfüllt sein, bevor gefördert werden kann:
 
-:::tip Praxis-Tipp
-Das WLAN sollte geprüft werden, bevor die Geräte kommen, nicht danach. 30 Tablets in einem Raum sind etwas anderes als 3 Lehrergeräte. Siehe [WLAN](../06-technik/wlan.md).
+| Voraussetzung | Was genau? |
+| :--- | :--- |
+| **Zustimmung des Sachaufwandsträgers** | vor allem dazu, dass private Schülergeräte in die schulische IT eingebunden werden |
+| **Internet** | Richtwert 1 MBit/s pro Schüler der beteiligten Klassen |
+| **WLAN** | flächendeckende Ausleuchtung |
+| **Laden** | Lademöglichkeiten oder ein Ladekonzept (z. B. Akku hält den ganzen Schultag) |
+| **Bildübertragung** | Screen Mirroring auf Beamer oder Display im Klassenzimmer |
+| **Anmeldung** | Registrierung im Schulportal und Bestätigung durch das Kultusministerium |
+
+:::warning Wichtig für Eltern
+Geräte, die **vor** der Bestätigung durch das Kultusministerium gekauft werden, sind **nicht förderfähig**. Die Schule teilt mit, ab wann gekauft werden darf.
+:::
+
+Die technischen Punkte bestätigt die Schule gegenüber dem Kultusministerium. Hier ist die Systembetreuung gefragt: Details unter [WLAN, Laden, Bildübertragung](./infrastruktur.md).
+
+---
+
+## Was kommt auf die Systembetreuung zu?
+
+:::info Grundlage ist das Medienkonzept
+Bevor es losgeht, sollte das **Medienkonzept** der Schule stehen. In diesem Rahmen werden die folgenden Punkte **gemeinsam mit Schulleitung und Sachaufwandsträger** besprochen und festgelegt. → [Medienkonzept](../10-vorlagen/medienkonzept.md)
+:::
+
+* **Infrastruktur:** WLAN, Internet, Laden und Bildübertragung in den betroffenen Räumen prüfen und Lücken mit dem Sachaufwandsträger klären.
+* **Geräteauswahl:** bei den technischen Mindestkriterien beraten (Betriebssystem, Größe, Stift, Tastatur, MDM). → [Geräte und Mindestkriterien](./geraete.md)
+* **Verwaltung:** klären, ob und wie die Geräte über ein MDM verwaltet werden, und wer das übernimmt (Schule, Sachaufwandsträger oder Dienstleister). → [MDM und Classroom-Management](./technik-mdm.md)
+* **Im Betrieb:** Ansprechpartner bei technischen Fragen, ohne für private Geräte zu haften oder sie zu reparieren.
+
+:::tip Erfahrung aus der Praxis
+Wer Zuständigkeiten (vor allem für MDM und Support) **schriftlich mit Schulleitung und Sachaufwandsträger** klärt, bevor die Geräte kommen, erspart sich später viel Arbeit. Laut Kultusministerium hängt der Supportaufwand vor allem vom gewählten Verwaltungsmodell ab.
 :::
 
 ---
 
 **Quellen:**
-* [KM: Digitale Schule der Zukunft – Allgemeines](https://www.km.bayern.de/digitale-schule-der-zukunft/allgemein) (Stand 13.04.2026)
-* [KM: Teilnahme](https://www.km.bayern.de/digitale-schule-der-zukunft/schulleitungen-steuerungsgruppen/teilnahme) (Stand 20.11.2026)
-* [Änderung der Bekanntmachung „Digitale Schule der Zukunft“ vom 18.02.2026, BayMBl. 2026 Nr. 96](https://www.verkuendung-bayern.de/baymbl/2026-96)
+* [KMBek „Digitale Schule der Zukunft – Lernen mit mobilen Endgeräten“ (gesetze-bayern.de)](https://www.gesetze-bayern.de/Content/Document/BayVV_2230_1_3_K_14543/true), Nr. 2, 3, 6.1; Änderung vom 18.02.2026: [BayMBl. 2026 Nr. 96](https://www.verkuendung-bayern.de/baymbl/2026-96)
+* [KM: Schulaufwandsträger (Allgemeines)](https://www.km.bayern.de/digitale-schule-der-zukunft/allgemein)
+* [KM: Teilnahme](https://www.km.bayern.de/digitale-schule-der-zukunft/schulleitungen-steuerungsgruppen/teilnahme)
+* [KM: Schule digital weiterentwickeln](https://www.km.bayern.de/digitale-schule-der-zukunft/schulleitungen-steuerungsgruppen/schule-digital-weiterentwickeln) (Erkenntnisse der Pilotphase)

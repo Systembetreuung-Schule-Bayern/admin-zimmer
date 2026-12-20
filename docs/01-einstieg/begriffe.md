@@ -11,6 +11,10 @@ In der Systembetreuung fallen viele Abkürzungen und Fachwörter. Diese Liste er
 
 ---
 
+## Access Point
+
+WLAN-Sender, meist an der Decke montiert. In der Regel hängt in jedem Unterrichtsraum einer. → [WLAN](../06-technik/wlan.md)
+
 ## Administrator-Konto (Admin-Konto)
 
 Ein Benutzerkonto mit vollen Rechten, z. B. um Benutzer anzulegen oder Einstellungen zu ändern. Die Passwörter dieser Konten werden bei einer Übergabe geändert. → [Erste Schritte](./erste-schritte.md)
@@ -97,7 +101,7 @@ Bayerisches Staatsministerium für Unterricht und Kultus, kurz Kultusministerium
 
 ## MDM (Mobile Device Management)
 
-Ein Programm zur zentralen Verwaltung von Tablets und Laptops: Apps verteilen, Einstellungen setzen, Geräte zurücksetzen. Beispiele sind Jamf, Relution oder Intune. → [Schulserver und MDM](../06-technik/schulserver-mdm.md)
+Ein Programm zur zentralen Verwaltung von Tablets und Laptops: Apps verteilen, Einstellungen setzen, Geräte zurücksetzen. Beispiele sind Jamf, Relution oder Intune. → [MDM: Geräte zentral verwalten](../06-technik/schulserver-mdm/mdm.md)
 
 ## mebis
 
@@ -119,9 +123,17 @@ Regeln der Schule für die Nutzung von Computern, Tablets und Internet. Jede Sch
 
 Ein kleiner Computer, der direkt in einen Großbildschirm eingeschoben wird. So ist am Bildschirm ein PC vorhanden, ohne zusätzliche Kabel. → [Klassenzimmer](../06-technik/klassenzimmer.mdx#anschlussvarianten)
 
+## PoE (Power over Ethernet)
+
+Stromversorgung über das Netzwerkkabel. Access Points brauchen so keine eigene Steckdose, der Switch liefert den Strom mit. → [WLAN](../06-technik/wlan.md)
+
 ## Präsentationsumschalter {#praesentationsumschalter}
 
 Ein Gerät, meist unter dem Pult, an das mehrere Bildquellen angeschlossen werden, z. B. Laptop und Dokumentenkamera. Es leitet die gewählte Quelle über ein Kabel zum Bildschirm weiter, oft automatisch. → [Klassenzimmer](../06-technik/klassenzimmer.mdx#anschlussvarianten)
+
+## RADIUS
+
+Anmeldeverfahren für das WLAN, bei dem sich jede Person oder jedes Gerät mit eigenen Zugangsdaten anmeldet statt mit einem gemeinsamen Passwort. Sicher, aber aufwendig. → [WLAN](../06-technik/wlan.md)
 
 ## Sachaufwandsträger
 
@@ -133,7 +145,7 @@ Die Basisfortbildung der ALP für Systembetreuerinnen und Systembetreuer. → [S
 
 ## Schulserver
 
-Zentraler Rechner der Schule, z. B. für Benutzerkonten, Dateiablage und Internetfilter. Ein bekanntes Beispiel ist IServ. → [Schulserver und MDM](../06-technik/schulserver-mdm.md)
+Sammelbegriff für zwei verschiedene Dinge: den Server in der Verwaltung, auf dem die ASV läuft, und eine Schulplattform im Unterrichtsnetz (z. B. IServ) für Benutzerkonten, Dateiablage, Drucken und Internetfilter. Viele, vor allem kleine Schulen brauchen keine Schulplattform. → [Schulserver und MDM](../06-technik/schulserver-mdm/index.md)
 
 ## Soundbar {#soundbar}
 
@@ -157,7 +169,7 @@ Ab 2027 erhält der Sachaufwandsträger einen festen Betrag pro Schüler für di
 
 ## VLAN
 
-Ein Teilnetz innerhalb des Schulnetzes. So werden z. B. Verwaltungs- und Unterrichtsnetz voneinander getrennt. → [Netzwerk](../06-technik/netzwerk.md)
+Ein Teilnetz innerhalb des Schulnetzes. So werden z. B. Verwaltungs- und Unterrichtsnetz voneinander getrennt. Für den Unterricht selbst ist ein einziges Netz meist besser. → [Netzwerk](../06-technik/netzwerk.md)
 
 ## Votum
 

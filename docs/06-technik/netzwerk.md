@@ -15,7 +15,7 @@ Das Netzwerk ist Sache des **Sachaufwandsträgers**. Die Systembetreuung sollte 
 
 * **Verwaltungsnetz** und **Unterrichtsnetz** müssen getrennt sein, logisch oder physisch. Das ist in der Bekanntmachung zur IT-Nutzung vorgeschrieben (Nr. 2.6).
 * Das Votum nennt als Weg z. B. **VLANs mit Firewall-Regeln** oder getrennte Internetanschlüsse (Kap. 1.3, S. 8).
-* Das Unterrichtsnetz kann bei Bedarf weiter unterteilt werden, z. B. in ein eigenes **Lehrernetz**.
+* Das Unterrichtsnetz kann bei Bedarf weiter unterteilt werden, z. B. in ein eigenes **Lehrernetz**. Das Votum betont aber, dass die Aufteilung den Unterricht nicht erschweren darf. In der Praxis ist **ein gemeinsames Unterrichtsnetz** meist die bessere Wahl, Begründung siehe [WLAN](./wlan.md#ein-netz-für-den-unterricht-statt-vieler-vlans).
 * Strengere Option: im Verwaltungsnetz ganz **auf WLAN verzichten**.
 
 ## Nutzungsdauer (laut Votum)
