@@ -48,21 +48,6 @@ function Hero({titel, seiten}) {
           Realschule und Gymnasium.
         </p>
 
-        <aside className={styles.privat} aria-labelledby="privat-hinweis">
-          <span className={styles.privatIcon} aria-hidden="true"><Info size={20} strokeWidth={2} /></span>
-          <div>
-            <p id="privat-hinweis" className={styles.privatTitel}>
-              Private Seite, kein offizielles Angebot
-            </p>
-            <p className={styles.privatText}>
-              Diese Seite wird privat von einer Lehrkraft betrieben, die selbst als Systembetreuer tätig ist.
-              Sie enthält keine offiziellen Inhalte des Kultusministeriums, eines Schulamts oder
-              einer anderen Behörde, sondern Zusammenfassungen und Empfehlungen eines Kollegen.
-              Verbindlich sind allein die jeweils verlinkten Originalquellen.
-            </p>
-          </div>
-        </aside>
-
         <Link to="/search" className={styles.suche} onClick={sucheOeffnen}>
           <Search size={18} strokeWidth={2} aria-hidden="true" />
           <span>Anrechnungsstunden, ByCS, DSDZ …</span>
@@ -88,36 +73,53 @@ function Hero({titel, seiten}) {
         </dl>
       </div>
 
-      <div className={styles.terminal} aria-label="Die ersten Tage im Amt">
-        <div className={styles.terminalKopf}>
-          <span className={styles.ampel} aria-hidden="true"><i /><i /><i /></span>
-          <span className={styles.terminalTitel}>Neu im Amt?</span>
-        </div>
-        <div className={styles.terminalInhalt}>
-          <h2 className={styles.terminalUeberschrift}>Die ersten Tage im Amt</h2>
-          <p className={styles.prompt}>
-            Diese vier Dinge zuerst erledigen. Alles andere hat Zeit.
-          </p>
-          <ul className={styles.checkliste}>
-            {SOFORT.map((s) => (
-              <li key={s.titel}>
-                <span className={styles.haken} aria-hidden="true"><Check size={14} strokeWidth={3} /></span>
-                <span>
-                  <strong>{s.titel}</strong>
-                  <span className={styles.checkText}>{s.text}</span>
-                </span>
-              </li>
-            ))}
-          </ul>
-          <div className={styles.terminalLinks}>
-            <Link className={styles.terminalLink} to="/einstieg/erste-schritte">
-              Schritt für Schritt erklärt
-              <ArrowUpRight size={16} aria-hidden="true" />
-            </Link>
-            <Link className={styles.terminalLink} to="/einstieg/uebergabe-checkliste">
-              Checkliste zum Abhaken
-              <ArrowUpRight size={16} aria-hidden="true" />
-            </Link>
+      <div className={styles.heroRechts}>
+        <aside className={styles.privat} aria-labelledby="privat-hinweis">
+          <span className={styles.privatIcon} aria-hidden="true"><Info size={20} strokeWidth={2} /></span>
+          <div>
+            <p id="privat-hinweis" className={styles.privatTitel}>
+              Private Seite, kein offizielles Angebot
+            </p>
+            <p className={styles.privatText}>
+              Diese Seite wird privat von einer Lehrkraft betrieben, die selbst als Systembetreuer tätig ist.
+              Sie enthält keine offiziellen Inhalte des Kultusministeriums, eines Schulamts oder
+              einer anderen Behörde, sondern Zusammenfassungen und Empfehlungen eines Kollegen.
+              Verbindlich sind allein die jeweils verlinkten Originalquellen.
+            </p>
+          </div>
+        </aside>
+
+        <div className={styles.terminal} aria-label="Die ersten Tage im Amt">
+          <div className={styles.terminalKopf}>
+            <span className={styles.ampel} aria-hidden="true"><i /><i /><i /></span>
+            <span className={styles.terminalTitel}>Neu im Amt?</span>
+          </div>
+          <div className={styles.terminalInhalt}>
+            <h2 className={styles.terminalUeberschrift}>Die ersten Tage im Amt</h2>
+            <p className={styles.prompt}>
+              Diese vier Dinge zuerst erledigen. Alles andere hat Zeit.
+            </p>
+            <ul className={styles.checkliste}>
+              {SOFORT.map((s) => (
+                <li key={s.titel}>
+                  <span className={styles.haken} aria-hidden="true"><Check size={14} strokeWidth={3} /></span>
+                  <span>
+                    <strong>{s.titel}</strong>
+                    <span className={styles.checkText}>{s.text}</span>
+                  </span>
+                </li>
+              ))}
+            </ul>
+            <div className={styles.terminalLinks}>
+              <Link className={styles.terminalLink} to="/einstieg/erste-schritte">
+                Schritt für Schritt erklärt
+                <ArrowUpRight size={16} aria-hidden="true" />
+              </Link>
+              <Link className={styles.terminalLink} to="/einstieg/uebergabe-checkliste">
+                Checkliste zum Abhaken
+                <ArrowUpRight size={16} aria-hidden="true" />
+              </Link>
+            </div>
           </div>
         </div>
       </div>
@@ -263,10 +265,10 @@ export default function Startseite() {
         <script type="application/ld+json">{JSON.stringify(webseite)}</script>
       </Head>
       <Hero titel={siteConfig.title} seiten={gesamt} />
-      <Kapitel zaehler={zaehler} />
-      <Schnellzugriff />
       <Ziele />
       <Hinweise />
+      <Kapitel zaehler={zaehler} />
+      <Schnellzugriff />
     </div>
   );
 }
