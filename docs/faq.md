@@ -193,7 +193,7 @@ Nicht genannt und damit nicht beteiligt sind Grundschulen, Förderschulen und be
 
 → [KM: Teilnahme an der DSDZ](https://www.km.bayern.de/digitale-schule-der-zukunft/schulleitungen-steuerungsgruppen/teilnahme) · [Bekanntmachung, Änderung vom 18.02.2026 (BayMBl. 2026 Nr. 96)](https://www.verkuendung-bayern.de/baymbl/2026-96)
 
-Mehr dazu: [DSDZ-Grundlagen](./05-dsdz/grundlagen.md)
+Mehr dazu: [DSDZ im Überblick](./05-dsdz/grundlagen.md)
 
 </details>
 
@@ -204,7 +204,7 @@ Mehr dazu: [DSDZ-Grundlagen](./05-dsdz/grundlagen.md)
 
 → [KM: Digitale Schule der Zukunft, Allgemeines](https://www.km.bayern.de/digitale-schule-der-zukunft/allgemein)
 
-Mehr dazu: [Eltern und Finanzierung](./05-dsdz/eltern.md)
+Mehr dazu: [Förderung und Gerätekauf](./05-dsdz/eltern.md)
 
 </details>
 

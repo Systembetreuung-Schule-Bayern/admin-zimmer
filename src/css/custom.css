@@ -799,3 +799,103 @@ html.docs-doc-id-index .theme-doc-footer {
   color: var(--az-muted);
   font-size: 0.85rem;
 }
+
+/*
+ * Inhaltsbausteine für Themenseiten (z. B. DSDZ)
+ * .az-kennzahlen: Raster mit den wichtigsten Zahlen einer Seite
+ * .az-schritte:   nummerierter Ablauf mit Linie (umschließt eine normale Markdown-Liste 1. 2. 3.)
+ */
+.az-kennzahlen {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(9.5rem, 1fr));
+  gap: 0.75rem;
+  margin: 1.5rem 0 2rem;
+}
+
+.az-kennzahlen > div {
+  padding: 0.9rem 1rem;
+  border: 1px solid var(--az-line);
+  border-radius: 12px;
+  background: var(--az-surface);
+}
+
+.az-kennzahlen strong {
+  display: block;
+  font-family: var(--az-font-mono);
+  font-size: 1.35rem;
+  font-weight: 600;
+  letter-spacing: -0.03em;
+  line-height: 1.2;
+  color: var(--ifm-color-primary);
+}
+
+.az-kennzahlen span {
+  display: block;
+  margin-top: 0.3rem;
+  font-size: 0.86rem;
+  line-height: 1.4;
+  color: var(--az-muted);
+}
+
+.az-schritte > ol {
+  counter-reset: az-schritt;
+  list-style: none;
+  margin: 1.5rem 0 2rem;
+  padding-left: 0;
+}
+
+.az-schritte > ol > li {
+  counter-increment: az-schritt;
+  position: relative;
+  margin: 0;
+  padding: 0 0 1.15rem 3rem;
+}
+
+.az-schritte > ol > li::before {
+  content: counter(az-schritt);
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 2rem;
+  height: 2rem;
+  border: 1px solid color-mix(in srgb, var(--ifm-color-primary) 55%, var(--az-line));
+  border-radius: 50%;
+  background: var(--az-accent-soft);
+  color: var(--ifm-color-primary);
+  font-family: var(--az-font-mono);
+  font-size: 0.9rem;
+  font-weight: 600;
+  line-height: 1.9rem;
+  text-align: center;
+}
+
+.az-schritte > ol > li:not(:last-child)::after {
+  content: '';
+  position: absolute;
+  left: 1rem;
+  top: 2.2rem;
+  bottom: 0.15rem;
+  border-left: 1px solid var(--az-line);
+}
+
+.az-schritte > ol > li > p:first-child {
+  margin-bottom: 0.2rem;
+}
+
+/* Kurze Zuständigkeits-Markierung in Tabellen, z. B. „Systembetreuung“ */
+.az-marke {
+  display: inline-block;
+  padding: 0.05rem 0.5rem;
+  border-radius: 999px;
+  background: var(--az-accent-soft);
+  color: var(--ifm-color-primary);
+  font-family: var(--az-font-mono);
+  font-size: 0.78rem;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.az-schritte > ol > li strong:first-child {
+  display: block;
+  color: var(--az-ink);
+}
