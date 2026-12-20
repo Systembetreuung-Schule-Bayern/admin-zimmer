@@ -97,7 +97,7 @@ const config = {
     metadata: [
       {property: 'og:site_name', content: 'Systembetreuung kompakt'},
       {property: 'og:image:alt', content: 'Systembetreuung kompakt: Praxiswissen für pädagogische Systembetreuer an Schulen in Bayern'},
-      {name: 'description', content: 'Systembetreuung kompakt: Praxiswissen für pädagogische Systembetreuer an Grund- und Mittelschulen in Bayern. Rechtsgrundlagen, Förderprogramme, ByCS, DSDZ, Technik und Checklisten.'},
+      {name: 'description', content: 'Praxiswissen für pädagogische Systembetreuer an Grund- und Mittelschulen in Bayern: Rechtsgrundlagen, Förderprogramme, ByCS, DSDZ, Technik und Checklisten.'},
     ],
     colorMode: {
       respectPrefersColorScheme: true,

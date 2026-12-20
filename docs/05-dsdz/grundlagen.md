@@ -1,8 +1,8 @@
 ---
-title: "Digitale Schule der Zukunft (DSDZ): Überblick"
+title: "Digitale Schule der Zukunft (DSDZ)"
 sidebar_position: 1
 sidebar_label: "Überblick"
-description: "Digitale Schule der Zukunft (DSDZ) in Bayern kompakt: Schularten, Jahrgangsstufen, 350 Euro Zuschuss, Teilnahmevoraussetzungen und was auf die Systembetreuung zukommt."
+description: "Digitale Schule der Zukunft (DSDZ) in Bayern kompakt: Schularten, Jahrgangsstufen, 350 Euro Zuschuss, Voraussetzungen und Aufgaben der Systembetreuung."
 ---
 
 # DSDZ im Überblick

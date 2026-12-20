@@ -2,7 +2,7 @@
 title: "DSDZ: Geräte und Mindestkriterien"
 sidebar_position: 4
 sidebar_label: "Geräte und Mindestkriterien"
-description: "DSDZ: verbindliche und schulspezifische technische Mindestkriterien für Schülergeräte, Kriterien zur Geräteauswahl und warum ein einheitliches Gerät den Support erleichtert."
+description: "DSDZ: verbindliche und schulspezifische Mindestkriterien für Schülergeräte, Kriterien zur Auswahl und warum ein einheitliches Gerät den Support erleichtert."
 ---
 
 # Geräte und Mindestkriterien

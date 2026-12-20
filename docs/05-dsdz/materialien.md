@@ -2,7 +2,7 @@
 title: "DSDZ: Offizielle Materialien und Links"
 sidebar_position: 8
 sidebar_label: "Offizielle Materialien"
-description: "Alle offiziellen DSDZ-Quellen an einem Ort: Seiten des Kultusministeriums, Bekanntmachung, Praxisleitfaden, Materialien des ALP-Schulnetzes zu MDM, Laden und Bildübertragung."
+description: "Alle offiziellen DSDZ-Quellen an einem Ort: KM-Seiten, Bekanntmachung, Praxisleitfaden und ALP-Materialien zu MDM, Laden und Bildübertragung."
 ---
 
 # Offizielle Materialien und Links

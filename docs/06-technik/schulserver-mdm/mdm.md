@@ -1,5 +1,5 @@
 ---
-title: "MDM an Schulen: Tablets und Notebooks zentral verwalten"
+title: "MDM an Schulen: Geräte zentral verwalten"
 sidebar_position: 6
 sidebar_label: "MDM: Geräte zentral verwalten"
 description: "Mobile Device Management (MDM) an Schulen: was es kann, Registrierung beim Händler und Einwilligung bei schülereigenen Geräten."

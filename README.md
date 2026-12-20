@@ -74,6 +74,14 @@ Den Bing-Index nutzen auch andere Suchdienste mit, z. B. DuckDuckGo.
 1. [bing.com/webmasters](https://www.bing.com/webmasters) öffnen und anmelden.
 2. „Aus der Google Search Console importieren“ wählen. Damit werden Bestätigung und Sitemap übernommen, ein eigener DNS-Eintrag ist nicht nötig.
 
+### Automatische Meldung an Bing (IndexNow)
+
+Nach jeder Veröffentlichung meldet der Workflow neue, geänderte und entfernte Seiten per [IndexNow](https://www.indexnow.org/documentation) an Bing. Bing gibt die Meldung an die anderen IndexNow-Suchmaschinen weiter (u. a. Yandex, Seznam, Naver, Yep); DuckDuckGo bezieht seine klassischen Treffer größtenteils von Bing. Google nimmt an IndexNow nicht teil, dort wirkt weiter die Sitemap.
+
+- Schlüsseldatei: `static/1b9c61b6bb089811dec37d6782212954.txt` (muss öffentlich erreichbar bleiben, nicht löschen)
+- Skript: `scripts/indexnow.mjs`. Es vergleicht die neue Sitemap mit der zuletzt veröffentlichten (Änderungsdatum je Seite), wartet, bis GitHub Pages die neue Fassung ausliefert, und meldet nur die geänderten Seiten.
+- Ergebnis: im Actions-Protokoll unter „Geänderte Seiten per IndexNow melden“ und in den Bing Webmaster Tools unter „IndexNow“. Ein Fehler dort stoppt die Veröffentlichung nicht.
+
 ## Was die Seite für Suchmaschinen mitbringt
 
 - `sitemap.xml` mit Änderungsdatum je Seite (aus der Git-Historie), ohne die Suchseite
@@ -82,6 +90,6 @@ Den Bing-Index nutzen auch andere Suchdienste mit, z. B. DuckDuckGo.
 - je Seite: eigener Titel, `description`, `canonical`, Brotkrumen-Daten (schema.org); Startseite zusätzlich `WebSite`-Daten
 - Vorschaubild für geteilte Links: `static/img/og-bild.png` (1200 × 630 px)
 
-Bei neuen Seiten im Frontmatter immer `title` (aussagekräftig, mit Bezug zu Schule/Bayern, möglichst unter 45 Zeichen) und `description` (etwa 100 bis 160 Zeichen) setzen.
+Bei neuen Seiten im Frontmatter immer `title` (aussagekräftig, mit Bezug zu Schule/Bayern, höchstens 44 Zeichen, damit der Seitentitel samt „ | Systembetreuung kompakt“ unter 70 Zeichen bleibt) und `description` (etwa 100 bis 160 Zeichen) setzen. Längere Werte kürzen Bing und Google in der Trefferliste ab; das SEO-Prüfwerkzeug der Bing Webmaster Tools meldet sie als Fehler.
 
 Hinweis: `robots.txt` wird von Suchmaschinen nur im Hauptverzeichnis einer Domain gelesen. Sie wirkt also erst mit der eigenen Domain.
