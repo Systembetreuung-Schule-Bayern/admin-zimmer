@@ -3,7 +3,7 @@ import Link from '@docusaurus/Link';
 import Head from '@docusaurus/Head';
 import useDocusaurusContext from '@docusaurus/useDocusaurusContext';
 import {useAllDocsData} from '@docusaurus/plugin-content-docs/client';
-import {Search, ArrowUpRight, Check} from 'lucide-react';
+import {Search, ArrowUpRight, Check, Info} from 'lucide-react';
 import {KAPITEL, SOFORT, VORLAGEN, FRAGEN} from './daten';
 import styles from './styles.module.css';
 
@@ -47,6 +47,21 @@ function Hero({titel, seiten}) {
           mit Quellen belegt. Geschrieben für Grundschule und Mittelschule; vieles gilt genauso für
           Realschule und Gymnasium.
         </p>
+
+        <aside className={styles.privat} aria-labelledby="privat-hinweis">
+          <span className={styles.privatIcon} aria-hidden="true"><Info size={20} strokeWidth={2} /></span>
+          <div>
+            <p id="privat-hinweis" className={styles.privatTitel}>
+              Private Seite, kein offizielles Angebot
+            </p>
+            <p className={styles.privatText}>
+              Diese Seite wird privat von einer Lehrkraft betrieben, die selbst als Systembetreuer tätig ist.
+              Sie enthält keine offiziellen Inhalte des Kultusministeriums, eines Schulamts oder
+              einer anderen Behörde, sondern Zusammenfassungen und Empfehlungen eines Kollegen.
+              Verbindlich sind allein die jeweils verlinkten Originalquellen.
+            </p>
+          </div>
+        </aside>
 
         <Link to="/search" className={styles.suche} onClick={sucheOeffnen}>
           <Search size={18} strokeWidth={2} aria-hidden="true" />
@@ -208,10 +223,10 @@ function Hinweise() {
       <div className={styles.hinweis}>
         <h2 className={styles.klein}>Einordnung</h2>
         <p>
-          Diese Seite ist ein privates Angebot aus der Praxis der Systembetreuung. Sie ist keine
-          Veröffentlichung des Kultusministeriums oder eines Schulamts und keine Rechtsberatung.
-          Jede Seite nennt ihre Quellen; nicht sicher belegte Aussagen sind gekennzeichnet.
-          Verbindlich sind die jeweils zitierten Vorschriften.
+          Diese Seite ist ein privates Angebot eines Systembetreuers, keine Veröffentlichung des
+          Kultusministeriums oder eines Schulamts und keine Rechtsberatung. Persönliche
+          Empfehlungen sind als solche gekennzeichnet. Jede Seite nennt ihre Quellen; nicht sicher
+          belegte Aussagen sind markiert. Verbindlich sind die jeweils zitierten Vorschriften.
         </p>
       </div>
       <div className={styles.hinweis}>
