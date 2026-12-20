@@ -1,0 +1,702 @@
+/* Interaktives Klassenzimmer-Modell (Farben aus src/css/custom.css, --az-*) */
+
+.modell {
+  margin: 1.5rem 0 2.5rem;
+}
+
+/* Auf breiten Bildschirmen nutzt das Modell den Platz rechts neben dem Text */
+@media (min-width: 1200px) {
+  .modell {
+    width: min(72rem, calc(100vw - var(--doc-sidebar-width) - 5rem));
+  }
+}
+
+/* ---------- Bereichsknöpfe ---------- */
+
+.filter {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-bottom: 1rem;
+}
+
+.filterKnopf,
+.chip,
+.bereichKnopf {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  border: 1px solid var(--az-line-strong);
+  border-radius: 999px;
+  background: var(--az-bg);
+  color: var(--az-body);
+  font-family: var(--az-font-mono);
+  font-size: 0.82rem;
+  line-height: 1.2;
+  padding: 0.4rem 0.8rem;
+  cursor: pointer;
+  transition: border-color 0.15s, background 0.15s, color 0.15s;
+}
+
+.filterKnopf:hover,
+.chip:hover,
+.bereichKnopf:hover {
+  border-color: var(--ifm-color-primary);
+  color: var(--ifm-color-primary);
+}
+
+.filterAn,
+.filterAn:hover {
+  background: var(--ifm-color-primary);
+  border-color: var(--ifm-color-primary);
+  color: #fff;
+}
+
+/* ---------- Raster: Plan links, Kachel rechts ---------- */
+
+.raster {
+  display: grid;
+  grid-template-columns: minmax(0, 1.55fr) minmax(0, 1fr);
+  gap: 1.25rem;
+  align-items: start;
+}
+
+@media (max-width: 1199px) {
+  .raster {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+.planRahmen {
+  border: 1px solid var(--az-line);
+  border-radius: var(--ifm-global-radius);
+  background: var(--az-surface);
+  padding: 0.75rem;
+}
+
+.plan {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.hinweis {
+  margin: 0.4rem 0 0;
+  font-size: 0.78rem;
+  color: var(--az-muted);
+  text-align: center;
+}
+
+/* ---------- Grundriss ---------- */
+
+.boden {
+  fill: var(--az-bg);
+}
+
+.wand {
+  fill: none;
+  stroke: var(--az-ink);
+  stroke-width: 10;
+}
+
+.tuer {
+  fill: none;
+  stroke: var(--az-muted);
+  stroke-width: 1.5;
+  stroke-dasharray: 4 4;
+}
+
+.raumtext,
+.beschriftung,
+.klein {
+  fill: var(--az-muted);
+  font-family: var(--az-font-mono);
+  font-size: 15px;
+}
+
+.klein {
+  font-size: 10px;
+}
+
+.beschriftungHell {
+  fill: #fff;
+  font-family: var(--az-font-mono);
+  font-size: 12px;
+  pointer-events: none;
+}
+
+.moebel,
+.pult {
+  fill: var(--az-surface);
+  stroke: var(--az-line-strong);
+  stroke-width: 1.5;
+}
+
+.pult {
+  stroke-width: 2;
+}
+
+.geraet {
+  fill: var(--az-line-strong);
+  stroke: var(--az-muted);
+  stroke-width: 1;
+}
+
+.tafel {
+  fill: #2f5d4a;
+  stroke: var(--az-ink);
+  stroke-width: 1;
+}
+
+.seitentafel {
+  fill: #3d6f5a;
+  stroke: var(--az-ink);
+  stroke-width: 1;
+}
+
+.technik {
+  fill: var(--ifm-color-primary);
+  stroke: var(--ifm-color-primary-darkest);
+  stroke-width: 1;
+}
+
+.punkt {
+  fill: var(--az-bg);
+}
+
+.arm {
+  fill: none;
+  stroke: var(--ifm-color-primary);
+  stroke-width: 3;
+  stroke-linecap: round;
+}
+
+.funk {
+  fill: none;
+  stroke: var(--ifm-color-primary);
+  stroke-width: 2;
+  stroke-linecap: round;
+}
+
+.welle {
+  fill: var(--az-glow);
+  stroke: var(--ifm-color-primary);
+  stroke-width: 1;
+  stroke-dasharray: 3 5;
+  opacity: 0.6;
+}
+
+.unterPult {
+  fill: var(--az-bg);
+  stroke: var(--ifm-color-primary);
+  stroke-width: 1.5;
+  stroke-dasharray: 4 3;
+}
+
+.fenster {
+  fill: #9ccbe8;
+  stroke: var(--az-ink);
+  stroke-width: 1;
+}
+
+.kabel {
+  fill: none;
+  stroke: var(--ifm-color-primary);
+  stroke-width: 3;
+  stroke-dasharray: 8 6;
+}
+
+.kabelKlick {
+  fill: none;
+  stroke: transparent;
+  stroke-width: 22;
+}
+
+.klickflaeche {
+  fill: transparent;
+}
+
+/* ---------- Hotspots ---------- */
+
+.hotspot {
+  cursor: pointer;
+  outline: none;
+  transition: opacity 0.2s;
+}
+
+.marke circle {
+  fill: var(--az-ink);
+  stroke: var(--az-bg);
+  stroke-width: 2;
+  transition: fill 0.15s;
+}
+
+.marke text {
+  fill: var(--az-bg);
+  font-family: var(--az-font-mono);
+  font-size: 16px;
+  font-weight: 600;
+  pointer-events: none;
+}
+
+.hotspot:hover .marke circle,
+.hotspot:focus-visible .marke circle,
+.hervor .marke circle,
+.aktiv .marke circle {
+  fill: var(--ifm-color-primary);
+}
+
+.hotspot:hover .marke text,
+.hotspot:focus-visible .marke text,
+.hervor .marke text,
+.aktiv .marke text {
+  fill: #fff;
+}
+
+.hotspot:focus-visible .marke circle,
+.aktiv .marke circle {
+  stroke: var(--ifm-color-primary);
+  stroke-width: 6;
+  stroke-opacity: 0.35;
+}
+
+.aktiv .technik,
+.aktiv .pult,
+.aktiv .moebel,
+.aktiv .tafel,
+.aktiv .fenster,
+.hervor .technik,
+.hervor .pult,
+.hervor .moebel,
+.hervor .tafel,
+.hervor .fenster {
+  filter: drop-shadow(0 0 6px var(--ifm-color-primary));
+}
+
+.gedimmt {
+  opacity: 0.45;
+}
+
+.hotspot:focus-visible {
+  filter: drop-shadow(0 0 5px var(--ifm-color-primary));
+}
+
+/* ---------- Kachel ---------- */
+
+.kachel {
+  border: 1px solid var(--az-line);
+  border-top: 3px solid var(--ifm-color-primary);
+  border-radius: var(--ifm-global-radius);
+  background: var(--az-bg);
+  box-shadow: var(--az-shadow-md);
+  padding: 1.1rem 1.25rem 1.25rem;
+  font-size: 0.95rem;
+  scroll-margin-top: calc(var(--ifm-navbar-height) + 1rem);
+}
+
+@media (min-width: 1200px) {
+  .kachel {
+    position: sticky;
+    top: calc(var(--ifm-navbar-height) + 1rem);
+  }
+}
+
+.kachel p {
+  margin-bottom: 0.75rem;
+}
+
+.kopf {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  margin-bottom: 0.6rem;
+}
+
+.bereichKnopf {
+  background: var(--az-accent-soft);
+  border-color: transparent;
+  color: var(--ifm-color-primary);
+}
+
+.bereichName {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  font-family: var(--az-font-mono);
+  font-size: 0.82rem;
+  color: var(--ifm-color-primary);
+}
+
+.schliessen {
+  display: inline-flex;
+  border: 1px solid var(--az-line);
+  border-radius: 8px;
+  background: transparent;
+  color: var(--az-muted);
+  padding: 0.3rem;
+  cursor: pointer;
+}
+
+.schliessen:hover {
+  color: var(--az-ink);
+  border-color: var(--az-line-strong);
+}
+
+.kachelTitel {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 1.1rem;
+  margin: 0 0 0.5rem;
+}
+
+.nr,
+.nrKlein {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex: none;
+  border-radius: 999px;
+  background: var(--ifm-color-primary);
+  color: #fff;
+  font-family: var(--az-font-mono);
+  font-weight: 600;
+}
+
+.nr {
+  width: 1.7rem;
+  height: 1.7rem;
+  font-size: 0.85rem;
+}
+
+.nrKlein {
+  width: 1.25rem;
+  height: 1.25rem;
+  font-size: 0.7rem;
+}
+
+.fakten {
+  margin: 0 0 0.75rem;
+}
+
+.fakten dt {
+  font-family: var(--az-font-mono);
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--az-muted);
+  margin-top: 0.6rem;
+}
+
+.fakten dd {
+  margin: 0.1rem 0 0;
+}
+
+.weiterTitel {
+  font-family: var(--az-font-mono);
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--az-muted);
+  margin: 0.9rem 0 0.4rem !important;
+}
+
+.links {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.links li {
+  margin: 0.2rem 0;
+}
+
+.links a {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+}
+
+.chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+}
+
+.chip {
+  border-radius: 8px;
+  text-align: left;
+}
+
+/* ---------- 3D-Ansicht ---------- */
+
+.ansicht3d {
+  --k-boden: #e9edf1;
+  --k-raster: rgba(31, 35, 40, 0.07);
+  --k-wand-oben: #b9c2cb;
+  --k-wand-rechts: #d3d9df;
+  --k-wand-vorne: #f4f6f8;
+  --k-holz-oben: #dcc7a8;
+  --k-holz-rechts: #c2a985;
+  --k-holz-vorne: #ae946f;
+  --k-stuhl-oben: #8d99a6;
+  --k-stuhl-rechts: #6f7b88;
+  --k-stuhl-vorne: #5f6a76;
+  --k-schrank-oben: #c9d1d9;
+  --k-schrank-rechts: #aab4be;
+  --k-schrank-vorne: #b8c1ca;
+  --k-schirm: #1f2328;
+}
+
+:global(html[data-theme='dark']) .ansicht3d {
+  --k-boden: #141a21;
+  --k-raster: rgba(201, 209, 217, 0.05);
+  --k-wand-oben: #3a424c;
+  --k-wand-rechts: #262c35;
+  --k-wand-vorne: #1b2129;
+  --k-holz-oben: #6e5c46;
+  --k-holz-rechts: #5a4a38;
+  --k-holz-vorne: #4c3e2f;
+  --k-stuhl-oben: #46505b;
+  --k-stuhl-rechts: #353d47;
+  --k-stuhl-vorne: #2d343c;
+  --k-schrank-oben: #3d4550;
+  --k-schrank-rechts: #2c333c;
+  --k-schrank-vorne: #343c46;
+  --k-schirm: #05080c;
+}
+
+.boden3d {
+  fill: var(--k-boden);
+}
+
+.raster3d {
+  fill: none;
+  stroke: var(--k-raster);
+  stroke-width: 1;
+}
+
+.fOben,
+.fRechts,
+.fVorne {
+  stroke: rgba(0, 0, 0, 0.18);
+  stroke-width: 0.6;
+  stroke-linejoin: round;
+}
+
+.b_wand .fOben { fill: var(--k-wand-oben); }
+.b_wand .fRechts { fill: var(--k-wand-rechts); }
+.b_wand .fVorne { fill: var(--k-wand-vorne); }
+
+.b_moebel .fOben { fill: var(--k-holz-oben); }
+.b_moebel .fRechts { fill: var(--k-holz-rechts); }
+.b_moebel .fVorne { fill: var(--k-holz-vorne); }
+
+.b_stuhl .fOben { fill: var(--k-stuhl-oben); }
+.b_stuhl .fRechts { fill: var(--k-stuhl-rechts); }
+.b_stuhl .fVorne { fill: var(--k-stuhl-vorne); }
+
+.b_schrank .fOben { fill: var(--k-schrank-oben); }
+.b_schrank .fRechts { fill: var(--k-schrank-rechts); }
+.b_schrank .fVorne { fill: var(--k-schrank-vorne); }
+
+.b_technik .fOben { fill: var(--ifm-color-primary-lightest); }
+.b_technik .fRechts { fill: var(--ifm-color-primary-dark); }
+.b_technik .fVorne { fill: var(--ifm-color-primary); }
+
+.b_bildschirm .fOben { fill: var(--az-muted); }
+.b_bildschirm .fRechts { fill: var(--az-muted); }
+.b_bildschirm .fVorne {
+  fill: var(--k-schirm);
+  stroke: var(--ifm-color-primary);
+  stroke-width: 2;
+}
+
+.b_geraet .fOben,
+.b_geraet .fRechts,
+.b_geraet .fVorne,
+.tablet,
+.laptop {
+  fill: #59636e;
+  stroke: #2f363d;
+  stroke-width: 0.6;
+}
+
+.laptop {
+  fill: #2f363d;
+}
+
+.sprosse {
+  fill: none;
+  stroke: var(--az-ink);
+  stroke-width: 1;
+  opacity: 0.5;
+}
+
+.lot {
+  fill: none;
+  stroke: var(--ifm-color-primary);
+  stroke-width: 1;
+  stroke-dasharray: 3 4;
+  opacity: 0.6;
+}
+
+.apScheibe {
+  fill: var(--ifm-color-primary);
+  stroke: #fff;
+  stroke-width: 1.5;
+}
+
+.halbtransparent {
+  opacity: 0.85;
+}
+
+.ansichtWahl {
+  display: inline-flex;
+  margin-left: auto;
+  border: 1px solid var(--az-line-strong);
+  border-radius: 999px;
+  overflow: hidden;
+}
+
+.ansichtWahl button {
+  border: 0;
+  background: transparent;
+  color: var(--az-body);
+  font-family: var(--az-font-mono);
+  font-size: 0.82rem;
+  padding: 0.4rem 0.85rem;
+  cursor: pointer;
+}
+
+.ansichtWahl button[aria-pressed='true'] {
+  background: var(--az-ink);
+  color: var(--az-bg);
+}
+
+/* Größere Nummern auf dem Handy, damit sie sich gut antippen lassen */
+@media (max-width: 700px) {
+  .marke circle {
+    r: 26px;
+  }
+
+  .marke text {
+    font-size: 24px;
+    transform: translateY(3px);
+    transform-box: fill-box;
+  }
+}
+
+.werkzeuge {
+  display: flex;
+  justify-content: flex-end;
+  gap: 0.35rem;
+  margin-bottom: 0.4rem;
+}
+
+.werkzeuge button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 2.1rem;
+  height: 2.1rem;
+  border: 1px solid var(--az-line-strong);
+  border-radius: 8px;
+  background: var(--az-bg);
+  color: var(--az-body);
+  cursor: pointer;
+}
+
+.werkzeuge button:hover:not(:disabled) {
+  border-color: var(--ifm-color-primary);
+  color: var(--ifm-color-primary);
+}
+
+.werkzeuge button:disabled {
+  opacity: 0.4;
+  cursor: default;
+}
+
+.ansicht3d {
+  touch-action: pan-y;
+  user-select: none;
+}
+
+.verschiebbar {
+  touch-action: none;
+  cursor: grab;
+}
+
+.verschiebbar:active {
+  cursor: grabbing;
+}
+
+.tuer3d {
+  fill: var(--k-holz-rechts);
+  stroke: rgba(0, 0, 0, 0.25);
+  stroke-width: 1;
+}
+
+/* ---------- WebGL-Ansicht ---------- */
+
+.webgl {
+  position: relative;
+  border-radius: 8px;
+  overflow: hidden;
+  background: radial-gradient(ellipse at 50% 40%, var(--az-bg), var(--az-surface));
+}
+
+.leinwand {
+  display: block;
+  cursor: grab;
+}
+
+.leinwand:active {
+  cursor: grabbing;
+}
+
+.markenEbene {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+
+.marke3d {
+  position: absolute;
+  top: 0;
+  left: 0;
+  pointer-events: auto;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 1.75rem;
+  height: 1.75rem;
+  border: 2px solid var(--az-bg);
+  border-radius: 999px;
+  background: var(--az-ink);
+  color: var(--az-bg);
+  font-family: var(--az-font-mono);
+  font-size: 0.8rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.15s, opacity 0.2s;
+}
+
+.marke3d:hover,
+.marke3d:focus-visible,
+.marke3dAn {
+  background: var(--ifm-color-primary);
+  color: #fff;
+  outline: none;
+  box-shadow: 0 0 0 4px var(--az-glow);
+}
+
+@media (max-width: 700px) {
+  .marke3d {
+    width: 1.45rem;
+    height: 1.45rem;
+    font-size: 0.68rem;
+    border-width: 1.5px;
+  }
+}

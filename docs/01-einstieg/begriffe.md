@@ -23,6 +23,10 @@ Ein Benutzerkonto mit vollen Rechten, z. B. um Benutzer anzulegen oder Einstellu
 
 Akademie für Lehrerfortbildung und Personalführung in Dillingen. Sie bietet die Fortbildung SCHULNETZ an. → [SCHULNETZ](../09-fortbildung/schulnetz.md)
 
+## Anschlussfeld {#anschlussfeld}
+
+Eine Leiste oder Klappe im Lehrerpult, in der alle Anschlüsse an einer Stelle liegen: Kabel für den Bildschirm (z. B. HDMI und USB-C), Netzwerk und Steckdosen. → [Klassenzimmer](../06-technik/klassenzimmer.mdx#verkabelung)
+
 ## ASV
 
 Amtliche Schulverwaltung, das Verwaltungsprogramm der bayerischen Schulen mit allen Schülerdaten. Aus der ASV werden die Benutzerkonten für die ByCS übernommen. → [Konten und Schuljahreswechsel](../07-bycs/konten-import.md)
@@ -35,6 +39,10 @@ Beraterinnen und Berater digitale Bildung. Die informationstechnischen (iBdB) he
 
 Eine Vorschrift des Kultusministeriums. Für die Systembetreuung ist vor allem die Bekanntmachung „System- und Anwenderbetreuung an Schulen“ von 2025 wichtig. → [Aufgaben](../02-rolle-recht/aufgaben-dienstordnung.md)
 
+## Bildschirmübertragung (AirPlay, Google Cast, Miracast) {#bildschirmuebertragung}
+
+Das Bild eines Tablets oder Laptops ohne Kabel auf den Großbildschirm bringen. Die drei verbreiteten Standards: AirPlay (Apple), Google Cast (Chromebooks, Android) und Miracast (Windows, Android). Dafür braucht es einen passenden Empfänger am Bildschirm. → [Klassenzimmer](../06-technik/klassenzimmer.mdx#uebertragung)
+
 ## ByCS (BayernCloud Schule)
 
 Die Online-Plattform des Freistaats für alle Schulen, u. a. mit Lernplattform, Dienst-E-Mail, Drive und Messenger. Alle melden sich mit einer Kennung an. → [ByCS-Überblick](../07-bycs/ueberblick.md)
@@ -42,6 +50,14 @@ Die Online-Plattform des Freistaats für alle Schulen, u. a. mit Lernplattform, 
 ## Datenschutzbeauftragter (DSB)
 
 Eigenes Amt, das den Umgang mit personenbezogenen Daten an der Schule überwacht. Nicht dasselbe wie die Systembetreuung. → [Datenschutz](../02-rolle-recht/datenschutz.md)
+
+## Dockingstation {#dockingstation}
+
+Ein Anschlussgerät am Pult, an das ein Laptop mit einem einzigen Kabel angeschlossen wird. Darüber laufen Bildschirm, Netzwerk, Strom und z. B. Maus und Tastatur. → [Klassenzimmer](../06-technik/klassenzimmer.mdx#arbeitsplatz)
+
+## Dokumentenkamera (Visualizer) {#dokumentenkamera}
+
+Eine Kamera an einem Arm, die Arbeitsblätter, Hefte oder Gegenstände groß auf dem Bildschirm zeigt. Sie ersetzt den früheren Overheadprojektor. → [Klassenzimmer](../06-technik/klassenzimmer.mdx#dokumentenkamera)
 
 ## DSDZ (Digitale Schule der Zukunft)
 
@@ -58,6 +74,22 @@ Schutz zwischen Schulnetz und Internet. Sie lässt nur erlaubte Verbindungen dur
 ## First-Level-Support
 
 Die erste Anlaufstelle bei IT-Problemen: Fragen beantworten, kleine Störungen beheben, größere weitermelden. Das ist die Aufgabe der Systembetreuung, Reparaturen an Server und Netzwerk sind es nicht. → [Aufgaben](../02-rolle-recht/aufgaben-dienstordnung.md)
+
+## Glasfaser-HDMI {#glasfaser-hdmi}
+
+Ein HDMI-Kabel, das das Bild im Inneren als Licht überträgt. Es schafft deutlich längere Strecken als ein normales HDMI-Kabel. Wichtig: Es hat eine feste Richtung, die Enden sind beschriftet. → [Klassenzimmer](../06-technik/klassenzimmer.mdx#verkabelung)
+
+## Großbilddarstellung {#grossbilddarstellung}
+
+Oberbegriff im Votum für alles, was das Bild vorne groß zeigt: Beamer oder Großbildschirm (Screen). Ist sie interaktiv, lässt sie sich mit Finger oder Stift bedienen wie eine Tafel. → [Klassenzimmer](../06-technik/klassenzimmer.mdx#grossbild)
+
+## HDBaseT {#hdbaset}
+
+Eine Technik, die Bild, Ton und Steuersignale über ein Netzwerkkabel bis 100 m weit überträgt. Dafür braucht es einen Sender (z. B. am Pult) und einen Empfänger (am Bildschirm), sofern der Bildschirm keinen HDBaseT-Eingang hat. → [Klassenzimmer](../06-technik/klassenzimmer.mdx#verkabelung)
+
+## HDMI {#hdmi}
+
+Der übliche Anschluss für Bild und Ton zwischen Laptop, Dokumentenkamera und Bildschirm. Für 4K-Bilder braucht es passende Kabel (zertifiziert als „Premium High Speed“ oder besser). → [Klassenzimmer](../06-technik/klassenzimmer.mdx#verkabelung)
 
 ## ISB
 
@@ -79,13 +111,25 @@ Früherer Name der Lernplattform, die heute Teil der ByCS ist. → [Lernplattfor
 
 Das Konzept jeder Schule dazu, welche Medienkompetenzen vermittelt werden, welche Fortbildungen geplant sind und welche Ausstattung gebraucht wird. → [Medienkonzept-Gerüst](../10-vorlagen/medienkonzept.md)
 
+## Mediensteuerung {#mediensteuerung}
+
+Ein Bedienfeld, z. B. an der Wand oder am Pult, mit dem Bildschirm, Bildquelle, Lautstärke und ggf. Licht oder Verdunklung zentral bedient werden. → [Klassenzimmer](../06-technik/klassenzimmer.mdx#steuerung)
+
 ## Nutzungsordnung
 
 Regeln der Schule für die Nutzung von Computern, Tablets und Internet. Jede Schule muss eine haben. → [IT-Nutzung](../02-rolle-recht/it-nutzung.md)
 
+## OPS (Einschub-PC) {#ops}
+
+Ein kleiner Computer, der direkt in einen Großbildschirm eingeschoben wird. So ist am Bildschirm ein PC vorhanden, ohne zusätzliche Kabel. → [Klassenzimmer](../06-technik/klassenzimmer.mdx#anschlussvarianten)
+
 ## PoE (Power over Ethernet)
 
 Stromversorgung über das Netzwerkkabel. Access Points brauchen so keine eigene Steckdose, der Switch liefert den Strom mit. → [WLAN](../06-technik/wlan.md)
+
+## Präsentationsumschalter {#praesentationsumschalter}
+
+Ein Gerät, meist unter dem Pult, an das mehrere Bildquellen angeschlossen werden, z. B. Laptop und Dokumentenkamera. Es leitet die gewählte Quelle über ein Kabel zum Bildschirm weiter, oft automatisch. → [Klassenzimmer](../06-technik/klassenzimmer.mdx#anschlussvarianten)
 
 ## RADIUS
 
@@ -103,9 +147,21 @@ Die Basisfortbildung der ALP für Systembetreuerinnen und Systembetreuer. → [S
 
 Sammelbegriff für zwei verschiedene Dinge: den Server in der Verwaltung, auf dem die ASV läuft, und eine Schulplattform im Unterrichtsnetz (z. B. IServ) für Benutzerkonten, Dateiablage, Drucken und Internetfilter. Viele, vor allem kleine Schulen brauchen keine Schulplattform. → [Schulserver und MDM](../06-technik/schulserver-mdm/index.md)
 
+## Soundbar {#soundbar}
+
+Ein länglicher Lautsprecher, der meist unter dem Bildschirm hängt. Er klingt deutlich besser als die eingebauten Lautsprecher und ist einfach zu montieren. → [Klassenzimmer](../06-technik/klassenzimmer.mdx#ton)
+
 ## Ticketsystem
 
 Ein Programm, in dem Störungsmeldungen gesammelt und abgearbeitet werden, statt auf Zetteln und Zurufen. → [Ticketsystem](../04-organisation/ticketsystem.md)
+
+## Touch-Back {#touch-back}
+
+Ein Tablet oder Laptop, dessen Bild auf einem interaktiven Bildschirm gezeigt wird, lässt sich direkt über diesen Bildschirm steuern. → [Klassenzimmer](../06-technik/klassenzimmer.mdx#uebertragung)
+
+## USB-C {#usb-c}
+
+Ein kleiner, beidseitig steckbarer Anschluss an neueren Laptops und Tablets. Je nach Gerät überträgt er über ein Kabel Bild, Ton, Daten (z. B. Touch) und Strom zum Laden. → [Klassenzimmer](../06-technik/klassenzimmer.mdx#verkabelung)
 
 ## Vier-Säulen-Zuschuss
 
