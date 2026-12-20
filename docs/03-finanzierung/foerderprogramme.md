@@ -84,7 +84,7 @@ Für Softwarelizenzen und KI-Anwendungen gab es 2024 bis 2026 pro Schüler und J
 
 ## 4. Digitale Schule der Zukunft (DSDZ)
 
-Zuschuss von **350 € pro Schülergerät** an die Eltern, an Mittelschulen in den Jahrgangsstufen 7 und 8. Alles dazu im Bereich [DSDZ](../05-dsdz/grundlagen.md).
+Zuschuss von **350 € pro Schülergerät** an die Eltern. An Mittelschulen steigen Klassen in Jahrgangsstufe 7 oder 8 ein und bleiben bis zum Abschluss 1:1-Klassen. Alles dazu im Bereich [DSDZ](../05-dsdz/grundlagen.md).
 
 ---
 

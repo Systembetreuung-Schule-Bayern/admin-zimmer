@@ -14,7 +14,7 @@ Das Kultusministerium beschreibt die Gerätebeschaffung in acht Schritten. Die S
 1. **Anmeldung und Bestätigung**
    Die Schule meldet die Teilnahme im **Schulportal** an, das Kultusministerium bestätigt sie. Erst danach dürfen geförderte Geräte gekauft werden.
 2. **Jahrgangsstufen festlegen**
-   Bis zu zwei Jahrgangsstufen pro Schuljahr (siehe [Überblick](./grundlagen.md)).
+   Pro Schuljahr steigen Klassen aus bis zu zwei Jahrgangsstufen neu ein. Bereits ausgestattete Klassen laufen weiter (siehe [Überblick](./grundlagen.md)).
 3. **Technische Mindestkriterien festlegen**
    Die Schule legt fest, welche Geräte zulässig sind, abgestimmt mit **Sachaufwandsträger und Elternbeirat**. → [Geräte und Mindestkriterien](./geraete.md)
 4. **Eltern informieren**

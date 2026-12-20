@@ -55,9 +55,26 @@ Die ALP Dillingen (Schulnetz) nennt u. a. diese Kriterien:
 
 Konkrete Mindestwerte für Prozessor und Arbeitsspeicher nennt das Votum, Kapitel 10 „Hardware“.
 
-:::tip Erfahrung aus der Praxis: ein Gerät für alle
-Ein **einheitliches Gerät** (ein Modell, ein Betriebssystem) ist dringend zu empfehlen: gleiche Anleitungen, gleiches Zubehör, gleiche Fehlerbilder, einfachere Bildübertragung. Frei wählbare Geräte bedeuten ein Vielfaches an Support.
+---
+
+## Persönliche Empfehlung für Mittelschulen: iPad mit Stift
+
+:::note Erfahrung des Autors
+Die folgende Empfehlung ist keine Vorgabe des Kultusministeriums, sondern beruht auf eigener Praxiserfahrung als Systembetreuer an einer Mittelschule.
 :::
+
+Für Mittelschulen ist ein **einheitliches, aktuelles iPad mit Stift** als Mindestkriterium dringend zu empfehlen. Frei wählbare Geräte bedeuten ein Vielfaches an Support.
+
+**Vorteile:**
+* **Einfache Verwaltung:** iPads lassen sich über den **Apple School Manager** und ein MDM (z. B. Jamf) zentral einrichten, mit Apps bestücken und aktualisieren. → [MDM und Classroom-Management](./technik-mdm.md)
+* **Intuitive Bedienung:** Schüler und Lehrkräfte kommen meist ohne Einweisung zurecht. Viele kennen die Bedienung schon vom Smartphone.
+* **Ein Gerät, ein System:** gleiche Anleitungen, gleiches Zubehör, gleiche Fehlerbilder. Probleme sind schnell gelöst, weil alle dasselbe vor sich haben.
+* **Stift statt Heft:** Mit dem Stift wird handschriftlich gearbeitet, skizziert und in Arbeitsblättern geschrieben. Das passt gut zum Unterricht an der Mittelschule.
+* **Einfache Bildübertragung** per AirPlay, z. B. auf ein Apple TV oder eine Tafel mit AirPlay-Empfänger.
+* **Akku und Robustheit:** Der Akku hält in der Regel einen Schultag, das Gerät startet sofort und hat keine Lüfter. Mit einer stabilen Hülle übersteht es den Schulalltag gut.
+* **Lange Updateversorgung:** Apple liefert für iPads über viele Jahre Updates (Herstellerzusage im Einzelfall prüfen).
+
+**Darauf achten:** Der gewählte Stift muss zum iPad-Modell passen. Damit die Geräte vollständig verwaltet werden können, sollten sie über einen Händler gekauft werden, der sie direkt im Apple School Manager der Schule registriert (siehe [MDM](./technik-mdm.md)).
 
 ---
 

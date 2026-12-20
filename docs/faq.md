@@ -176,16 +176,15 @@ Mehr dazu: [IT-Nutzung](./02-rolle-recht/it-nutzung.md)
 <details id="welche-klassen-nehmen-an-der-digitalen-schule-der-zukunft-teil">
 <summary>Welche Schulen und Klassen nehmen an der Digitalen Schule der Zukunft teil?</summary>
 
-Teilnehmen können diese Schularten, jeweils mit bis zu zwei Jahrgangsstufen pro Schuljahr:
+Teilnehmen können diese Schularten. Pro Schuljahr können Klassen aus **bis zu zwei Jahrgangsstufen neu** einsteigen. Bereits ausgestattete Klassen bleiben beim Vorrücken 1:1-Klassen und laufen weiter.
 
-| Schulart | Jahrgangsstufen |
-| :--- | :--- |
-| Mittelschule | 7 und 8 |
-| Realschule | 7 und 8 |
-| Wirtschaftsschule | 7 und 8 |
-| Schule besonderer Art | 7 und 8 |
-| Gymnasium | 7 bis 10 |
-| Freie Waldorfschule | 7 bis 10 |
+| Schulart | Neueinstieg möglich in Jgst. | 1:1-Klassen dann bis Jgst. |
+| :--- | :--- | :--- |
+| Mittelschule | 7 und 8 | 9, im M-Zweig 10 |
+| Realschule, Wirtschaftsschule | 7 und 8 | 10 (bzw. bis zum Abschluss) |
+| Schule besonderer Art | 7 und 8 | bis zum Abschluss |
+| Gymnasium | 7 bis 10 | 13 |
+| Freie Waldorfschule | 7 bis 10 | bis zum Abschluss |
 
 In der Regel beginnt die Ausstattung **ab Jahrgangsstufe 8**. **Ab Jahrgangsstufe 7** ist möglich, wenn das pädagogische Konzept der Schule das vorsieht und es im Medienkonzept festgehalten ist.
 

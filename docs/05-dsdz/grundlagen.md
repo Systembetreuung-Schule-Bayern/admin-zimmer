@@ -11,7 +11,7 @@ Bei der **Digitalen Schule der Zukunft (DSDZ)** werden ganze Jahrgangsstufen **1
 
 <div className="az-kennzahlen">
   <div><strong>350 €</strong><span>Zuschuss pro Gerät, einmalig</span></div>
-  <div><strong>max. 2</strong><span>Jahrgangsstufen pro Schuljahr</span></div>
+  <div><strong>2 neue</strong><span>Jahrgangsstufen pro Schuljahr, bestehende laufen weiter</span></div>
   <div><strong>10 Zoll</strong><span>Mindestgröße des Bildschirms</span></div>
   <div><strong>1 MBit/s</strong><span>Internet pro Schüler (Richtwert)</span></div>
 </div>
@@ -20,10 +20,15 @@ Bei der **Digitalen Schule der Zukunft (DSDZ)** werden ganze Jahrgangsstufen **1
 
 ## Wer kann teilnehmen?
 
-| Schulart | Jahrgangsstufen |
-| :--- | :--- |
-| Mittelschule, Realschule, Wirtschaftsschule, Schule besonderer Art | 7 und 8 |
-| Gymnasium, Freie Waldorfschule | 7 bis 10 |
+Pro Schuljahr können Klassen aus **bis zu zwei Jahrgangsstufen neu** einsteigen. Klassen, die schon ausgestattet sind, bleiben beim Vorrücken 1:1-Klassen und **laufen bis zum Ende der Schulzeit weiter** (KMBek Nr. 6.1.2).
+
+| Schulart | Neueinstieg möglich in Jgst. | 1:1-Klassen dann bis Jgst. |
+| :--- | :--- | :--- |
+| Mittelschule | 7 und 8 | 9, im M-Zweig 10 |
+| Realschule, Wirtschaftsschule | 7 und 8 | 10 (bzw. bis zum Abschluss) |
+| Schule besonderer Art | 7 und 8 | bis zum Abschluss |
+| Gymnasium | 7 bis 10 | 13 |
+| Freie Waldorfschule | 7 bis 10 | bis zum Abschluss |
 
 * **In der Regel ab Jahrgangsstufe 8.** Ab Jahrgangsstufe 7 nur, wenn das pädagogische Konzept der Schule es vorsieht und es im **Medienkonzept** festgehalten ist.
 * **Jahrgangsstufen 5 und 6** sollen schrittweise an das digitale Lernen herangeführt werden, vor allem mit **schulischen Leihgeräten**.
@@ -56,7 +61,11 @@ Die technischen Punkte bestätigt die Schule gegenüber dem Kultusministerium. H
 
 ## Was kommt auf die Systembetreuung zu?
 
-* **Vorher:** WLAN, Internet, Laden und Bildübertragung in den betroffenen Räumen prüfen und Lücken mit dem Sachaufwandsträger klären.
+:::info Grundlage ist das Medienkonzept
+Bevor es losgeht, sollte das **Medienkonzept** der Schule stehen. In diesem Rahmen werden die folgenden Punkte **gemeinsam mit Schulleitung und Sachaufwandsträger** besprochen und festgelegt. → [Medienkonzept](../10-vorlagen/medienkonzept.md)
+:::
+
+* **Infrastruktur:** WLAN, Internet, Laden und Bildübertragung in den betroffenen Räumen prüfen und Lücken mit dem Sachaufwandsträger klären.
 * **Geräteauswahl:** bei den technischen Mindestkriterien beraten (Betriebssystem, Größe, Stift, Tastatur, MDM). → [Geräte und Mindestkriterien](./geraete.md)
 * **Verwaltung:** klären, ob und wie die Geräte über ein MDM verwaltet werden, und wer das übernimmt (Schule, Sachaufwandsträger oder Dienstleister). → [MDM und Classroom-Management](./technik-mdm.md)
 * **Im Betrieb:** Ansprechpartner bei technischen Fragen, ohne für private Geräte zu haften oder sie zu reparieren.
