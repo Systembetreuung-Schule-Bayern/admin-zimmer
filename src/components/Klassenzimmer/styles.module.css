@@ -1,0 +1,426 @@
+/* Interaktives Klassenzimmer-Modell (Farben aus src/css/custom.css, --az-*) */
+
+.modell {
+  margin: 1.5rem 0 2.5rem;
+}
+
+/* Auf breiten Bildschirmen nutzt das Modell den Platz rechts neben dem Text */
+@media (min-width: 1200px) {
+  .modell {
+    width: min(72rem, calc(100vw - var(--doc-sidebar-width) - 5rem));
+  }
+}
+
+/* ---------- Bereichsknöpfe ---------- */
+
+.filter {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-bottom: 1rem;
+}
+
+.filterKnopf,
+.chip,
+.bereichKnopf {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  border: 1px solid var(--az-line-strong);
+  border-radius: 999px;
+  background: var(--az-bg);
+  color: var(--az-body);
+  font-family: var(--az-font-mono);
+  font-size: 0.82rem;
+  line-height: 1.2;
+  padding: 0.4rem 0.8rem;
+  cursor: pointer;
+  transition: border-color 0.15s, background 0.15s, color 0.15s;
+}
+
+.filterKnopf:hover,
+.chip:hover,
+.bereichKnopf:hover {
+  border-color: var(--ifm-color-primary);
+  color: var(--ifm-color-primary);
+}
+
+.filterAn,
+.filterAn:hover {
+  background: var(--ifm-color-primary);
+  border-color: var(--ifm-color-primary);
+  color: #fff;
+}
+
+/* ---------- Raster: Plan links, Kachel rechts ---------- */
+
+.raster {
+  display: grid;
+  grid-template-columns: minmax(0, 1.55fr) minmax(0, 1fr);
+  gap: 1.25rem;
+  align-items: start;
+}
+
+@media (max-width: 1199px) {
+  .raster {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+.planRahmen {
+  border: 1px solid var(--az-line);
+  border-radius: var(--ifm-global-radius);
+  background: var(--az-surface);
+  padding: 0.75rem;
+}
+
+.plan {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.hinweis {
+  margin: 0.4rem 0 0;
+  font-size: 0.78rem;
+  color: var(--az-muted);
+  text-align: center;
+}
+
+/* ---------- Grundriss ---------- */
+
+.boden {
+  fill: var(--az-bg);
+}
+
+.wand {
+  fill: none;
+  stroke: var(--az-ink);
+  stroke-width: 10;
+}
+
+.tuer {
+  fill: none;
+  stroke: var(--az-muted);
+  stroke-width: 1.5;
+  stroke-dasharray: 4 4;
+}
+
+.raumtext,
+.beschriftung,
+.klein {
+  fill: var(--az-muted);
+  font-family: var(--az-font-mono);
+  font-size: 15px;
+}
+
+.klein {
+  font-size: 10px;
+}
+
+.beschriftungHell {
+  fill: #fff;
+  font-family: var(--az-font-mono);
+  font-size: 12px;
+  pointer-events: none;
+}
+
+.moebel,
+.pult {
+  fill: var(--az-surface);
+  stroke: var(--az-line-strong);
+  stroke-width: 1.5;
+}
+
+.pult {
+  stroke-width: 2;
+}
+
+.geraet {
+  fill: var(--az-line-strong);
+  stroke: var(--az-muted);
+  stroke-width: 1;
+}
+
+.tafel {
+  fill: #2f5d4a;
+  stroke: var(--az-ink);
+  stroke-width: 1;
+}
+
+.seitentafel {
+  fill: #3d6f5a;
+  stroke: var(--az-ink);
+  stroke-width: 1;
+}
+
+.technik {
+  fill: var(--ifm-color-primary);
+  stroke: var(--ifm-color-primary-darkest);
+  stroke-width: 1;
+}
+
+.punkt {
+  fill: var(--az-bg);
+}
+
+.arm {
+  fill: none;
+  stroke: var(--ifm-color-primary);
+  stroke-width: 3;
+  stroke-linecap: round;
+}
+
+.funk {
+  fill: none;
+  stroke: var(--ifm-color-primary);
+  stroke-width: 2;
+  stroke-linecap: round;
+}
+
+.welle {
+  fill: var(--az-glow);
+  stroke: var(--ifm-color-primary);
+  stroke-width: 1;
+  stroke-dasharray: 3 5;
+  opacity: 0.6;
+}
+
+.unterPult {
+  fill: var(--az-bg);
+  stroke: var(--ifm-color-primary);
+  stroke-width: 1.5;
+  stroke-dasharray: 4 3;
+}
+
+.fenster {
+  fill: #9ccbe8;
+  stroke: var(--az-ink);
+  stroke-width: 1;
+}
+
+.kabel {
+  fill: none;
+  stroke: var(--ifm-color-primary);
+  stroke-width: 3;
+  stroke-dasharray: 8 6;
+}
+
+.kabelKlick {
+  fill: none;
+  stroke: transparent;
+  stroke-width: 22;
+}
+
+.klickflaeche {
+  fill: transparent;
+}
+
+/* ---------- Hotspots ---------- */
+
+.hotspot {
+  cursor: pointer;
+  outline: none;
+  transition: opacity 0.2s;
+}
+
+.marke circle {
+  fill: var(--az-ink);
+  stroke: var(--az-bg);
+  stroke-width: 2;
+  transition: fill 0.15s;
+}
+
+.marke text {
+  fill: var(--az-bg);
+  font-family: var(--az-font-mono);
+  font-size: 16px;
+  font-weight: 600;
+  pointer-events: none;
+}
+
+.hotspot:hover .marke circle,
+.hotspot:focus-visible .marke circle,
+.hervor .marke circle,
+.aktiv .marke circle {
+  fill: var(--ifm-color-primary);
+}
+
+.hotspot:hover .marke text,
+.hotspot:focus-visible .marke text,
+.hervor .marke text,
+.aktiv .marke text {
+  fill: #fff;
+}
+
+.hotspot:focus-visible .marke circle,
+.aktiv .marke circle {
+  stroke: var(--ifm-color-primary);
+  stroke-width: 6;
+  stroke-opacity: 0.35;
+}
+
+.aktiv .technik,
+.aktiv .pult,
+.aktiv .moebel,
+.aktiv .tafel,
+.aktiv .fenster,
+.hervor .technik,
+.hervor .pult,
+.hervor .moebel,
+.hervor .tafel,
+.hervor .fenster {
+  filter: drop-shadow(0 0 6px var(--ifm-color-primary));
+}
+
+.gedimmt {
+  opacity: 0.45;
+}
+
+/* ---------- Kachel ---------- */
+
+.kachel {
+  border: 1px solid var(--az-line);
+  border-top: 3px solid var(--ifm-color-primary);
+  border-radius: var(--ifm-global-radius);
+  background: var(--az-bg);
+  box-shadow: var(--az-shadow-md);
+  padding: 1.1rem 1.25rem 1.25rem;
+  font-size: 0.95rem;
+  scroll-margin-top: calc(var(--ifm-navbar-height) + 1rem);
+}
+
+@media (min-width: 1200px) {
+  .kachel {
+    position: sticky;
+    top: calc(var(--ifm-navbar-height) + 1rem);
+  }
+}
+
+.kachel p {
+  margin-bottom: 0.75rem;
+}
+
+.kopf {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  margin-bottom: 0.6rem;
+}
+
+.bereichKnopf {
+  background: var(--az-accent-soft);
+  border-color: transparent;
+  color: var(--ifm-color-primary);
+}
+
+.bereichName {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  font-family: var(--az-font-mono);
+  font-size: 0.82rem;
+  color: var(--ifm-color-primary);
+}
+
+.schliessen {
+  display: inline-flex;
+  border: 1px solid var(--az-line);
+  border-radius: 8px;
+  background: transparent;
+  color: var(--az-muted);
+  padding: 0.3rem;
+  cursor: pointer;
+}
+
+.schliessen:hover {
+  color: var(--az-ink);
+  border-color: var(--az-line-strong);
+}
+
+.kachelTitel {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 1.1rem;
+  margin: 0 0 0.5rem;
+}
+
+.nr,
+.nrKlein {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex: none;
+  border-radius: 999px;
+  background: var(--ifm-color-primary);
+  color: #fff;
+  font-family: var(--az-font-mono);
+  font-weight: 600;
+}
+
+.nr {
+  width: 1.7rem;
+  height: 1.7rem;
+  font-size: 0.85rem;
+}
+
+.nrKlein {
+  width: 1.25rem;
+  height: 1.25rem;
+  font-size: 0.7rem;
+}
+
+.fakten {
+  margin: 0 0 0.75rem;
+}
+
+.fakten dt {
+  font-family: var(--az-font-mono);
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--az-muted);
+  margin-top: 0.6rem;
+}
+
+.fakten dd {
+  margin: 0.1rem 0 0;
+}
+
+.weiterTitel {
+  font-family: var(--az-font-mono);
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--az-muted);
+  margin: 0.9rem 0 0.4rem !important;
+}
+
+.links {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.links li {
+  margin: 0.2rem 0;
+}
+
+.links a {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+}
+
+.chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+}
+
+.chip {
+  border-radius: 8px;
+  text-align: left;
+}
