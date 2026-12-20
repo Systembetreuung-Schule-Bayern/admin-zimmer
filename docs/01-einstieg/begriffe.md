@@ -89,7 +89,7 @@ Die Basisfortbildung der ALP für Systembetreuerinnen und Systembetreuer. → [S
 
 ## Schulserver
 
-Zentraler Rechner der Schule, z. B. für Benutzerkonten, Dateiablage und Internetfilter. Ein bekanntes Beispiel ist IServ. → [Schulserver und MDM](../06-technik/schulserver-mdm.md)
+Sammelbegriff für zwei verschiedene Dinge: den Server in der Verwaltung, auf dem die ASV läuft, und eine Schulplattform im Unterrichtsnetz (z. B. IServ) für Benutzerkonten, Dateiablage, Drucken und Internetfilter. Viele, vor allem kleine Schulen brauchen keine Schulplattform. → [Schulserver und MDM](../06-technik/schulserver-mdm.md)
 
 ## Ticketsystem
 
