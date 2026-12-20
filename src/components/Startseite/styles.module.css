@@ -100,6 +100,41 @@
   color: var(--az-body);
 }
 
+/* Hinweis: private Seite, kein offizielles Angebot (bewusst gut sichtbar im Hero) */
+.privat {
+  display: flex;
+  gap: 0.85rem;
+  max-width: 34rem;
+  margin: -0.75rem 0 2rem;
+  padding: 1rem 1.1rem;
+  border: 1px solid color-mix(in srgb, var(--ifm-color-primary) 45%, var(--az-line));
+  border-left: 4px solid var(--ifm-color-primary);
+  border-radius: 12px;
+  background: var(--az-accent-soft);
+}
+
+.privatIcon {
+  flex: none;
+  display: flex;
+  padding-top: 0.1rem;
+  color: var(--ifm-color-primary);
+}
+
+.privatTitel {
+  margin: 0 0 0.3rem;
+  font-family: var(--az-font-mono);
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: var(--az-ink);
+}
+
+.privatText {
+  margin: 0;
+  font-size: 0.92rem;
+  line-height: 1.55;
+  color: var(--az-body);
+}
+
 /* Großes Suchfeld (öffnet die Suche in der Kopfleiste) */
 .suche {
   display: flex;
