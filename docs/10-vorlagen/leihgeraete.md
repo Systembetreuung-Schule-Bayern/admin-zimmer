@@ -21,6 +21,8 @@ Das Kultusministerium stellt Muster bereit:
 
 Diese Muster sollten als Grundlage dienen, statt einen eigenen Vertrag zu entwerfen. Wer Vertragspartner ist (Schule oder Sachaufwandsträger), stimmen Schulleitung und Sachaufwandsträger ab.
 
+**Checkliste Ausgabe und Rückgabe zum Ausdrucken:** [PDF herunterladen](pathname:///downloads/leihgeraete-checkliste.pdf) · [Word-Datei herunterladen (zum Anpassen)](pathname:///downloads/leihgeraete-checkliste.docx)
+
 ### Checkliste Ausgabe
 
 - [ ] Gerät im MDM, konfiguriert nach den Mindeststandards

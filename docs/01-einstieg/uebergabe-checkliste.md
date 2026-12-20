@@ -15,6 +15,8 @@ import UebergabeListe from '../10-vorlagen/_uebergabe-liste.md';
 
 # Übergabe-Checkliste
 
+**Zum Ausdrucken:** [PDF herunterladen](pathname:///downloads/uebergabe-checkliste.pdf) · [Word-Datei herunterladen (zum Anpassen)](pathname:///downloads/uebergabe-checkliste.docx)
+
 Diese Liste dient zum Abhaken beim Übergabegespräch mit der bisherigen Systembetreuung. Was es an der eigenen Schule nicht gibt, wird einfach übersprungen. Ausführlich erklärt ist alles unter [Erste Schritte](./erste-schritte.md).
 
 ---

@@ -8,7 +8,7 @@ description: "Neu als Systembetreuer an einer Grund- oder Mittelschule in Bayern
 # Erste Schritte nach Amtsübernahme
 
 :::tip Keine Zeit für die ganze Seite?
-Die **[Übergabe-Checkliste](./uebergabe-checkliste.md)** fasst alles Wichtige zum Abhaken zusammen.
+Die **[Übergabe-Checkliste](./uebergabe-checkliste.md)** fasst alles Wichtige zum Abhaken zusammen, auch als PDF und Word-Datei zum Ausdrucken.
 :::
 
 Wer das Amt neu übernimmt, fühlt sich anfangs oft überfordert. Das ist normal. Diese Seite zeigt, was zuerst wichtig ist und was warten kann.
