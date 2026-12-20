@@ -286,6 +286,16 @@ html[data-theme='dark'] {
   background: var(--az-bg);
 }
 
+/* Der Unschärfe-Effekt (backdrop-filter) der Kopfleiste macht sie zum Bezugsrahmen
+   für das darin liegende, fest positionierte mobile Menü. Das Menü wäre dann nur so
+   hoch wie die Kopfleiste und bliebe unsichtbar (v. a. Safari auf dem iPhone).
+   Solange das Menü offen ist, wird der Effekt daher abgeschaltet. */
+.navbar.navbar-sidebar--show {
+  -webkit-backdrop-filter: none;
+  backdrop-filter: none;
+  background-color: var(--az-bg);
+}
+
 /* ---------- Seitenleiste ---------- */
 
 .theme-doc-sidebar-container {
