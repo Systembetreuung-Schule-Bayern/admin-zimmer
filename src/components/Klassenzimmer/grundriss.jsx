@@ -7,18 +7,18 @@ const komponente = (id) => KOMPONENTEN.find((k) => k.id === id);
 
 // Position der Nummern im Plan
 const MARKEN = {
-  display: [540, 96],
-  empfaenger: [690, 88],
-  doku: [905, 140],
-  ton: [418, 92],
-  anschlussfeld: [905, 228],
-  umschalter: [744, 262],
-  kabelweg: [700, 124],
-  pult: [728, 160],
-  steuerung: [928, 160],
+  display: [540, 98],
+  empfaenger: [668, 100],
+  doku: [926, 136],
+  ton: [394, 92],
+  anschlussfeld: [801, 132],
+  umschalter: [906, 226],
+  kabelweg: [936, 92],
+  pult: [768, 180],
+  steuerung: [864, 74],
   ap: [380, 455],
   schueler: [300, 640],
-  tafel: [260, 96],
+  tafel: [225, 96],
   fenster: [80, 200],
 };
 
@@ -69,71 +69,73 @@ export default function Grundriss({aktiv, bereich, onWahl}) {
 
       {/* Tafel */}
       <Hotspot {...p('tafel')}>
-        <rect className={styles.tafel} x="140" y="47" width="240" height="16" rx="2" />
-        <text className={styles.beschriftung} x="260" y="78" textAnchor="middle">Tafel</text>
-        <rect className={styles.klickflaeche} x="135" y="42" width="250" height="40" />
+        <rect className={styles.tafel} x="105" y="47" width="240" height="16" rx="2" />
+        <text className={styles.beschriftung} x="225" y="78" textAnchor="middle">Tafel</text>
+        <rect className={styles.klickflaeche} x="100" y="42" width="250" height="40" />
       </Hotspot>
 
-      {/* Kabelweg (vor Großbildschirm zeichnen, damit dieser oben liegt) */}
+      {/* Kabelweg: Pult -> Seitenwand -> Kabelkanal an der Wand -> Großbildschirm (vor dem Bildschirm zeichnen) */}
       <Hotspot {...p('kabelweg')}>
-        <path className={styles.kabel} d="M800 150 L800 124 L585 124 L585 70" />
-        <path className={styles.kabelKlick} d="M800 150 L800 124 L585 124 L585 70" />
+        <path className={styles.kabel} d="M946 178 L954 178 L954 46 L585 46 L585 62" />
+        <path className={styles.kabelKlick} d="M946 178 L954 178 L954 46 L585 46 L585 62" />
       </Hotspot>
 
-      {/* Großbildschirm mit Seitentafeln */}
+      {/* Großbildschirm an Pylonen (höhenverstellbar) mit aufgeklappten Seitenflügeln */}
       <Hotspot {...p('display')}>
-        <rect className={styles.seitentafel} x="440" y="47" width="28" height="12" rx="2" />
-        <rect className={styles.seitentafel} x="702" y="47" width="28" height="12" rx="2" />
-        <rect className={styles.technik} x="470" y="46" width="230" height="20" rx="3" />
-        <text className={styles.beschriftungHell} x="585" y="60" textAnchor="middle">Großbildschirm</text>
+        <path className={styles.whiteboard} d="M478 52 L425 66 L423 61 L476 47 Z" />
+        <path className={styles.whiteboard} d="M688 52 L741 66 L743 61 L690 47 Z" />
+        <rect className={styles.technik} x="478" y="46" width="210" height="20" rx="3" />
+        <text className={styles.beschriftungHell} x="583" y="60" textAnchor="middle">Großbildschirm</text>
       </Hotspot>
 
       {/* Lautsprecher */}
       <Hotspot {...p('ton')}>
-        <rect className={styles.technik} x="404" y="47" width="28" height="16" rx="3" />
-        <rect className={styles.technik} x="738" y="47" width="28" height="16" rx="3" />
-        <circle className={styles.punkt} cx="418" cy="55" r="4" />
-        <circle className={styles.punkt} cx="752" cy="55" r="4" />
+        <rect className={styles.technik} x="372" y="47" width="36" height="16" rx="3" />
+        <rect className={styles.technik} x="759" y="47" width="36" height="16" rx="3" />
+        <circle className={styles.punkt} cx="390" cy="55" r="4" />
+        <circle className={styles.punkt} cx="777" cy="55" r="4" />
       </Hotspot>
 
       {/* Empfänger Bildschirmübertragung */}
       <Hotspot {...p('empfaenger')}>
-        <rect className={styles.technik} x="640" y="72" width="34" height="14" rx="3" />
-        <path className={styles.funk} d="M650 98 q7 -6 14 0 M646 104 q11 -10 22 0" />
+        <rect className={styles.technik} x="612" y="72" width="40" height="14" rx="3" />
+        <path className={styles.funk} d="M625 98 q7 -6 14 0 M621 104 q11 -10 22 0" />
       </Hotspot>
 
-      {/* Pult mit Lehrergerät */}
+      {/* Pult an der Seitenwand, Lehrkraft sitzt zur Stirnwand hin und blickt in die Klasse */}
       <Hotspot {...p('pult')}>
-        <rect className={styles.pult} x="740" y="150" width="170" height="82" rx="6" />
-        <rect className={styles.geraet} x="758" y="170" width="58" height="38" rx="3" />
-        <rect className={styles.geraet} x="752" y="208" width="70" height="6" rx="2" />
+        <rect className={styles.moebel} x="847" y="100" width="38" height="6" rx="2" />
+        <rect className={styles.moebel} x="847" y="108" width="38" height="30" rx="4" />
+        <rect className={styles.pult} x="786" y="146" width="160" height="64" rx="6" />
+        <rect className={styles.geraet} x="822" y="154" width="46" height="22" rx="3" />
+        <rect className={styles.geraet} x="818" y="177" width="54" height="6" rx="2" />
       </Hotspot>
 
       {/* Dokumentenkamera */}
       <Hotspot {...p('doku')}>
-        <path className={styles.arm} d="M872 196 L872 172 L852 166" />
-        <circle className={styles.technik} cx="872" cy="196" r="9" />
-        <rect className={styles.technik} x="840" y="158" width="20" height="14" rx="3" />
+        <path className={styles.arm} d="M908 188 L908 168 L901 160" />
+        <circle className={styles.technik} cx="908" cy="188" r="9" />
+        <rect className={styles.technik} x="891" y="152" width="20" height="14" rx="3" />
       </Hotspot>
 
       {/* Anschlussfeld */}
       <Hotspot {...p('anschlussfeld')}>
-        <rect className={styles.technik} x="838" y="214" width="56" height="12" rx="2" />
-        <circle className={styles.punkt} cx="848" cy="220" r="2.5" />
-        <circle className={styles.punkt} cx="860" cy="220" r="2.5" />
-        <circle className={styles.punkt} cx="872" cy="220" r="2.5" />
-        <circle className={styles.punkt} cx="884" cy="220" r="2.5" />
+        <rect className={styles.technik} x="793" y="156" width="14" height="46" rx="2" />
+        <circle className={styles.punkt} cx="800" cy="164" r="2.5" />
+        <circle className={styles.punkt} cx="800" cy="174" r="2.5" />
+        <circle className={styles.punkt} cx="800" cy="184" r="2.5" />
+        <circle className={styles.punkt} cx="800" cy="194" r="2.5" />
       </Hotspot>
 
       {/* Umschalter unter dem Pult */}
       <Hotspot {...p('umschalter')}>
-        <rect className={styles.unterPult} x="762" y="236" width="72" height="16" rx="3" />
-        <text className={styles.klein} x="798" y="248" textAnchor="middle">unter Pult</text>
+        <rect className={styles.unterPult} x="826" y="214" width="72" height="16" rx="3" />
+        <text className={styles.klein} x="862" y="226" textAnchor="middle">unter Pult</text>
       </Hotspot>
 
-      {/* Bedienfeld an der Wand */}
+      {/* Bedienfeld an der Stirnwand */}
       <Hotspot {...p('steuerung')}>
-        <rect className={styles.technik} x="944" y="176" width="12" height="44" rx="2" />
+        <rect className={styles.technik} x="900" y="48" width="28" height="10" rx="2" />
       </Hotspot>
 
       {/* Schülertische und Ladeschrank */}

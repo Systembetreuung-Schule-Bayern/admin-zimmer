@@ -150,7 +150,7 @@ function Kachel({aktiv, bereich, setAktiv, setBereich}) {
     <div className={styles.kachel} ref={ref}>
       <h3 className={styles.kachelTitel}>So funktioniert das Modell</h3>
       <p>
-        Das Modell zeigt ein voll ausgestattetes Klassenzimmer. Wände auf der Seite des Betrachters werden ausgeblendet. Ein Klick auf
+        Das Modell zeigt ein voll ausgestattetes Klassenzimmer im Optimalfall. Wände auf der Seite des Betrachters werden ausgeblendet. Ein Klick auf
         eine Nummer oder ein Gerät öffnet hier eine Kachel mit dem Bereich, den wichtigsten Punkten aus dem Votum und
         einer Empfehlung. Das Modell lässt sich mit Maus oder Finger drehen und vergrößern, „Grundriss“ zeigt die Ansicht von oben.
       </p>
