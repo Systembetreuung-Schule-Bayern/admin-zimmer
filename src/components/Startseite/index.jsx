@@ -59,6 +59,9 @@ function Hero({titel, seiten}) {
           <Link className="button button--secondary button--lg" to="/faq">
             Häufige Fragen
           </Link>
+          <Link className="button button--secondary button--lg" to="/einstieg/begriffe">
+            Begriffe erklärt
+          </Link>
         </div>
 
         <dl className={styles.zahlen}>
@@ -71,11 +74,12 @@ function Hero({titel, seiten}) {
       <div className={styles.terminal} aria-label="Die ersten Tage im Amt">
         <div className={styles.terminalKopf}>
           <span className={styles.ampel} aria-hidden="true"><i /><i /><i /></span>
-          <span className={styles.terminalTitel}>erste-tage-im-amt.md</span>
+          <span className={styles.terminalTitel}>Neu im Amt?</span>
         </div>
         <div className={styles.terminalInhalt}>
+          <h2 className={styles.terminalUeberschrift}>Die ersten Tage im Amt</h2>
           <p className={styles.prompt}>
-            <span className={styles.promptZeichen}>$</span> checkliste --sofort
+            Diese vier Dinge zuerst erledigen. Alles andere hat Zeit.
           </p>
           <ul className={styles.checkliste}>
             {SOFORT.map((s) => (
@@ -88,10 +92,16 @@ function Hero({titel, seiten}) {
               </li>
             ))}
           </ul>
-          <Link className={styles.terminalLink} to="/einstieg/erste-schritte">
-            Zur vollständigen Anleitung
-            <ArrowUpRight size={16} aria-hidden="true" />
-          </Link>
+          <div className={styles.terminalLinks}>
+            <Link className={styles.terminalLink} to="/einstieg/erste-schritte">
+              Schritt für Schritt erklärt
+              <ArrowUpRight size={16} aria-hidden="true" />
+            </Link>
+            <Link className={styles.terminalLink} to="/einstieg/uebergabe-checkliste">
+              Checkliste zum Abhaken
+              <ArrowUpRight size={16} aria-hidden="true" />
+            </Link>
+          </div>
         </div>
       </div>
     </section>

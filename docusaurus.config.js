@@ -55,7 +55,8 @@ const config = {
           changefreq: null,
           priority: null,
           // Die Suchseite ist für Suchmaschinen nicht relevant
-          ignorePatterns: ['/search'],
+          // /einstieg/uebergabe-checkliste ist eine Kopie von /vorlagen/uebergabe (noindex)
+          ignorePatterns: ['/search', '/einstieg/uebergabe-checkliste'],
         },
         theme: {
           customCss: ['./src/css/fonts.css', './src/css/custom.css'],
@@ -80,7 +81,10 @@ const config = {
         indexPages: false,
         searchBarShortcutHint: true,
         searchBarPosition: 'right',
-        highlightSearchTermsOnTargetPage: false,
+        // Suchbegriff auf der Zielseite markieren, damit die Fundstelle sofort sichtbar ist
+        highlightSearchTermsOnTargetPage: true,
+        searchResultLimits: 10,
+        searchResultContextMaxLength: 80,
         explicitSearchResultPath: true,
       },
     ],
@@ -135,6 +139,7 @@ const config = {
         {label: 'Erste Schritte', to: '/einstieg/erste-schritte', position: 'left'},
         {label: 'Vorlagen', to: '/vorlagen/uebergabe', position: 'left'},
         {label: 'FAQ', to: '/faq', position: 'left'},
+        {label: 'Begriffe', to: '/einstieg/begriffe', position: 'left'},
         {type: 'search', position: 'right'},
       ],
     },
@@ -146,6 +151,7 @@ const config = {
           items: [
             {label: 'Erste Schritte im Amt', to: '/einstieg/erste-schritte'},
             {label: 'Häufige Fragen', to: '/faq'},
+            {label: 'Begriffe von A bis Z', to: '/einstieg/begriffe'},
             {label: 'Vorlagen und Checklisten', to: '/vorlagen/uebergabe'},
           ],
         },

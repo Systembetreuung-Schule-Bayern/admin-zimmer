@@ -7,18 +7,22 @@ description: "Neu als Systembetreuer an einer Grund- oder Mittelschule in Bayern
 
 # Erste Schritte nach Amtsübernahme
 
-Diese Seite gibt einen Überblick über die ersten Schritte nach der Übernahme des Amtes und dient als erste Orientierung.
+:::tip Keine Zeit für die ganze Seite?
+Die **[Übergabe-Checkliste](./uebergabe-checkliste.md)** fasst alles Wichtige zum Abhaken zusammen.
+:::
+
+Wer das Amt neu übernimmt, fühlt sich anfangs oft überfordert. Das ist normal. Diese Seite zeigt, was zuerst wichtig ist und was warten kann.
 
 ---
 
-## Übersicht der Sofort-Maßnahmen
+## Das Wichtigste in den ersten Tagen
 
-Die folgenden Aufgaben sollten innerhalb der ersten Tage nach der Ernennung eingeleitet oder abgeschlossen werden:
+* **Mit der bisherigen Systembetreuung sprechen:** Was läuft an der Schule wie, was ist zu beachten?
+* **Passwörter und Zugänge übernehmen:** für alle wichtigen Systeme, z. B. Schulserver, ByCS, Drucker.
+* **Überblick verschaffen:** Welche Geräte, Server und Programme gibt es an der Schule? Gibt es dazu schon Unterlagen?
+* **Ansprechpartner notieren:** Wer ist beim Sachaufwandsträger (meist Gemeinde oder Stadt) und bei der IT-Firma zuständig?
 
-* **Erstes Gespräch:** Übernahme und Besonderheiten der Schule kennen.
-* **Zugangssicherung:** Master-Passwörter und administrative Zugänge zu allen Kernsystemen übernehmen.
-* **Bestandsaufnahme:** Dokumentation über vorhandene Server, Netzwerke und Software-Lizenzen sichten.
-* **Kontaktdaten:** Erreichbarkeiten des Sachaufwandsträgers und externer Dienstleister hinterlegen.
+Alles Weitere, etwa Fortbildungen oder ein Ticketsystem, kann in den folgenden Wochen folgen.
 
 ---
 
@@ -35,11 +39,11 @@ Erfahrungsgemäß wirkt die IT-Infrastruktur einer Schule zu Beginn oft unübers
 * Gibt es Serverräume, ist ein eigener Zugang dazu nötig. Die IT-Infrastruktur lässt man sich am besten von der bisherigen Systembetreuung zeigen und erklären, da sie Aufbau und Eigenheiten meist am besten kennt.
 
 ### Schritt 2: Sicherung der administrativen Zugänge
-Alle Passwörter, Token und Zugangsschlüssel für die zentralen Systeme werden übernommen. Anschließend sollten die Passwörter aller globalen Administrator-Konten geändert werden, um unbefugte Zugriffe durch Dritte oder ehemalige Beschäftigte auszuschließen. Empfehlenswert ist eine Liste aller administrativen Zugänge, die stets aktuell gehalten wird. Es kann Sinn ergeben, diese Liste auch im Schultresor zu hinterlegen. Das gilt insbesondere dann, wenn die Last auf sehr wenigen Schultern verteilt ist. Fällt die Systembetreuung unerwartet länger aus, muss der Zugriff auf die Administration weiterhin möglich sein.
+Alle Passwörter und Zugänge für die wichtigen Systeme der Schule werden übernommen. Anschließend sollten die Passwörter aller Administrator-Konten (Konten mit vollen Rechten) geändert werden. So kann niemand mehr zugreifen, der nicht mehr zuständig ist. Empfehlenswert ist eine Liste aller administrativen Zugänge, die stets aktuell gehalten wird. Es kann Sinn ergeben, diese Liste auch im Schultresor zu hinterlegen. Das gilt insbesondere dann, wenn die Last auf sehr wenigen Schultern verteilt ist. Fällt die Systembetreuung unerwartet länger aus, muss der Zugriff auf die Administration weiterhin möglich sein.
 
 Hierzu können gehören:
-* Schulserver (z.B. iServ) und MDM- Systeme, falls vorhanden
-* Schulverwaltungs-Software und Cloud-Dienste, z.B. Schulmanager, eduPage, Microsoft 365, BayernCloud Schule (ByCS), ...
+* Schulserver (z. B. IServ) und die Geräteverwaltung für Tablets und Laptops (MDM, z. B. Jamf oder Relution), falls vorhanden
+* Schulverwaltungsprogramme und Online-Dienste, z. B. Schulmanager, eduPage, Microsoft 365, BayernCloud Schule (ByCS)
 
 Je nach Software kann es vorkommen, dass es kein zentrales Adminkonto gibt, sondern mehreren Nutzern Adminrechte gewährt werden können. Bei Microsoft 365 werden beispielsweise dem bereits vorhandenen Konto Administratorrechte hinzugefügt.
 
@@ -62,4 +66,4 @@ Die Anmeldung zur Basisqualifizierung [SCHULNETZ](../09-fortbildung/schulnetz.md
 
 ---
 
-Eine Checkliste zum Abhaken steht unter [Übergabe-Checkliste](../10-vorlagen/uebergabe.md) bereit.
+Eine Checkliste zum Abhaken steht unter [Übergabe-Checkliste](./uebergabe-checkliste.md) bereit.

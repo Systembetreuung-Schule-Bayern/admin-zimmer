@@ -7,7 +7,7 @@ description: "Häufige Fragen zur Systembetreuung an Grund- und Mittelschulen in
 
 # Häufige Fragen
 
-Kurze Antworten auf die Fragen, die in der Systembetreuung in Bayern am häufigsten gestellt werden. Frage anklicken, um die Antwort zu sehen. Ausführliche Informationen stehen jeweils auf der verlinkten Seite.
+Kurze Antworten auf die Fragen, die in der Systembetreuung in Bayern am häufigsten gestellt werden. Frage anklicken, um die Antwort zu sehen. Unter jeder Antwort steht der Link zur offiziellen Quelle und zur ausführlichen Seite.
 
 ---
 
@@ -16,7 +16,9 @@ Kurze Antworten auf die Fragen, die in der Systembetreuung in Bayern am häufigs
 <details id="wo-ist-die-systembetreuung-in-bayern-geregelt">
 <summary>Wo ist die Systembetreuung in Bayern geregelt?</summary>
 
-In der Bekanntmachung **„System- und Anwenderbetreuung an Schulen“** vom 20. Mai 2025.
+In der Bekanntmachung **„System- und Anwenderbetreuung an Schulen“** des Kultusministeriums vom 20. Mai 2025. Dort steht, welche Aufgaben die Systembetreuung hat und welche nicht.
+
+→ [Bekanntmachung im Wortlaut (gesetze-bayern.de)](https://www.gesetze-bayern.de/Content/Document/BayVV_2230_1_1_1_2_4_K_15127/true)
 
 Mehr dazu: [Aufgaben](./02-rolle-recht/aufgaben-dienstordnung.md)
 
@@ -27,6 +29,8 @@ Mehr dazu: [Aufgaben](./02-rolle-recht/aufgaben-dienstordnung.md)
 
 Eine feste Zahl gibt es nicht, die Schulleitung entscheidet. Für Grund- und Mittelschulen wird mindestens eine Stunde je selbstständiger Schule genannt, das ist aber nicht klar belegt.
 
+→ [Bekanntmachung, Nr. 3.5 (gesetze-bayern.de)](https://www.gesetze-bayern.de/Content/Document/BayVV_2230_1_1_1_2_4_K_15127/true) · [Landtags-Antwort von 2021 (PDF)](https://www1.bayern.landtag.de/www/ElanTextAblage_WP18/Drucksachen/Schriftliche%20Anfragen/18_0018654.pdf)
+
 Mehr dazu: [Anrechnungsstunden](./02-rolle-recht/anrechnungsstunden.md)
 
 </details>
@@ -34,7 +38,9 @@ Mehr dazu: [Anrechnungsstunden](./02-rolle-recht/anrechnungsstunden.md)
 <details id="muss-ich-server-und-netzwerk-reparieren">
 <summary>Muss ich Server und Netzwerk reparieren?</summary>
 
-Nein. Die Systembetreuung übernimmt den First-Level-Support. Die technische Administration ist Sache des Sachaufwandsträgers (Nr. 2.4 der Bekanntmachung).
+Nein. Die Systembetreuung ist die erste Anlaufstelle bei Problemen (Fachbegriff: First-Level-Support): Sie hilft dem Kollegium, behebt kleine Störungen und meldet größere weiter. Einrichtung, Wartung und Reparatur von Servern und Netzwerk sind Sache des Sachaufwandsträgers, also meist der Gemeinde oder Stadt (Nr. 2.4 der Bekanntmachung).
+
+→ [Bekanntmachung, Nr. 2.3 und 2.4 (gesetze-bayern.de)](https://www.gesetze-bayern.de/Content/Document/BayVV_2230_1_1_1_2_4_K_15127/true)
 
 Mehr dazu: [Aufgaben](./02-rolle-recht/aufgaben-dienstordnung.md)
 
@@ -43,7 +49,9 @@ Mehr dazu: [Aufgaben](./02-rolle-recht/aufgaben-dienstordnung.md)
 <details id="bin-ich-auch-datenschutzbeauftragter">
 <summary>Bin ich auch Datenschutzbeauftragter?</summary>
 
-Nein, das sind zwei verschiedene Ämter.
+Nein, das sind zwei verschiedene Ämter. Die Systembetreuung ist Ansprechpartner für den Datenschutzbeauftragten, aber nicht sein Ersatz.
+
+→ [KM: Datenschutz an Schulen](https://www.km.bayern.de/recht/datenschutz-an-schulen)
 
 Mehr dazu: [Datenschutz](./02-rolle-recht/datenschutz.md)
 
@@ -52,7 +60,9 @@ Mehr dazu: [Datenschutz](./02-rolle-recht/datenschutz.md)
 <details id="welche-fortbildung-brauche-ich">
 <summary>Welche Fortbildung brauche ich?</summary>
 
-Die Basisqualifizierung SCHULNETZ der ALP Dillingen.
+Die Basisqualifizierung SCHULNETZ der Akademie für Lehrerfortbildung (ALP) in Dillingen. Die Anmeldung läuft über das Fortbildungsportal FIBS.
+
+→ [SCHULNETZ-Themenseite der ALP](https://fibs.alp.dillingen.de/themenseiten/schulnetz/start)
 
 Mehr dazu: [SCHULNETZ](./09-fortbildung/schulnetz.md)
 
@@ -61,7 +71,9 @@ Mehr dazu: [SCHULNETZ](./09-fortbildung/schulnetz.md)
 <details id="wer-hilft-mir-wenn-ich-nicht-weiterkomme">
 <summary>Wer hilft mir, wenn ich nicht weiterkomme?</summary>
 
-Die Beraterinnen und Berater digitale Bildung (iBdB, mBdB).
+Die Beraterinnen und Berater digitale Bildung: für technische Fragen die informationstechnischen Berater (iBdB), für Fragen zum Unterricht mit Medien die Medienpädagogischen Berater (mBdB). Für jede Schule gibt es feste Ansprechpersonen in der Region.
+
+→ [Beraterinnen und Berater suchen (klickpunkt.schule)](https://klickpunktschule.bycs.de/bdb/1/-/-)
 
 Mehr dazu: [Beratung digitale Bildung](./09-fortbildung/beratung-digitale-bildung.md)
 
@@ -72,7 +84,9 @@ Mehr dazu: [Beratung digitale Bildung](./09-fortbildung/beratung-digitale-bildun
 <details id="wer-bezahlt-die-it-an-unserer-schule">
 <summary>Wer bezahlt die IT an unserer Schule?</summary>
 
-Der Sachaufwandsträger (Gemeinde, Stadt, Schulverband). Er bekommt dafür Zuschüsse vom Freistaat.
+Der Sachaufwandsträger, also meist die Gemeinde, die Stadt oder der Schulverband. Er bekommt dafür Zuschüsse vom Freistaat.
+
+→ [KM: Vier-Säulen-Zuschuss](https://www.km.bayern.de/gestalten/digitalisierung/Digitale-Bildungsinfrastruktur-an-Schulen/vier-saeulen-zuschuss)
 
 Mehr dazu: [Sachaufwandsträger](./03-finanzierung/sachaufwandstraeger.md)
 
@@ -81,7 +95,9 @@ Mehr dazu: [Sachaufwandsträger](./03-finanzierung/sachaufwandstraeger.md)
 <details id="was-ist-der-vier-säulen-zuschuss">
 <summary>Was ist der Vier-Säulen-Zuschuss?</summary>
 
-Ab 2027 eine feste Pauschale pro Schüler für Infrastruktur, Endgeräte, Medien/KI und Wartung. Sie ersetzt zwölf Einzelprogramme, Anträge entfallen.
+Ab 2027 bekommt der Sachaufwandsträger einen festen Betrag pro Schüler für Netzwerk, Geräte, digitale Medien und Wartung. Das ersetzt zwölf einzelne Förderprogramme. Förderanträge (z. B. für Tablets) entfallen.
+
+→ [KM: Vier-Säulen-Zuschuss](https://www.km.bayern.de/gestalten/digitalisierung/Digitale-Bildungsinfrastruktur-an-Schulen/vier-saeulen-zuschuss)
 
 Mehr dazu: [Förderprogramme](./03-finanzierung/foerderprogramme.md)
 
@@ -90,7 +106,9 @@ Mehr dazu: [Förderprogramme](./03-finanzierung/foerderprogramme.md)
 <details id="wie-viel-geld-gibt-es-pro-schüler">
 <summary>Wie viel Geld gibt es pro Schüler?</summary>
 
-Grundschule rund 109 €, Mittelschule rund 127 € pro Jahr für die Säulen 1 bis 3, dazu der Wartungszuschuss.
+Grundschule rund 109 €, Mittelschule rund 127 € pro Schüler und Jahr für die Säulen 1 bis 3, dazu der Zuschuss für die Wartung.
+
+→ [KM: Vier-Säulen-Zuschuss](https://www.km.bayern.de/gestalten/digitalisierung/Digitale-Bildungsinfrastruktur-an-Schulen/vier-saeulen-zuschuss) · [Haushaltsgesetz 2026/2027, GVBl. 2026 S. 208](https://www.verkuendung-bayern.de/gvbl/2026-208/)
 
 Mehr dazu: [Förderprogramme](./03-finanzierung/foerderprogramme.md)
 
@@ -99,7 +117,9 @@ Mehr dazu: [Förderprogramme](./03-finanzierung/foerderprogramme.md)
 <details id="welche-ausstattung-empfiehlt-das-ministerium">
 <summary>Welche Ausstattung empfiehlt das Ministerium?</summary>
 
-Das steht im Votum, aktuell VOTUM 2026.
+Das steht im sogenannten Votum, einer Ausstattungsempfehlung von Kultusministerium und ALP Dillingen. Aktuell ist das VOTUM 2026. Es ist ein gutes Argument in Gesprächen mit dem Sachaufwandsträger.
+
+→ [VOTUM 2026 (PDF)](https://klickpunktschule.bycs.de/cdn/assets/dsc/posts/c689622e-9b9e-48f4-8704-c5b6c770cfd2/votum-2026.pdf) · [Alle Fassungen (klickpunkt.schule)](https://klickpunktschule.bycs.de/beitrag/votum)
 
 Mehr dazu: [Votum](./06-technik/votum.md)
 
@@ -110,7 +130,9 @@ Mehr dazu: [Votum](./06-technik/votum.md)
 <details id="wie-lege-ich-schüler-und-lehrkräfte-in-der-bycs-an">
 <summary>Wie lege ich Schüler und Lehrkräfte in der ByCS an?</summary>
 
-In der Regel per Import aus der ASV.
+In der Regel per Import aus der ASV, dem Schulverwaltungsprogramm, in dem die Schülerdaten ohnehin gepflegt werden. Konten müssen dann nicht einzeln angelegt werden.
+
+→ [ByCS: Checkliste für ByCS-Admins zum Schuljahresanfang (PDF)](https://www.bycs.de/medien/administration/checkliste-bycs-admin-schuljahresanfang.pdf)
 
 Mehr dazu: [Konten und Schuljahreswechsel](./07-bycs/konten-import.md)
 
@@ -119,7 +141,9 @@ Mehr dazu: [Konten und Schuljahreswechsel](./07-bycs/konten-import.md)
 <details id="wen-rufe-ich-bei-bycs-problemen-an">
 <summary>Wen rufe ich bei ByCS-Problemen an?</summary>
 
-Für ByCS-Admins gibt es eine eigene Hotline und den E-Mail-Support.
+Für ByCS-Admins gibt es eine eigene Telefonnummer und den E-Mail-Support (support@bycs.de, im Betreff „ByCS-Administration“).
+
+→ [Kontaktbrief des ISB mit allen Nummern, Juli 2026 (PDF)](https://www.bycs.de/medien/administration/kontaktbrief_bycs_it-service-management_juli_2026.pdf)
 
 Mehr dazu: [ByCS-Überblick](./07-bycs/ueberblick.md)
 
@@ -128,7 +152,9 @@ Mehr dazu: [ByCS-Überblick](./07-bycs/ueberblick.md)
 <details id="darf-das-kollegium-whatsapp-microsoft-365-oder-private-geräte-nutzen">
 <summary>Darf das Kollegium WhatsApp, Microsoft 365 oder private Geräte nutzen?</summary>
 
-Es gelten Mindestanforderungen des KM. Die Schulleitung entscheidet.
+Das Kultusministerium hat Mindestanforderungen festgelegt. Ob ein Werkzeug an der Schule genutzt wird, entscheidet die Schulleitung.
+
+→ [KM: Dienstliche Verwendung digitaler Werkzeuge](https://www.km.bayern.de/gestalten/digitalisierung/datensicherheit/dienstliche-verwendung-digitaler-werkzeuge) · [KM: Private Endgeräte im Dienstgebrauch](https://www.km.bayern.de/gestalten/digitalisierung/datensicherheit/private-endgeraete-im-dienstgebrauch)
 
 Mehr dazu: [Was ist erlaubt?](./08-software/dienstliche-werkzeuge.md) · [Microsoft 365](./08-software/microsoft-365.md) · [Private Geräte](./02-rolle-recht/datenschutz.md)
 
@@ -137,7 +163,9 @@ Mehr dazu: [Was ist erlaubt?](./08-software/dienstliche-werkzeuge.md) · [Micros
 <details id="brauchen-wir-eine-nutzungsordnung">
 <summary>Brauchen wir eine Nutzungsordnung?</summary>
 
-Ja, jede Schule muss eine haben.
+Ja, jede Schule muss eine haben. Sie regelt, wie Computer, Tablets und Internet an der Schule genutzt werden dürfen.
+
+→ [Bekanntmachung zur Nutzung der IT-Infrastruktur (gesetze-bayern.de)](https://www.gesetze-bayern.de/Content/Document/BayVV_2010_K_13179/true)
 
 Mehr dazu: [IT-Nutzung](./02-rolle-recht/it-nutzung.md)
 
@@ -146,9 +174,24 @@ Mehr dazu: [IT-Nutzung](./02-rolle-recht/it-nutzung.md)
 ## DSDZ
 
 <details id="welche-klassen-nehmen-an-der-digitalen-schule-der-zukunft-teil">
-<summary>Welche Klassen nehmen an der Digitalen Schule der Zukunft teil?</summary>
+<summary>Welche Schulen und Klassen nehmen an der Digitalen Schule der Zukunft teil?</summary>
 
-An Mittelschulen die Jahrgangsstufen 7 und 8. Grundschulen nehmen nicht teil.
+Teilnehmen können diese Schularten, jeweils mit bis zu zwei Jahrgangsstufen pro Schuljahr:
+
+| Schulart | Jahrgangsstufen |
+| :--- | :--- |
+| Mittelschule | 7 und 8 |
+| Realschule | 7 und 8 |
+| Wirtschaftsschule | 7 und 8 |
+| Schule besonderer Art | 7 und 8 |
+| Gymnasium | 7 bis 10 |
+| Freie Waldorfschule | 7 bis 10 |
+
+In der Regel beginnt die Ausstattung **ab Jahrgangsstufe 8**. **Ab Jahrgangsstufe 7** ist möglich, wenn das pädagogische Konzept der Schule das vorsieht und es im Medienkonzept festgehalten ist.
+
+Nicht genannt und damit nicht beteiligt sind Grundschulen, Förderschulen und berufliche Schulen. Übergangsweise ist in den Schuljahren 2025/26 und 2026/27 ein Einstieg schon ab Jahrgangsstufe 5 möglich, für Schulen, die spätestens seit 2025/26 teilnehmen.
+
+→ [KM: Teilnahme an der DSDZ](https://www.km.bayern.de/digitale-schule-der-zukunft/schulleitungen-steuerungsgruppen/teilnahme) · [Bekanntmachung, Änderung vom 18.02.2026 (BayMBl. 2026 Nr. 96)](https://www.verkuendung-bayern.de/baymbl/2026-96)
 
 Mehr dazu: [DSDZ-Grundlagen](./05-dsdz/grundlagen.md)
 
@@ -159,6 +202,8 @@ Mehr dazu: [DSDZ-Grundlagen](./05-dsdz/grundlagen.md)
 
 350 € pro Gerät.
 
+→ [KM: Digitale Schule der Zukunft, Allgemeines](https://www.km.bayern.de/digitale-schule-der-zukunft/allgemein)
+
 Mehr dazu: [Eltern und Finanzierung](./05-dsdz/eltern.md)
 
 </details>
@@ -166,8 +211,10 @@ Mehr dazu: [Eltern und Finanzierung](./05-dsdz/eltern.md)
 <details id="darf-ich-das-tablet-eines-schülers-kontrollieren">
 <summary>Darf ich das Tablet eines Schülers kontrollieren?</summary>
 
-Nicht gegen seinen Willen. Bei unerlaubter Nutzung darf es vorübergehend einbehalten werden.
+Die Rechtslage ist vielschichtig und hängt vom Einzelfall ab. Sie ist deshalb ausführlich auf einer eigenen Seite erklärt.
 
-Mehr dazu: [Rechtliches](./05-dsdz/rechtliches.md)
+→ [KM: Rechtliche Fragen zu Schülergeräten](https://www.km.bayern.de/digitale-schule-der-zukunft/schulleitungen-steuerungsgruppen/rechtliche-fragen-zu-schuelergeraeten)
+
+Mehr dazu: [Rechtliches zu Schülergeräten](./05-dsdz/rechtliches.md)
 
 </details>

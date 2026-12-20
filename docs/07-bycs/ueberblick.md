@@ -1,12 +1,12 @@
 ---
 sidebar_position: 1
 sidebar_label: "Überblick und Support"
-description: "Die Dienste der BayernCloud Schule (ByCS) im Überblick und wo ByCS-Admins Hilfe bekommen."
+description: "BayernCloud Schule (ByCS, früher mebis) im Überblick: Dienste, Support-Telefon und Hilfe für ByCS-Admins."
 ---
 
 # BayernCloud Schule (ByCS): Überblick
 
-Die ByCS ist die zentrale Plattform des Freistaats für alle Schulen. Alle Nutzer (Lehrkräfte, Schüler, Schulleitung, je nach Dienst auch Eltern) melden sich mit **einer Kennung** an und kommen per Single Sign-on in alle Dienste.
+Die ByCS ist die zentrale Plattform des Freistaats für alle Schulen. Alle Nutzer (Lehrkräfte, Schüler, Schulleitung, je nach Dienst auch Eltern) melden sich mit **einer Kennung** an und kommen per Single Sign-on (eine Anmeldung für alles) in alle Dienste. Die Lernplattform kennen viele noch unter ihrem früheren Namen **mebis**.
 
 ---
 
