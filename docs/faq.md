@@ -176,16 +176,15 @@ Mehr dazu: [IT-Nutzung](./02-rolle-recht/it-nutzung.md)
 <details id="welche-klassen-nehmen-an-der-digitalen-schule-der-zukunft-teil">
 <summary>Welche Schulen und Klassen nehmen an der Digitalen Schule der Zukunft teil?</summary>
 
-Teilnehmen können diese Schularten, jeweils mit bis zu zwei Jahrgangsstufen pro Schuljahr:
+Teilnehmen können diese Schularten. Pro Schuljahr können Klassen aus **bis zu zwei Jahrgangsstufen neu** einsteigen. Bereits ausgestattete Klassen bleiben beim Vorrücken 1:1-Klassen und laufen weiter.
 
-| Schulart | Jahrgangsstufen |
-| :--- | :--- |
-| Mittelschule | 7 und 8 |
-| Realschule | 7 und 8 |
-| Wirtschaftsschule | 7 und 8 |
-| Schule besonderer Art | 7 und 8 |
-| Gymnasium | 7 bis 10 |
-| Freie Waldorfschule | 7 bis 10 |
+| Schulart | Neueinstieg möglich in Jgst. | 1:1-Klassen dann bis Jgst. |
+| :--- | :--- | :--- |
+| Mittelschule | 7 und 8 | 9, im M-Zweig 10 |
+| Realschule, Wirtschaftsschule | 7 und 8 | 10 (bzw. bis zum Abschluss) |
+| Schule besonderer Art | 7 und 8 | bis zum Abschluss |
+| Gymnasium | 7 bis 10 | 13 |
+| Freie Waldorfschule | 7 bis 10 | bis zum Abschluss |
 
 In der Regel beginnt die Ausstattung **ab Jahrgangsstufe 8**. **Ab Jahrgangsstufe 7** ist möglich, wenn das pädagogische Konzept der Schule das vorsieht und es im Medienkonzept festgehalten ist.
 
@@ -193,7 +192,7 @@ Nicht genannt und damit nicht beteiligt sind Grundschulen, Förderschulen und be
 
 → [KM: Teilnahme an der DSDZ](https://www.km.bayern.de/digitale-schule-der-zukunft/schulleitungen-steuerungsgruppen/teilnahme) · [Bekanntmachung, Änderung vom 18.02.2026 (BayMBl. 2026 Nr. 96)](https://www.verkuendung-bayern.de/baymbl/2026-96)
 
-Mehr dazu: [DSDZ-Grundlagen](./05-dsdz/grundlagen.md)
+Mehr dazu: [DSDZ im Überblick](./05-dsdz/grundlagen.md)
 
 </details>
 
@@ -204,7 +203,7 @@ Mehr dazu: [DSDZ-Grundlagen](./05-dsdz/grundlagen.md)
 
 → [KM: Digitale Schule der Zukunft, Allgemeines](https://www.km.bayern.de/digitale-schule-der-zukunft/allgemein)
 
-Mehr dazu: [Eltern und Finanzierung](./05-dsdz/eltern.md)
+Mehr dazu: [Förderung und Gerätekauf](./05-dsdz/eltern.md)
 
 </details>
 
