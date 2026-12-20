@@ -42,6 +42,6 @@ Das KM empfiehlt, die Regeln für die Gerätenutzung mit **Schülervertretung un
 ---
 
 **Quellen:**
-* [KM: Rechtliche Fragen zu Schülergeräten](https://www.km.bayern.de/digitale-schule-der-zukunft/schulleitungen-steuerungsgruppen/rechtliche-fragen-zu-schuelergeraeten) (Stand 06.07.2026)
+* [KM: Rechtliche Fragen zu Schülergeräten](https://www.km.bayern.de/digitale-schule-der-zukunft/schulleitungen-steuerungsgruppen/rechtliche-fragen-zu-schuelergeraeten) (Stand 12.11.2026)
 * [Art. 56 BayEUG](https://www.gesetze-bayern.de/Content/Document/BayEUG-56)
 * [Hinweise zur Nutzung der IT-Infrastruktur und des Internetzugangs an Schulen (KMBek vom 14.07.2022)](https://www.gesetze-bayern.de/Content/Document/BayVV_2010_K_13179)

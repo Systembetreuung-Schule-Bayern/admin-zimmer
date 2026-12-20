@@ -87,8 +87,8 @@ Gekauft wird immer **im Namen und auf Rechnung der Eltern**. Der Leitfaden des K
 ---
 
 **Quellen:**
-* [KM: Gerätekauf (Eltern)](https://www.km.bayern.de/digitale-schule-der-zukunft/erziehungsberechtigte/geraetekauf) (Stand 09.04.2026)
-* [KM: Förderantrag](https://www.km.bayern.de/digitale-schule-der-zukunft/erziehungsberechtigte/foerderantrag) (Stand 22.07.2026)
+* [KM: Gerätekauf (Eltern)](https://www.km.bayern.de/digitale-schule-der-zukunft/erziehungsberechtigte/geraetekauf)
+* [KM: Förderantrag](https://www.km.bayern.de/digitale-schule-der-zukunft/erziehungsberechtigte/foerderantrag)
 * [KM: Schulaufwandsträger (Allgemeines)](https://www.km.bayern.de/digitale-schule-der-zukunft/allgemein) (soziale Härte, Leihgeräte)
 * [KMBek „Digitale Schule der Zukunft“](https://www.gesetze-bayern.de/Content/Document/BayVV_2230_1_3_K_14543/true), Nr. 6.2.3, 7.4.1, 7.5.1, 7.8, 7.10
 * [Leitfaden: Organisationsform des Beschaffungsprozesses wählen](https://klickpunktschule.bycs.de/leitfaden/schulentwicklung-digital/leitfaden-dsdz/geraetebeschaffung/die-organisationsform-des-beschaffungsprozesses-waehlen)
