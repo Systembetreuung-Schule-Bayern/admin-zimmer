@@ -11,6 +11,10 @@ In der Systembetreuung fallen viele Abkürzungen und Fachwörter. Diese Liste er
 
 ---
 
+## Access Point
+
+WLAN-Sender, meist an der Decke montiert. In der Regel hängt in jedem Unterrichtsraum einer. → [WLAN](../06-technik/wlan.md)
+
 ## Administrator-Konto (Admin-Konto)
 
 Ein Benutzerkonto mit vollen Rechten, z. B. um Benutzer anzulegen oder Einstellungen zu ändern. Die Passwörter dieser Konten werden bei einer Übergabe geändert. → [Erste Schritte](./erste-schritte.md)
@@ -79,6 +83,14 @@ Das Konzept jeder Schule dazu, welche Medienkompetenzen vermittelt werden, welch
 
 Regeln der Schule für die Nutzung von Computern, Tablets und Internet. Jede Schule muss eine haben. → [IT-Nutzung](../02-rolle-recht/it-nutzung.md)
 
+## PoE (Power over Ethernet)
+
+Stromversorgung über das Netzwerkkabel. Access Points brauchen so keine eigene Steckdose, der Switch liefert den Strom mit. → [WLAN](../06-technik/wlan.md)
+
+## RADIUS
+
+Anmeldeverfahren für das WLAN, bei dem sich jede Person oder jedes Gerät mit eigenen Zugangsdaten anmeldet statt mit einem gemeinsamen Passwort. Sicher, aber aufwendig. → [WLAN](../06-technik/wlan.md)
+
 ## Sachaufwandsträger
 
 Wer die Schule baut und ausstattet, meist die Gemeinde, die Stadt oder ein Schulverband. Er bezahlt die IT und ist für Server und Netzwerk zuständig. → [Sachaufwandsträger](../03-finanzierung/sachaufwandstraeger.md)
@@ -101,7 +113,7 @@ Ab 2027 erhält der Sachaufwandsträger einen festen Betrag pro Schüler für di
 
 ## VLAN
 
-Ein Teilnetz innerhalb des Schulnetzes. So werden z. B. Verwaltungs- und Unterrichtsnetz voneinander getrennt. → [Netzwerk](../06-technik/netzwerk.md)
+Ein Teilnetz innerhalb des Schulnetzes. So werden z. B. Verwaltungs- und Unterrichtsnetz voneinander getrennt. Für den Unterricht selbst ist ein einziges Netz meist besser. → [Netzwerk](../06-technik/netzwerk.md)
 
 ## Votum
 
