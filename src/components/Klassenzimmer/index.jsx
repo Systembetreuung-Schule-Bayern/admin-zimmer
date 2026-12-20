@@ -125,7 +125,7 @@ function Kachel({aktiv, bereich, setAktiv, setBereich}) {
       <p>
         Das Modell zeigt ein voll ausgestattetes Klassenzimmer, Rückwand und Türwand sind weggelassen. Ein Klick auf
         eine Nummer oder ein Gerät öffnet hier eine Kachel mit dem Bereich, den wichtigsten Punkten aus dem Votum und
-        einer Empfehlung. Über „Grundriss“ gibt es zusätzlich die Ansicht von oben.
+        einer Empfehlung. Die Knöpfe über dem Modell drehen und vergrößern es, „Grundriss“ zeigt die Ansicht von oben.
       </p>
       <p className={styles.weiterTitel}>Oder direkt einen Bereich wählen</p>
       <div className={styles.chips}>
@@ -190,9 +190,7 @@ export default function Klassenzimmer() {
           ) : (
             <Grundriss aktiv={aktiv} bereich={bereich} onWahl={wahl} />
           )}
-          <p className={styles.hinweis}>
-            Schematische Darstellung, nicht maßstäblich. {ansicht === '3d' ? 'Blick von hinten rechts.' : 'Ansicht von oben.'}
-          </p>
+          {ansicht !== '3d' && <p className={styles.hinweis}>Schematische Darstellung, nicht maßstäblich. Ansicht von oben.</p>}
         </div>
         <Kachel aktiv={aktiv} bereich={bereich} setAktiv={setAktiv} setBereich={setBereich} />
       </div>

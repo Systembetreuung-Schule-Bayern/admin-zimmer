@@ -587,3 +587,53 @@
     transform-box: fill-box;
   }
 }
+
+.werkzeuge {
+  display: flex;
+  justify-content: flex-end;
+  gap: 0.35rem;
+  margin-bottom: 0.4rem;
+}
+
+.werkzeuge button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 2.1rem;
+  height: 2.1rem;
+  border: 1px solid var(--az-line-strong);
+  border-radius: 8px;
+  background: var(--az-bg);
+  color: var(--az-body);
+  cursor: pointer;
+}
+
+.werkzeuge button:hover:not(:disabled) {
+  border-color: var(--ifm-color-primary);
+  color: var(--ifm-color-primary);
+}
+
+.werkzeuge button:disabled {
+  opacity: 0.4;
+  cursor: default;
+}
+
+.ansicht3d {
+  touch-action: pan-y;
+  user-select: none;
+}
+
+.verschiebbar {
+  touch-action: none;
+  cursor: grab;
+}
+
+.verschiebbar:active {
+  cursor: grabbing;
+}
+
+.tuer3d {
+  fill: var(--k-holz-rechts);
+  stroke: rgba(0, 0, 0, 0.25);
+  stroke-width: 1;
+}

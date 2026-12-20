@@ -46,8 +46,18 @@ export function Marke({id, pos, aktiv, hervor, gedimmt, onWahl}) {
   return (
     <g
       className={clsx(styles.hotspot, aktiv && styles.aktiv, hervor && styles.hervor, gedimmt && styles.gedimmt)}
-      aria-hidden="true"
-      onClick={() => onWahl(id)}>
+      role="button"
+      tabIndex={0}
+      aria-label={`${k.nr}: ${k.titel}`}
+      aria-pressed={!!aktiv}
+      onClick={() => onWahl(id)}
+      onKeyDown={(e) => {
+        if (e.key === 'Enter' || e.key === ' ') {
+          e.preventDefault();
+          onWahl(id);
+        }
+      }}>
+      <title>{k.titel}</title>
       <MarkeForm x={pos[0]} y={pos[1]} nr={k.nr} />
     </g>
   );
