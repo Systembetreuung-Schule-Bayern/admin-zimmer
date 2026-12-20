@@ -277,6 +277,10 @@
   opacity: 0.45;
 }
 
+.hotspot:focus-visible {
+  filter: drop-shadow(0 0 5px var(--ifm-color-primary));
+}
+
 /* ---------- Kachel ---------- */
 
 .kachel {
@@ -423,4 +427,163 @@
 .chip {
   border-radius: 8px;
   text-align: left;
+}
+
+/* ---------- 3D-Ansicht ---------- */
+
+.ansicht3d {
+  --k-boden: #e9edf1;
+  --k-raster: rgba(31, 35, 40, 0.07);
+  --k-wand-oben: #b9c2cb;
+  --k-wand-rechts: #d3d9df;
+  --k-wand-vorne: #f4f6f8;
+  --k-holz-oben: #dcc7a8;
+  --k-holz-rechts: #c2a985;
+  --k-holz-vorne: #ae946f;
+  --k-stuhl-oben: #8d99a6;
+  --k-stuhl-rechts: #6f7b88;
+  --k-stuhl-vorne: #5f6a76;
+  --k-schrank-oben: #c9d1d9;
+  --k-schrank-rechts: #aab4be;
+  --k-schrank-vorne: #b8c1ca;
+  --k-schirm: #1f2328;
+}
+
+:global(html[data-theme='dark']) .ansicht3d {
+  --k-boden: #141a21;
+  --k-raster: rgba(201, 209, 217, 0.05);
+  --k-wand-oben: #3a424c;
+  --k-wand-rechts: #262c35;
+  --k-wand-vorne: #1b2129;
+  --k-holz-oben: #6e5c46;
+  --k-holz-rechts: #5a4a38;
+  --k-holz-vorne: #4c3e2f;
+  --k-stuhl-oben: #46505b;
+  --k-stuhl-rechts: #353d47;
+  --k-stuhl-vorne: #2d343c;
+  --k-schrank-oben: #3d4550;
+  --k-schrank-rechts: #2c333c;
+  --k-schrank-vorne: #343c46;
+  --k-schirm: #05080c;
+}
+
+.boden3d {
+  fill: var(--k-boden);
+}
+
+.raster3d {
+  fill: none;
+  stroke: var(--k-raster);
+  stroke-width: 1;
+}
+
+.fOben,
+.fRechts,
+.fVorne {
+  stroke: rgba(0, 0, 0, 0.18);
+  stroke-width: 0.6;
+  stroke-linejoin: round;
+}
+
+.b_wand .fOben { fill: var(--k-wand-oben); }
+.b_wand .fRechts { fill: var(--k-wand-rechts); }
+.b_wand .fVorne { fill: var(--k-wand-vorne); }
+
+.b_moebel .fOben { fill: var(--k-holz-oben); }
+.b_moebel .fRechts { fill: var(--k-holz-rechts); }
+.b_moebel .fVorne { fill: var(--k-holz-vorne); }
+
+.b_stuhl .fOben { fill: var(--k-stuhl-oben); }
+.b_stuhl .fRechts { fill: var(--k-stuhl-rechts); }
+.b_stuhl .fVorne { fill: var(--k-stuhl-vorne); }
+
+.b_schrank .fOben { fill: var(--k-schrank-oben); }
+.b_schrank .fRechts { fill: var(--k-schrank-rechts); }
+.b_schrank .fVorne { fill: var(--k-schrank-vorne); }
+
+.b_technik .fOben { fill: var(--ifm-color-primary-lightest); }
+.b_technik .fRechts { fill: var(--ifm-color-primary-dark); }
+.b_technik .fVorne { fill: var(--ifm-color-primary); }
+
+.b_bildschirm .fOben { fill: var(--az-muted); }
+.b_bildschirm .fRechts { fill: var(--az-muted); }
+.b_bildschirm .fVorne {
+  fill: var(--k-schirm);
+  stroke: var(--ifm-color-primary);
+  stroke-width: 2;
+}
+
+.b_geraet .fOben,
+.b_geraet .fRechts,
+.b_geraet .fVorne,
+.tablet,
+.laptop {
+  fill: #59636e;
+  stroke: #2f363d;
+  stroke-width: 0.6;
+}
+
+.laptop {
+  fill: #2f363d;
+}
+
+.sprosse {
+  fill: none;
+  stroke: var(--az-ink);
+  stroke-width: 1;
+  opacity: 0.5;
+}
+
+.lot {
+  fill: none;
+  stroke: var(--ifm-color-primary);
+  stroke-width: 1;
+  stroke-dasharray: 3 4;
+  opacity: 0.6;
+}
+
+.apScheibe {
+  fill: var(--ifm-color-primary);
+  stroke: #fff;
+  stroke-width: 1.5;
+}
+
+.halbtransparent {
+  opacity: 0.85;
+}
+
+.ansichtWahl {
+  display: inline-flex;
+  margin-left: auto;
+  border: 1px solid var(--az-line-strong);
+  border-radius: 999px;
+  overflow: hidden;
+}
+
+.ansichtWahl button {
+  border: 0;
+  background: transparent;
+  color: var(--az-body);
+  font-family: var(--az-font-mono);
+  font-size: 0.82rem;
+  padding: 0.4rem 0.85rem;
+  cursor: pointer;
+}
+
+.ansichtWahl button[aria-pressed='true'] {
+  background: var(--az-ink);
+  color: var(--az-bg);
+}
+
+/* Größere Nummern auf dem Handy, damit sie sich gut antippen lassen */
+@media (max-width: 700px) {
+  .marke circle {
+    r: 26px;
+  }
+
+  .marke text {
+    font-size: 24px;
+    transform: translateY(3px);
+    transform-box: fill-box;
+  }
 }
