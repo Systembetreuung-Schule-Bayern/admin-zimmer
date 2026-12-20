@@ -65,7 +65,7 @@ Bayerisches Staatsministerium für Unterricht und Kultus, kurz Kultusministerium
 
 ## MDM (Mobile Device Management)
 
-Ein Programm zur zentralen Verwaltung von Tablets und Laptops: Apps verteilen, Einstellungen setzen, Geräte zurücksetzen. Beispiele sind Jamf, Relution oder Intune. → [Schulserver und MDM](../06-technik/schulserver-mdm.md)
+Ein Programm zur zentralen Verwaltung von Tablets und Laptops: Apps verteilen, Einstellungen setzen, Geräte zurücksetzen. Beispiele sind Jamf, Relution oder Intune. → [MDM: Geräte zentral verwalten](../06-technik/schulserver-mdm/mdm.md)
 
 ## mebis
 
@@ -89,7 +89,7 @@ Die Basisfortbildung der ALP für Systembetreuerinnen und Systembetreuer. → [S
 
 ## Schulserver
 
-Sammelbegriff für zwei verschiedene Dinge: den Server in der Verwaltung, auf dem die ASV läuft, und eine Schulplattform im Unterrichtsnetz (z. B. IServ) für Benutzerkonten, Dateiablage, Drucken und Internetfilter. Viele, vor allem kleine Schulen brauchen keine Schulplattform. → [Schulserver und MDM](../06-technik/schulserver-mdm.md)
+Sammelbegriff für zwei verschiedene Dinge: den Server in der Verwaltung, auf dem die ASV läuft, und eine Schulplattform im Unterrichtsnetz (z. B. IServ) für Benutzerkonten, Dateiablage, Drucken und Internetfilter. Viele, vor allem kleine Schulen brauchen keine Schulplattform. → [Schulserver und MDM](../06-technik/schulserver-mdm/index.md)
 
 ## Ticketsystem
 
