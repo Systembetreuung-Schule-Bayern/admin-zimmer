@@ -90,6 +90,6 @@ Nach jeder Veröffentlichung meldet der Workflow neue, geänderte und entfernte 
 - je Seite: eigener Titel, `description`, `canonical`, Brotkrumen-Daten (schema.org); Startseite zusätzlich `WebSite`-Daten
 - Vorschaubild für geteilte Links: `static/img/og-bild.png` (1200 × 630 px)
 
-Bei neuen Seiten im Frontmatter immer `title` (aussagekräftig, mit Bezug zu Schule/Bayern, höchstens 44 Zeichen, damit der Seitentitel samt „ | Systembetreuung kompakt“ unter 70 Zeichen bleibt) und `description` (etwa 100 bis 160 Zeichen) setzen. Längere Werte kürzen Bing und Google in der Trefferliste ab; das SEO-Prüfwerkzeug der Bing Webmaster Tools meldet sie als Fehler.
+Bei neuen Seiten im Frontmatter immer `title` (aussagekräftig, mit Bezug zu Schule/Bayern, höchstens 44 Zeichen, damit der Seitentitel samt „ | Systembetreuung kompakt“ unter 70 Zeichen bleibt) und `description` (etwa 100 bis 160 Zeichen) setzen. Längere Werte werden in der Trefferliste abgeschnitten, und die Seitenprüfung der Bing Webmaster Tools markiert sie.
 
 Hinweis: `robots.txt` wird von Suchmaschinen nur im Hauptverzeichnis einer Domain gelesen. Sie wirkt also erst mit der eigenen Domain.
