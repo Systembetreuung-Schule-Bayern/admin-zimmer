@@ -1,8 +1,8 @@
 ---
-title: "WLAN an Schulen: Access Points, Zugang und Netzaufbau"
+title: "WLAN an Schulen: Access Points und Netz"
 sidebar_position: 4
 sidebar_label: "WLAN"
-description: "WLAN an Schulen in Bayern: wo der Access Point hingehört, Passwort, Whitelist oder RADIUS im Vergleich, geeignete Ubiquiti-Modelle und warum ein einziges Schulnetz meist die beste Wahl ist."
+description: "WLAN an Schulen in Bayern: Access-Point-Position, Passwort, Whitelist oder RADIUS, geeignete Modelle und warum ein einziges Schulnetz meist am besten ist."
 ---
 
 # WLAN

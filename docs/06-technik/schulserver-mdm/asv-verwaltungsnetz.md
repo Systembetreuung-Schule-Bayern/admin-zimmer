@@ -1,5 +1,5 @@
 ---
-title: "ASV-Server und Verwaltungsnetz an Schulen in Bayern"
+title: "ASV-Server und Verwaltungsnetz an Schulen"
 sidebar_position: 2
 sidebar_label: "Server in der Verwaltung (ASV)"
 description: "ASV als Client-Server-System: wann ein eigener Server nötig ist, warum das Verwaltungsnetz getrennt bleibt und wer sich darum kümmert."

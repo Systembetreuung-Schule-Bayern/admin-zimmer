@@ -6,7 +6,7 @@ import {themes as githubThemes} from 'prism-react-renderer';
 /** @type {import('@docusaurus/types').Config} */
 const config = {
   title: 'Systembetreuung kompakt',
-  tagline: 'Infos für pädagogische Systembetreuer an Grund- und Mittelschulen in Bayern',
+  tagline: 'Schul-IT und pädagogische Systembetreuung in Bayern, für Grundschule und Mittelschule, vieles auch für Realschule und Gymnasium',
   favicon: 'img/favicon.svg',
 
   // Setze hier deine exakte GitHub-Webseiten-URL ein
@@ -97,7 +97,7 @@ const config = {
     metadata: [
       {property: 'og:site_name', content: 'Systembetreuung kompakt'},
       {property: 'og:image:alt', content: 'Systembetreuung kompakt: Praxiswissen für pädagogische Systembetreuer an Schulen in Bayern'},
-      {name: 'description', content: 'Systembetreuung kompakt: Praxiswissen für pädagogische Systembetreuer an Grund- und Mittelschulen in Bayern. Rechtsgrundlagen, Förderprogramme, ByCS, DSDZ, Technik und Checklisten.'},
+      {name: 'description', content: 'Schul-IT und Systembetreuung in Bayern: Computer, Tablets, Netzwerk, ByCS, DSDZ. Für Grundschule und Mittelschule, vieles auch für Realschule und Gymnasium.'},
     ],
     colorMode: {
       respectPrefersColorScheme: true,

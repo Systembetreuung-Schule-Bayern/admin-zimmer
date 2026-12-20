@@ -30,6 +30,10 @@ jobs:
           cache: npm
       - run: npm ci
       - run: npm run build
+      - name: Bisherige Sitemap sichern (Vergleich für IndexNow)
+        if: github.event_name != 'pull_request'
+        run: |
+          git fetch -q --depth=1 origin gh-pages && git show FETCH_HEAD:sitemap.xml > "$RUNNER_TEMP/alte-sitemap.xml" || echo "Keine bisherige Sitemap gefunden"
       - name: Auf gh-pages veröffentlichen
         if: github.event_name != 'pull_request'
         run: |
@@ -41,3 +45,10 @@ jobs:
           git add -A
           git commit -qm "Veröffentlichung von ${GITHUB_SHA::7}"
           git push -f "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${GITHUB_REPOSITORY}.git" gh-pages
+      # Bing (und damit DuckDuckGo) sowie weitere IndexNow-Suchmaschinen über geänderte Seiten informieren.
+      # Wartet, bis GitHub Pages die neue Fassung ausliefert. Fehler hier stoppen die Veröffentlichung nicht.
+      - name: Geänderte Seiten per IndexNow melden
+        if: github.event_name != 'pull_request'
+        continue-on-error: true
+        timeout-minutes: 25
+        run: node scripts/indexnow.mjs "$RUNNER_TEMP/alte-sitemap.xml" build/sitemap.xml

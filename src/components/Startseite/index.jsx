@@ -35,15 +35,17 @@ function Hero({titel, seiten}) {
       <div className={styles.heroText}>
         <p className={styles.badge}>
           <span className={styles.badgePunkt} aria-hidden="true" />
-          Pädagogische Systembetreuung an Grund- und Mittelschulen in Bayern
+          IT an Schulen in Bayern: pädagogische Systembetreuung
         </p>
         <h1 className={styles.titel}>
           {titel}
           <span className={styles.cursor} aria-hidden="true" />
         </h1>
         <p className={styles.lead}>
-          Praxiswissen zur pädagogischen Systembetreuung: Rechtsgrundlagen, Finanzierung,
-          Technik, ByCS und Vorlagen, kompakt aufbereitet und mit Quellen belegt.
+          Praxiswissen zu Schul-IT und pädagogischer Systembetreuung: Computer, Tablets,
+          Netzwerk, Rechtsgrundlagen, Finanzierung, ByCS und Vorlagen, kompakt aufbereitet und
+          mit Quellen belegt. Geschrieben für Grundschule und Mittelschule; vieles gilt genauso für
+          Realschule und Gymnasium.
         </p>
 
         <Link to="/search" className={styles.suche} onClick={sucheOeffnen}>

@@ -1,5 +1,5 @@
 ---
-title: "Schulserver an Schulen in Bayern: ASV-Server und Schulplattform"
+title: "Schulserver an Schulen in Bayern"
 sidebar_position: 1
 sidebar_label: "Überblick"
 description: "Was ist ein Schulserver? Der Unterschied zwischen dem ASV-Server im Verwaltungsnetz und Schulplattformen wie IServ im Unterrichtsnetz, einfach erklärt."
