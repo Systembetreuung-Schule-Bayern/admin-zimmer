@@ -8,17 +8,22 @@ on:
   pull_request:
     branches: [main]
   workflow_dispatch:
+    inputs:
+      indexnow_seit:
+        description: 'Optional: alle Seiten mit Änderungsdatum ab diesem Tag (JJJJ-MM-TT) zusätzlich per IndexNow melden, z. B. nach einem abgebrochenen Lauf'
+        required: false
+        default: ''
 
 permissions:
   contents: write
 
-concurrency:
-  group: pages
-  cancel-in-progress: true
-
 jobs:
   build:
     runs-on: ubuntu-latest
+    # Ein neuerer Push bricht einen laufenden Build ab (je Branch bzw. Pull Request getrennt)
+    concurrency:
+      group: build-${{ github.ref }}
+      cancel-in-progress: true
     steps:
       - uses: actions/checkout@v4
         with:
@@ -45,10 +50,43 @@ jobs:
           git add -A
           git commit -qm "Veröffentlichung von ${GITHUB_SHA::7}"
           git push -f "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${GITHUB_REPOSITORY}.git" gh-pages
-      # Bing (und damit DuckDuckGo) sowie weitere IndexNow-Suchmaschinen über geänderte Seiten informieren.
-      # Wartet, bis GitHub Pages die neue Fassung ausliefert. Fehler hier stoppen die Veröffentlichung nicht.
-      - name: Geänderte Seiten per IndexNow melden
+      - name: Sitemaps für IndexNow weitergeben
         if: github.event_name != 'pull_request'
-        continue-on-error: true
-        timeout-minutes: 25
-        run: node scripts/indexnow.mjs "$RUNNER_TEMP/alte-sitemap.xml" build/sitemap.xml
+        run: |
+          mkdir -p "$RUNNER_TEMP/indexnow"
+          cp build/sitemap.xml "$RUNNER_TEMP/indexnow/neue-sitemap.xml"
+          [ -f "$RUNNER_TEMP/alte-sitemap.xml" ] && cp "$RUNNER_TEMP/alte-sitemap.xml" "$RUNNER_TEMP/indexnow/" || true
+      - uses: actions/upload-artifact@v4
+        if: github.event_name != 'pull_request'
+        with:
+          name: indexnow-sitemaps
+          path: ${{ runner.temp }}/indexnow/
+          retention-days: 7
+
+  # Bing (und damit DuckDuckGo) sowie weitere IndexNow-Suchmaschinen über geänderte Seiten informieren.
+  # Eigener Job, damit ein neuer Push die Meldung nicht abbricht, während sie auf GitHub Pages wartet.
+  # Fehler hier stoppen die Veröffentlichung nicht.
+  indexnow:
+    needs: build
+    if: github.event_name != 'pull_request'
+    runs-on: ubuntu-latest
+    continue-on-error: true
+    timeout-minutes: 25
+    concurrency:
+      group: indexnow
+      cancel-in-progress: false
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: scripts
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - uses: actions/download-artifact@v4
+        with:
+          name: indexnow-sitemaps
+          path: sitemaps
+      - name: Geänderte Seiten per IndexNow melden
+        env:
+          INDEXNOW_SEIT: ${{ github.event.inputs.indexnow_seit }}
+        run: node scripts/indexnow.mjs sitemaps/alte-sitemap.xml sitemaps/neue-sitemap.xml

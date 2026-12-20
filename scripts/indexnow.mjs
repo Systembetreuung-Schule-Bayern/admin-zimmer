@@ -7,6 +7,8 @@
 //   node scripts/indexnow.mjs <alte-sitemap.xml> <neue-sitemap.xml>
 // Geänderte Seiten werden über das lastmod-Datum der Sitemap erkannt (Datum des letzten
 // Git-Commits der Seite). Unveränderte Seiten werden bewusst nicht gemeldet (Vorgabe von Bing/IndexNow).
+// Mit INDEXNOW_SEIT=JJJJ-MM-TT (manueller Start des Workflows) werden zusätzlich alle Seiten gemeldet,
+// deren Änderungsdatum ab diesem Tag liegt, z. B. um einen abgebrochenen Lauf nachzuholen.
 // Protokoll: https://www.indexnow.org/documentation
 
 import {existsSync, readFileSync} from 'node:fs';
@@ -43,9 +45,14 @@ if (neu.size === 0) {
   process.exit(0);
 }
 
+const seit = /^\d{4}-\d{2}-\d{2}$/.test(process.env.INDEXNOW_SEIT ?? '') ? process.env.INDEXNOW_SEIT : '';
+if (process.env.INDEXNOW_SEIT && !seit) hinweis(`INDEXNOW_SEIT „${process.env.INDEXNOW_SEIT}“ ist kein Datum im Format JJJJ-MM-TT und wird ignoriert.`);
+
 const urls = [];
 for (const [loc, lastmod] of neu) {
-  if (!alt.has(loc) || alt.get(loc) !== lastmod) urls.push(loc);
+  const geaendert = !alt.has(loc) || alt.get(loc) !== lastmod;
+  const nachzuholen = seit && lastmod && lastmod.slice(0, 10) >= seit;
+  if (geaendert || nachzuholen) urls.push(loc);
 }
 // Entfernte Seiten ebenfalls melden, damit die Suchmaschinen sie schneller austragen
 for (const loc of alt.keys()) if (!neu.has(loc)) urls.push(loc);

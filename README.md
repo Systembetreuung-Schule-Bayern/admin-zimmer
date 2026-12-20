@@ -80,7 +80,9 @@ Nach jeder Veröffentlichung meldet der Workflow neue, geänderte und entfernte 
 
 - Schlüsseldatei: `static/1b9c61b6bb089811dec37d6782212954.txt` (muss öffentlich erreichbar bleiben, nicht löschen)
 - Skript: `scripts/indexnow.mjs`. Es vergleicht die neue Sitemap mit der zuletzt veröffentlichten (Änderungsdatum je Seite), wartet, bis GitHub Pages die neue Fassung ausliefert, und meldet nur die geänderten Seiten.
+- Die Meldung läuft als eigener Job „indexnow“ nach dem Build. Ein neuer Push bricht sie nicht ab, sie wird hinten angestellt.
 - Ergebnis: im Actions-Protokoll unter „Geänderte Seiten per IndexNow melden“ und in den Bing Webmaster Tools unter „IndexNow“. Ein Fehler dort stoppt die Veröffentlichung nicht.
+- Nachholen, falls eine Meldung ausgefallen ist: unter Actions → „Bauen und veröffentlichen“ → „Run workflow“ bei `indexnow_seit` ein Datum (JJJJ-MM-TT) eintragen. Dann werden alle Seiten gemeldet, die seit diesem Tag geändert wurden.
 
 ## Was die Seite für Suchmaschinen mitbringt
 
