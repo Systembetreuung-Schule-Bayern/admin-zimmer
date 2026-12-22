@@ -14,6 +14,7 @@ const ABSCHNITTE = [
   ['technik', 'Technik'],
   ['bycs', 'BayernCloud Schule (ByCS)'],
   ['software', 'Software'],
+  ['ki', 'Künstliche Intelligenz (KI)'],
   ['fortbildung', 'Fortbildung und Beratung'],
   ['vorlagen', 'Vorlagen und Checklisten'],
   ['faq', 'Häufige Fragen'],

@@ -76,6 +76,37 @@ LISTEN = {
         "fuss": None,
         "datum_spalten": True,
     },
+    "eigene-programme-checkliste": {
+        "titel": "Checkliste: Eigenes Programm betreiben",
+        "kopf": ["Programm", "Zuständig", "Vertretung"],
+        "gruppen": [
+            ("Freigabe", [
+                "Schulleitung hat zugestimmt",
+                "Sachaufwandsträger bzw. IT-Firma ist einverstanden",
+                "Bei personenbezogenen Daten: Datenschutzbeauftragter einbezogen, Eintrag im Verarbeitungsverzeichnis",
+            ]),
+            ("Programm", [
+                "Keine Verbindung zu einer externen KI",
+                "Keine unnötigen Verbindungen ins Internet",
+                "Beim Programmieren nur erfundene Daten verwendet",
+                "Mit falschen Eingaben getestet",
+                "Code auf Schwachstellen geprüft",
+            ]),
+            ("Betrieb", [
+                "Läuft auf einem Gerät in der Schule, im Unterrichtsnetz",
+                "Von außen nicht erreichbar (vom Handy ohne Schul-WLAN getestet)",
+                "Ändern nur mit persönlicher Anmeldung",
+                "Standard-Passwörter geändert",
+                "Sicherung eingerichtet und getestet",
+                "Zuständige Person und Vertretung benannt",
+                "Anleitung zum Neustarten und Abschalten abgelegt",
+            ]),
+        ],
+        "notizen": 4,
+        "notiz_titel": "Notizen (Standort, Gerät, letzte Aktualisierung)",
+        "fuss": None,
+        "datum_spalten": True,
+    },
 }
 
 

@@ -1,7 +1,8 @@
-// Inhalte der Startseite. Die Kapitel entsprechen den Ordnern docs/01-… bis docs/10-….
+// Inhalte der Startseite. Die Kapitel entsprechen den Ordnern docs/01-… bis docs/11-…. Die Reihenfolge
+// folgt der Position in _category_.json (KI steht zwischen Software und Fortbildung).
 // Neues Kapitel: hier eintragen (ordner = Ordnername in docs/ ohne Nummer, z. B. 'technik').
 import {
-  Flag, Scale, Wallet, KanbanSquare, Tablet, Router, Cloud, AppWindow, GraduationCap, FileText,
+  Flag, Scale, Wallet, KanbanSquare, Tablet, Router, Cloud, AppWindow, GraduationCap, FileText, Sparkles,
 } from 'lucide-react';
 
 export const KAPITEL = [
@@ -13,8 +14,9 @@ export const KAPITEL = [
   {nr: '06', ordner: 'technik', titel: 'Technik', frage: 'Wie soll Schul-IT aussehen?', to: '/technik/votum', Icon: Router},
   {nr: '07', ordner: 'bycs', titel: 'ByCS', frage: 'Wie lege ich Konten an? Wo bekomme ich Hilfe?', to: '/bycs/ueberblick', Icon: Cloud},
   {nr: '08', ordner: 'software', titel: 'Software', frage: 'Darf ich das benutzen?', to: '/software/dienstliche-werkzeuge', Icon: AppWindow},
-  {nr: '09', ordner: 'fortbildung', titel: 'Fortbildung und Beratung', frage: 'Wo lerne ich das? Wer hilft mir?', to: '/fortbildung/schulnetz', Icon: GraduationCap},
-  {nr: '10', ordner: 'vorlagen', titel: 'Vorlagen und Checklisten', frage: 'Gibt es eine Checkliste oder Vorlage?', to: '/vorlagen/uebergabe', Icon: FileText, breit: true},
+  {nr: '09', ordner: 'ki', titel: 'KI', frage: 'Welche KI darf die Schule nutzen? Darf ich Programme selbst bauen?', to: '/ki/ueberblick', Icon: Sparkles},
+  {nr: '10', ordner: 'fortbildung', titel: 'Fortbildung und Beratung', frage: 'Wo lerne ich das? Wer hilft mir?', to: '/fortbildung/schulnetz', Icon: GraduationCap},
+  {nr: '11', ordner: 'vorlagen', titel: 'Vorlagen und Checklisten', frage: 'Gibt es eine Checkliste oder Vorlage?', to: '/vorlagen/uebergabe', Icon: FileText},
 ];
 
 // Kurzfassung von docs/01-einstieg/erste-schritte.md, Abschnitt „Das Wichtigste in den ersten Tagen“

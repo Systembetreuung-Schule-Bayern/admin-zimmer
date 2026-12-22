@@ -132,6 +132,7 @@ const config = {
             {label: 'Technik', to: '/technik/votum'},
             {label: 'ByCS', to: '/bycs/ueberblick'},
             {label: 'Software', to: '/software/dienstliche-werkzeuge'},
+            {label: 'KI', to: '/ki/ueberblick'},
             {label: 'Fortbildung und Beratung', to: '/fortbildung/schulnetz'},
             {label: 'Vorlagen und Checklisten', to: '/vorlagen/uebergabe'},
           ],
