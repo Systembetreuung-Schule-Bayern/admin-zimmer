@@ -176,7 +176,7 @@ function Kapitel({zaehler}) {
     <section className={styles.abschnitt} aria-labelledby="kapitel">
       <div className={styles.abschnittKopf}>
         <h2 id="kapitel">Themen im Überblick</h2>
-        <p>Zehn Kapitel, geordnet nach den Fragen, die im Schulalltag tatsächlich auftreten.</p>
+        <p>Elf Kapitel, geordnet nach den Fragen, die im Schulalltag tatsächlich auftreten.</p>
       </div>
       <ul className={styles.karten}>
         {KAPITEL.map(({nr, ordner, titel, frage, to, Icon, breit}) => (

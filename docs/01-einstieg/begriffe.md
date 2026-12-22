@@ -19,6 +19,10 @@ WLAN-Sender, meist an der Decke montiert. In der Regel hängt in jedem Unterrich
 
 Ein Benutzerkonto mit vollen Rechten, z. B. um Benutzer anzulegen oder Einstellungen zu ändern. Die Passwörter dieser Konten werden bei einer Übergabe geändert. → [Erste Schritte](./erste-schritte.md)
 
+## AIS.chat (früher telli) {#ais-chat}
+
+Kostenloser KI-Chatbot für Schulen vom FWU, dem Medieninstitut der Länder. Schüler nutzen ihn über einen Link oder QR-Code der Lehrkraft. → [AIS.chat und ByLKI](../11-ki/ais-chat-bylki.md)
+
 ## ALP
 
 Akademie für Lehrerfortbildung und Personalführung in Dillingen. Sie bietet die Fortbildung SCHULNETZ an. → [SCHULNETZ](../09-fortbildung/schulnetz.md)
@@ -30,6 +34,10 @@ Eine Leiste oder Klappe im Lehrerpult, in der alle Anschlüsse an einer Stelle l
 ## ASV
 
 Amtliche Schulverwaltung, das Verwaltungsprogramm der bayerischen Schulen mit allen Schülerdaten. Aus der ASV werden die Benutzerkonten für die ByCS übernommen. → [Konten und Schuljahreswechsel](../07-bycs/konten-import.md)
+
+## AVV (Vertrag zur Auftragsverarbeitung) {#avv}
+
+Vertrag zwischen der Schule und einem Anbieter, der im Auftrag der Schule personenbezogene Daten verarbeitet. Er regelt, was der Anbieter mit den Daten tun darf. → [Regeln für KI-Dienste](../11-ki/externe-ki.md)
 
 ## BdB (iBdB, mBdB)
 
@@ -46,6 +54,10 @@ Das Bild eines Tablets oder Laptops ohne Kabel auf den Großbildschirm bringen. 
 ## ByCS (BayernCloud Schule)
 
 Die Online-Plattform des Freistaats für alle Schulen, u. a. mit Lernplattform, Dienst-E-Mail, Drive und Messenger. Alle melden sich mit einer Kennung an. → [ByCS-Überblick](../07-bycs/ueberblick.md)
+
+## ByLKI {#bylki}
+
+Bayerische Lehrkräfte-KI der ALP Dillingen, gedacht für die Fortbildung. Zugang nach einem Selbstlernkurs. → [AIS.chat und ByLKI](../11-ki/ais-chat-bylki.md)
 
 ## Datenschutzbeauftragter (DSB)
 
@@ -94,6 +106,10 @@ Der übliche Anschluss für Bild und Ton zwischen Laptop, Dokumentenkamera und B
 ## ISB
 
 Staatsinstitut für Schulqualität und Bildungsforschung in München. Es erarbeitet u. a. Lehrpläne und Handreichungen für die Schulen.
+
+## KI (Künstliche Intelligenz) {#ki}
+
+Im Schulalltag meist gemeint: Programme, die auf eine Eingabe hin Texte, Bilder oder Programmcode erzeugen. Die Eingabe nennt man „Prompt“. → [KI im Überblick](../11-ki/ueberblick.md)
 
 ## KM
 
@@ -162,6 +178,14 @@ Ein Tablet oder Laptop, dessen Bild auf einem interaktiven Bildschirm gezeigt wi
 ## USB-C {#usb-c}
 
 Ein kleiner, beidseitig steckbarer Anschluss an neueren Laptops und Tablets. Je nach Gerät überträgt er über ein Kabel Bild, Ton, Daten (z. B. Touch) und Strom zum Laden. → [Klassenzimmer](../06-technik/klassenzimmer.mdx#verkabelung)
+
+## Vibecoding {#vibecoding}
+
+Programme erstellen, indem man einer KI in normaler Sprache beschreibt, was sie können sollen. → [Vibecoding](../11-ki/vibecoding.md)
+
+## VIDIS {#vidis}
+
+Vermittlungsdienst, über den man sich mit der ByCS-Kennung auch bei anderen Bildungsangeboten anmelden kann, z. B. bei AIS.chat. → [AIS.chat freischalten](../11-ki/ais-chat-bylki.md)
 
 ## Vier-Säulen-Zuschuss
 

@@ -171,6 +171,32 @@ Mehr dazu: [IT-Nutzung](./02-rolle-recht/it-nutzung.md)
 
 </details>
 
+## KI
+
+<details id="darf-das-kollegium-chatgpt-nutzen">
+<summary>Darf das Kollegium ChatGPT oder andere KI nutzen?</summary>
+
+Dienstlich nur, wenn die **Schulleitung** den Dienst freigegeben hat, und **nie mit personenbezogenen Daten** in frei verfügbaren Diensten. Ohne weitere Prüfung nutzbar sind nach der Freischaltung die Angebote des Freistaats: die KI in der ByCS-Lernplattform und AIS.chat (früher telli).
+
+→ [KM: Künstliche Intelligenz, mit Handlungsleitfaden](https://www.km.bayern.de/gestalten/digitalisierung/kuenstliche-intelligenz)
+
+Mehr dazu: [Regeln für ChatGPT und andere](./11-ki/externe-ki.md) · [KI in der ByCS](./11-ki/bycs-ki.md)
+
+</details>
+
+<details id="darf-ich-mit-ki-programmierte-programme-einsetzen">
+<summary>Darf ich mit KI programmierte Programme an der Schule einsetzen?</summary>
+
+Grundsätzlich ja, ein ausdrückliches Verbot ist nicht bekannt. Wichtig: beim Programmieren nur erfundene Daten verwenden. Läuft das Programm dauerhaft (z. B. ein Infoscreen), sollte es nur im Schulnetz laufen, von außen nicht erreichbar und mit Anmeldung geschützt sein. Schulleitung und Sachaufwandsträger sollten vorher einbezogen werden.
+
+Das sind Empfehlungen des Autors, keine amtliche Vorgabe. Im Zweifel bei Schulleitung, Schulamt und Datenschutzbeauftragtem nachfragen.
+
+→ [Bekanntmachung zur IT-Nutzung, Nr. 2.6 (gesetze-bayern.de)](https://www.gesetze-bayern.de/Content/Document/BayVV_2010_K_13179/true)
+
+Mehr dazu: [Vibecoding](./11-ki/vibecoding.md) · [Eigene Programme sicher betreiben](./11-ki/eigene-programme.md)
+
+</details>
+
 ## DSDZ
 
 <details id="welche-klassen-nehmen-an-der-digitalen-schule-der-zukunft-teil">

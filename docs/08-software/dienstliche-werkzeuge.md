@@ -41,6 +41,8 @@ Laut KM:
 * die **zentrale Videokonferenz** des Freistaats, auch für hohen Schutzbedarf
 * **Microsoft 365** nur nach Härtung, siehe [Microsoft 365](./microsoft-365.md)
 
+Für **KI-Dienste** wie ChatGPT gelten eigene Regeln: [Regeln für ChatGPT und andere](../11-ki/externe-ki.md)
+
 ---
 
 **Quelle:** [KM: Dienstliche Verwendung digitaler Werkzeuge](https://www.km.bayern.de/gestalten/digitalisierung/datensicherheit/dienstliche-verwendung-digitaler-werkzeuge) (Stand der Seite: 25.09.2026)

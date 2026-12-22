@@ -76,6 +76,40 @@ LISTEN = {
         "fuss": None,
         "datum_spalten": True,
     },
+    "eigene-programme-checkliste": {
+        "titel": "Checkliste: Eigenes Programm betreiben",
+        "hinweis": "Persönliche Empfehlung des Autors von systembetreuung-bayern.de, keine amtliche Vorgabe und nicht verpflichtend. "
+                   "Gesetzliche Regeln wie der Datenschutz gelten unabhängig davon. "
+                   "Im Zweifel immer bei Schulleitung, Schulamt und Datenschutzbeauftragtem nachfragen.",
+        "kopf": ["Programm", "Zuständig", "Vertretung"],
+        "gruppen": [
+            ("Freigabe", [
+                "Schulleitung hat zugestimmt",
+                "Sachaufwandsträger bzw. IT-Firma ist einverstanden",
+                "Bei personenbezogenen Daten: Datenschutzbeauftragter einbezogen, Eintrag im Verarbeitungsverzeichnis",
+            ]),
+            ("Programm", [
+                "Keine Verbindung zu einer externen KI",
+                "Keine unnötigen Verbindungen ins Internet",
+                "Beim Programmieren nur erfundene Daten verwendet",
+                "Mit falschen Eingaben getestet",
+                "Code auf Schwachstellen geprüft",
+            ]),
+            ("Betrieb", [
+                "Läuft auf einem Gerät in der Schule, im Unterrichtsnetz",
+                "Von außen nicht erreichbar (vom Handy ohne Schul-WLAN getestet)",
+                "Ändern nur mit persönlicher Anmeldung",
+                "Standard-Passwörter geändert",
+                "Sicherung eingerichtet und getestet",
+                "Zuständige Person und Vertretung benannt",
+                "Anleitung zum Neustarten und Abschalten abgelegt",
+            ]),
+        ],
+        "notizen": 4,
+        "notiz_titel": "Notizen (Standort, Gerät, letzte Aktualisierung)",
+        "fuss": None,
+        "datum_spalten": True,
+    },
 }
 
 
@@ -161,6 +195,10 @@ def erzeuge(name, d, ziel):
     p = doc.add_paragraph()
     absatz(p, 0, 8)
     text(p, d["titel"], 17, fett=True)
+    if d.get("hinweis"):
+        p = doc.add_paragraph()
+        absatz(p, 0, 6)
+        text(p, d["hinweis"], 9.5)
 
     breite = 21.0 - 3.6
     # Kopfzeile mit Schreiblinien
