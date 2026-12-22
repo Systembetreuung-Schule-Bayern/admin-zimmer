@@ -78,6 +78,9 @@ LISTEN = {
     },
     "eigene-programme-checkliste": {
         "titel": "Checkliste: Eigenes Programm betreiben",
+        "hinweis": "Persönliche Empfehlung des Autors von systembetreuung-bayern.de, keine amtliche Vorgabe und nicht verpflichtend. "
+                   "Gesetzliche Regeln wie der Datenschutz gelten unabhängig davon. "
+                   "Im Zweifel immer bei Schulleitung, Schulamt und Datenschutzbeauftragtem nachfragen.",
         "kopf": ["Programm", "Zuständig", "Vertretung"],
         "gruppen": [
             ("Freigabe", [
@@ -192,6 +195,10 @@ def erzeuge(name, d, ziel):
     p = doc.add_paragraph()
     absatz(p, 0, 8)
     text(p, d["titel"], 17, fett=True)
+    if d.get("hinweis"):
+        p = doc.add_paragraph()
+        absatz(p, 0, 6)
+        text(p, d["hinweis"], 9.5)
 
     breite = 21.0 - 3.6
     # Kopfzeile mit Schreiblinien

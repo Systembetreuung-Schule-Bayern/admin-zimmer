@@ -7,7 +7,13 @@ description: "Selbst gebaute oder mit KI programmierte Programme an der Schule s
 
 # Eigene Programme sicher betreiben
 
-Ein Infoscreen in der Aula, eine Geräteausleihe, ein kleines Ticketsystem: Programme, die mit KI-Hilfe entstanden sind, sind an der Schule **nicht grundsätzlich verboten**. Sobald sie **dauerhaft laufen**, müssen sie aber sicher betrieben werden.
+Ein Infoscreen in der Aula, eine Geräteausleihe, ein kleines Ticketsystem: Programme, die mit KI-Hilfe entstanden sind, sind an der Schule **nicht grundsätzlich verboten**. Sobald sie **dauerhaft laufen**, sollten sie aber sicher betrieben werden.
+
+:::note Gedanken und Empfehlungen des Autors
+Diese Seite gibt **persönliche Gedanken und Empfehlungen des Autors** wieder. Sie ist keine amtliche Vorgabe, und **die Empfehlungen sind nicht verpflichtend**. Gesetzliche Regeln wie der Datenschutz und die verlinkten Vorgaben des Kultusministeriums gelten unabhängig davon.
+
+**Im Zweifel immer nachfragen:** bei der Schulleitung, beim zuständigen Schulamt und beim Datenschutzbeauftragten.
+:::
 
 **Checkliste zum Ausdrucken:** [PDF herunterladen](pathname:///downloads/eigene-programme-checkliste.pdf) · [Word-Datei herunterladen (zum Anpassen)](pathname:///downloads/eigene-programme-checkliste.docx)
 
@@ -15,9 +21,7 @@ Ein Infoscreen in der Aula, eine Geräteausleihe, ein kleines Ticketsystem: Prog
 
 ## Die fünf Grundregeln
 
-:::note Empfehlung des Autors
-Es gibt dafür keine eigene Vorschrift des Kultusministeriums. Die Regeln sind bewusst streng gewählt und leiten sich aus Datenschutz, Netztrennung und Zuständigkeit des Sachaufwandsträgers ab.
-:::
+Eine eigene Vorschrift des Kultusministeriums ist dafür nicht bekannt. Die folgenden Regeln empfiehlt der Autor. Sie sind bewusst streng gewählt und orientieren sich an Datenschutz, Netztrennung und Zuständigkeit des Sachaufwandsträgers.
 
 1. **Keine externe KI im laufenden Programm.** Die KI hilft beim Bauen, danach läuft das Programm ohne sie.
 2. **Lokal im Schulnetz.** Das Programm läuft auf einem Gerät in der Schule, nicht bei einem fremden Anbieter im Internet.
@@ -27,7 +31,7 @@ Es gibt dafür keine eigene Vorschrift des Kultusministeriums. Die Regeln sind b
 
 ---
 
-## Wer muss zustimmen?
+## Wen vorher einbeziehen?
 
 | Wer? | Warum? |
 | :--- | :--- |
@@ -89,6 +93,8 @@ Oft reicht auch ein Werkzeug, das es schon gibt: eine Umfrage oder ein Board in 
 ---
 
 ## Checkliste vor dem Start
+
+Die Checkliste ist eine Empfehlung des Autors und nicht verpflichtend. Im Zweifel bei Schulleitung, Schulamt und Datenschutzbeauftragtem nachfragen.
 
 ### Freigabe
 - [ ] Schulleitung hat zugestimmt

@@ -187,7 +187,9 @@ Mehr dazu: [Regeln für ChatGPT und andere](./11-ki/externe-ki.md) · [KI in der
 <details id="darf-ich-mit-ki-programmierte-programme-einsetzen">
 <summary>Darf ich mit KI programmierte Programme an der Schule einsetzen?</summary>
 
-Grundsätzlich ja, ein ausdrückliches Verbot ist nicht bekannt. Wichtig: beim Programmieren nur erfundene Daten verwenden. Läuft das Programm dauerhaft (z. B. ein Infoscreen), sollte es nur im Schulnetz laufen, von außen nicht erreichbar und mit Anmeldung geschützt sein. Schulleitung und Sachaufwandsträger müssen vorher einbezogen werden.
+Grundsätzlich ja, ein ausdrückliches Verbot ist nicht bekannt. Wichtig: beim Programmieren nur erfundene Daten verwenden. Läuft das Programm dauerhaft (z. B. ein Infoscreen), sollte es nur im Schulnetz laufen, von außen nicht erreichbar und mit Anmeldung geschützt sein. Schulleitung und Sachaufwandsträger sollten vorher einbezogen werden.
+
+Das sind Empfehlungen des Autors, keine amtliche Vorgabe. Im Zweifel bei Schulleitung, Schulamt und Datenschutzbeauftragtem nachfragen.
 
 → [Bekanntmachung zur IT-Nutzung, Nr. 2.6 (gesetze-bayern.de)](https://www.gesetze-bayern.de/Content/Document/BayVV_2010_K_13179/true)
 

@@ -9,6 +9,12 @@ description: "Vibecoding an der Schule: Programme mit KI erstellen ohne Programm
 
 Beim **Vibecoding** beschreibt man in normaler Sprache, was ein Programm können soll, und die KI schreibt den Programmcode. Programmierkenntnisse sind für den Einstieg nicht nötig. Alltagsprobleme so zu lösen, ist **grundsätzlich eine gute Idee**: Auch in der staatlichen Lehrerfortbildung gab es dazu schon Kurse.
 
+:::note Gedanken und Empfehlungen des Autors
+Diese Seite gibt **persönliche Gedanken und Empfehlungen des Autors** wieder. Sie ist keine amtliche Vorgabe, und **die Empfehlungen sind nicht verpflichtend**. Gesetzliche Regeln wie der Datenschutz und die verlinkten Vorgaben des Kultusministeriums gelten unabhängig davon.
+
+**Im Zweifel immer nachfragen:** bei der Schulleitung, beim zuständigen Schulamt und beim Datenschutzbeauftragten.
+:::
+
 :::warning Die wichtigste Regel
 Beim Programmieren mit einer KI **niemals personenbezogene oder vertrauliche Daten** verwenden. Keine echten Klassenlisten, keine Noten, keine Passwörter. Immer mit **erfundenen Beispieldaten** arbeiten.
 :::
@@ -108,4 +114,4 @@ Manche Werkzeuge (sogenannte **Agenten**) laufen direkt auf dem Rechner, lesen s
 * [BSI: Empfehlungen für den Einsatz von KI-Programmierassistenten](https://www.bsi.bund.de/DE/Service-Navi/Presse/Alle-Meldungen-News/Meldungen/ANSSI_BSI_KI-Programmierassistenten_241004.html) (04.10.2024)
 * [FIBS: Fortbildung „Vibe Coding: Interaktive Unterrichtsmaterialien mit Hilfe der KI erstellen“ (PDF)](https://fibs.alp.dillingen.de/lehrgangssuche/pdf?container_id=435746) (Dienststelle der Ministerialbeauftragten für die Gymnasien in Niederbayern, Juni 2026)
 
-Eine eigene Vorschrift des Kultusministeriums zu Vibecoding ist nicht bekannt (Stand Dezember 2026). Die Einteilung in „gut geeignet“ bis „besser nicht“ ist eine Empfehlung des Autors.
+Eine eigene Vorschrift des Kultusministeriums zu Vibecoding ist nicht bekannt (Stand Dezember 2026). Einteilung, Ablauf und Tipps auf dieser Seite sind Empfehlungen des Autors.
