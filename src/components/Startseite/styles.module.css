@@ -6,106 +6,253 @@
   padding: 0 0 2rem;
 }
 
-/* ---------- Hero ---------- */
+/* Ohne Seitenleiste hält Docusaurus rechts 30px frei; auf der Startseite volle Breite nutzen,
+   damit die Farbfläche bis zum Rand reicht. */
+:global(.docs-doc-id-index) :global(main[class*='docMainContainer']) {
+  width: 100%;
+  max-width: 100%;
+}
+
+/* ---------- Hero: Farbfläche ---------- */
 
 .hero {
   position: relative;
+  isolation: isolate;
   display: grid;
   grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr);
-  gap: 3.5rem;
+  gap: 3rem;
   align-items: center;
-  padding: 4.5rem 0 4rem;
-  isolation: isolate;
+  margin-top: -1rem;
+  padding: 4rem 0 7.5rem;
+  color: var(--az-flaeche-text);
 }
 
-/* Raster + weicher Lichtschein im Akzent, nach außen ausgeblendet */
-.hero::before {
-  content: '';
-  position: absolute;
-  inset: -2rem -50vw 0;
-  z-index: -2;
-  background-image:
-    linear-gradient(var(--az-grid-line) 1px, transparent 1px),
-    linear-gradient(90deg, var(--az-grid-line) 1px, transparent 1px);
-  background-size: 44px 44px;
-  background-position: center top;
-  -webkit-mask-image: radial-gradient(ellipse 60% 70% at 50% 35%, #000 20%, transparent 75%);
-  mask-image: radial-gradient(ellipse 60% 70% at 50% 35%, #000 20%, transparent 75%);
-}
-
+/* Fläche und feines Raster über die ganze Fensterbreite */
+.hero::before,
 .hero::after {
   content: '';
   position: absolute;
+  inset: 0 -100vw;
+  z-index: -2;
+  background: var(--az-flaeche);
+}
+
+.hero::after {
   z-index: -1;
-  width: 38rem;
-  height: 26rem;
-  right: -6rem;
-  top: 2rem;
-  background: radial-gradient(closest-side, var(--az-glow), transparent);
-  filter: blur(10px);
-  pointer-events: none;
+  background:
+    linear-gradient(var(--az-flaeche-linie) 1px, transparent 1px) center top / 44px 44px,
+    linear-gradient(90deg, var(--az-flaeche-linie) 1px, transparent 1px) center top / 44px 44px;
+  opacity: 0.7;
+  -webkit-mask-image: linear-gradient(100deg, transparent 30%, #000);
+  mask-image: linear-gradient(100deg, transparent 30%, #000);
 }
 
-.badge {
-  display: inline-flex;
-  align-items: center;
-  gap: 0.55rem;
-  margin: 0 0 1.5rem;
-  padding: 0.35rem 0.85rem 0.35rem 0.7rem;
-  border: 1px solid var(--az-line);
-  border-radius: 999px;
-  background: color-mix(in srgb, var(--az-surface) 80%, transparent);
-  font-size: 0.85rem;
-  color: var(--az-body);
+.marke {
+  margin: 0 0 1rem;
+  font-size: 0.95rem;
 }
 
-.badgePunkt {
-  width: 0.5rem;
-  height: 0.5rem;
-  border-radius: 50%;
-  background: var(--ifm-color-primary);
-  box-shadow: 0 0 0 3px color-mix(in srgb, var(--ifm-color-primary) 25%, transparent);
-}
-
-.titel {
-  margin: 0 0 1.25rem;
+.seite .titel {
+  margin: 0 0 1.1rem;
   font-family: var(--az-font-mono);
-  font-size: clamp(2.3rem, 5.2vw, 3.9rem);
+  font-size: clamp(2rem, 3.9vw, 3rem);
   font-weight: 600;
-  line-height: 1.04;
+  line-height: 1.08;
   letter-spacing: -0.045em;
-  color: var(--az-ink);
-}
-
-.cursor {
-  display: inline-block;
-  width: 0.48em;
-  height: 0.82em;
-  margin-left: 0.14em;
-  vertical-align: -0.04em;
-  border-radius: 2px;
-  background: var(--ifm-color-primary);
-  animation: blinken 1.2s steps(1) 3;
-}
-
-@keyframes blinken {
-  50% { opacity: 0; }
+  text-wrap: balance;
+  color: #fff;
 }
 
 .lead {
-  max-width: 34rem;
-  margin: 0 0 2rem;
-  font-size: 1.2rem;
+  max-width: 36rem;
+  margin: 0 0 1.75rem;
+  font-size: 1.15rem;
   line-height: 1.55;
-  color: var(--az-body);
 }
 
-/* Rechte Hero-Spalte: Privat-Hinweis über dem Kasten „Neu im Amt“ */
-.heroRechts {
+.hero p.marke,
+.hero p.lead {
+  color: var(--az-flaeche-text);
+}
+
+.hero :focus-visible {
+  outline-color: #fff;
+}
+
+.aktionen :global(.button--primary) {
+  border-color: var(--az-flaeche-knopf);
+  background: var(--az-flaeche-knopf);
+  color: var(--az-flaeche-knopf-text);
+  box-shadow: none;
+}
+
+.aktionen :global(.button--secondary) {
+  border-color: color-mix(in srgb, #fff 45%, transparent);
+  background: transparent;
+  color: #fff;
+}
+
+.aktionen :global(.button--primary):hover {
+  border-color: #eba086;
+  background: #eba086;
+}
+
+.aktionen :global(.button--secondary):hover {
+  border-color: #fff;
+  background: color-mix(in srgb, #fff 12%, transparent);
+}
+
+/* ---------- Einstiegsfrage: Karte, die in die Farbfläche ragt ---------- */
+
+.frage {
+  position: relative;
+  margin-top: -4.5rem;
+  border: 1px solid var(--az-line-strong);
+  border-radius: 14px;
+  background: var(--az-bg);
+  box-shadow: var(--az-shadow-lg);
+  overflow: hidden;
+}
+
+.seite .frageTitel {
+  margin: 0;
+  padding: 1.1rem 1.5rem;
+  border-bottom: 1px solid var(--az-line);
+  font-size: 1.35rem;
+}
+
+.frageInhalt {
+  display: grid;
+  grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.4fr);
+}
+
+.reiterListe {
   display: flex;
   flex-direction: column;
-  gap: 1rem;
-  min-width: 0;
+  gap: 0.15rem;
+  padding: 0.75rem;
+  background: var(--az-petrol-soft);
+}
+
+.reiter {
+  display: flex;
+  align-items: center;
+  gap: 0.9rem;
+  width: 100%;
+  min-height: 3.4rem;
+  padding: 0.6rem 1rem;
+  border: 0;
+  border-radius: 10px;
+  background: none;
+  font: 500 1.02rem/1.3 var(--ifm-font-family-base);
+  text-align: left;
+  color: var(--az-body);
+  cursor: pointer;
+  transition: background-color 150ms ease;
+}
+
+.reiter svg {
+  flex: none;
+  color: var(--az-petrol);
+}
+
+.reiter:hover {
+  background: color-mix(in srgb, var(--az-petrol) 12%, transparent);
+}
+
+.reiter[aria-selected='true'],
+.reiter[aria-selected='true'] svg {
+  color: #fff;
+}
+
+.reiter[aria-selected='true'] {
+  background: var(--az-flaeche-linie);
+}
+
+/* Alle Reiterinhalte liegen im selben Rasterfeld, damit die Karte beim Wechsel nicht springt */
+.situationen {
+  display: grid;
+}
+
+.situation {
+  grid-area: 1 / 1;
+  padding: 1.5rem 1.75rem 1.25rem;
+}
+
+.versteckt {
+  visibility: hidden;
+}
+
+.seite .situation h3 {
+  margin: 0 0 0.3rem;
+  font-size: 1.2rem;
+}
+
+.situation p {
+  margin: 0 0 1.1rem;
+  color: var(--az-muted);
+}
+
+.sofort,
+.sofortLinks,
+.ziellinks {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.sofort {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.1rem 1.5rem;
+  margin-bottom: 1.1rem;
+}
+
+.seite .sofort li {
+  display: flex;
+  gap: 0.75rem;
+  margin: 0;
+}
+
+.sofort svg {
+  flex: none;
+  margin-top: 0.2rem;
+  color: var(--az-petrol);
+}
+
+.sofort strong {
+  display: block;
+  line-height: 1.35;
+  color: var(--az-ink);
+}
+
+.situation small {
+  display: block;
+  margin-top: 0.1rem;
+  font-size: 0.9rem;
+  line-height: 1.45;
+  color: var(--az-muted);
+}
+
+.sofortLinks {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  column-gap: 1.5rem;
+}
+
+.seite .sofortLinks li,
+.seite .ziellinks li {
+  margin: 0;
+  border-top: 1px solid var(--az-line);
+}
+
+.situation .listeLink {
+  font-size: 1rem;
+  color: var(--az-ink);
+}
+
+.situation .listeLink svg {
+  color: var(--ifm-color-primary);
 }
 
 /* Hinweis: private Seite, kein offizielles Angebot (bewusst gut sichtbar im Hero) */
@@ -114,17 +261,16 @@
   gap: 0.85rem;
   margin: 0;
   padding: 1rem 1.1rem;
-  border: 1px solid color-mix(in srgb, var(--ifm-color-primary) 45%, var(--az-line));
-  border-left: 4px solid var(--ifm-color-primary);
+  border-left: 4px solid var(--az-flaeche-knopf);
   border-radius: 12px;
-  background: var(--az-accent-soft);
+  background: var(--az-bg);
 }
 
 .privatIcon {
   flex: none;
   display: flex;
   padding-top: 0.1rem;
-  color: var(--ifm-color-primary);
+  color: var(--az-petrol);
 }
 
 .privatTitel {
@@ -152,7 +298,7 @@
   padding: 0.85rem 0.9rem 0.85rem 1rem;
   border: 1px solid var(--az-line-strong);
   border-radius: 12px;
-  background: var(--az-surface);
+  background: var(--az-bg);
   color: var(--az-muted);
   box-shadow: var(--az-shadow-sm);
   transition: border-color 150ms ease, box-shadow 150ms ease;
@@ -189,146 +335,6 @@
   display: flex;
   flex-wrap: wrap;
   gap: 0.75rem;
-}
-
-.zahlen {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 2.25rem;
-  margin: 2.5rem 0 0;
-  padding-top: 1.5rem;
-  border-top: 1px solid var(--az-line);
-  max-width: 32rem;
-}
-
-.zahlen div {
-  display: flex;
-  flex-direction: column-reverse;
-  gap: 0.1rem;
-}
-
-.zahlen dt {
-  font-size: 0.85rem;
-  font-weight: 400;
-  color: var(--az-muted);
-}
-
-.zahlen dd {
-  margin: 0;
-  font-family: var(--az-font-mono);
-  font-size: 1.35rem;
-  font-weight: 500;
-  color: var(--az-ink);
-}
-
-/* Terminal-Fenster */
-.terminal {
-  border: 1px solid var(--az-line-strong);
-  border-radius: 14px;
-  background: var(--az-terminal);
-  box-shadow: var(--az-shadow-lg);
-  overflow: hidden;
-}
-
-.terminalKopf {
-  display: flex;
-  align-items: center;
-  gap: 0.75rem;
-  padding: 0.75rem 1rem;
-  border-bottom: 1px solid var(--az-line);
-  background: var(--az-surface);
-}
-
-.ampel {
-  display: inline-flex;
-  gap: 0.4rem;
-}
-
-.ampel i {
-  width: 0.7rem;
-  height: 0.7rem;
-  border-radius: 50%;
-  background: var(--az-line-strong);
-}
-
-.ampel i:first-child {
-  background: var(--ifm-color-primary);
-}
-
-.terminalTitel {
-  font-size: 0.8rem;
-  color: var(--az-muted);
-}
-
-.terminalInhalt .terminalUeberschrift {
-  margin: 0 0 0.35rem;
-  font-size: 1.25rem;
-}
-
-.terminalLinks {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.5rem 1.5rem;
-}
-
-.terminalInhalt {
-  padding: 1.4rem 1.5rem 1.5rem;
-}
-
-.prompt {
-  margin: 0 0 1.1rem;
-  font-size: 0.95rem;
-  color: var(--az-muted);
-}
-
-.checkliste {
-  list-style: none;
-  margin: 0 0 1.4rem;
-  padding: 0;
-  display: grid;
-  gap: 0.95rem;
-}
-
-.checkliste li {
-  display: flex;
-  gap: 0.8rem;
-  margin: 0;
-  align-items: flex-start;
-}
-
-.checkliste strong {
-  display: block;
-  font-weight: 600;
-  color: var(--az-ink);
-  font-size: 0.95rem;
-}
-
-.checkText {
-  display: block;
-  font-size: 0.9rem;
-  line-height: 1.45;
-  color: var(--az-muted);
-}
-
-.haken {
-  flex: none;
-  display: grid;
-  place-items: center;
-  width: 1.35rem;
-  height: 1.35rem;
-  margin-top: 0.1rem;
-  border-radius: 6px;
-  background: color-mix(in srgb, var(--ifm-color-primary) 16%, transparent);
-  color: var(--ifm-color-primary);
-}
-
-.terminalLink {
-  display: inline-flex;
-  align-items: center;
-  gap: 0.3rem;
-  font-family: var(--az-font-mono);
-  font-size: 0.85rem;
-  font-weight: 500;
 }
 
 /* ---------- Abschnitte ---------- */
@@ -411,9 +417,8 @@
   width: 2.4rem;
   height: 2.4rem;
   border-radius: 10px;
-  border: 1px solid var(--az-line);
-  background: var(--az-bg);
-  color: var(--ifm-color-primary);
+  background: var(--az-petrol-soft);
+  color: var(--az-petrol);
 }
 
 .nr {
@@ -503,7 +508,7 @@
 .seite .ziele h3 {
   margin: 0 0 0.5rem;
   padding-top: 1rem;
-  border-top: 2px solid var(--ifm-color-primary);
+  border-top: 2px solid var(--az-petrol);
   font-size: 1rem;
 }
 
@@ -548,9 +553,15 @@
 
 @media (max-width: 996px) {
   .hero {
-    grid-template-columns: 1fr;
-    gap: 2.5rem;
-    padding-top: 3rem;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 2rem;
+    padding-top: 2.5rem;
+  }
+  .frageInhalt {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .versteckt {
+    display: none;
   }
   .karten {
     grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -569,8 +580,12 @@
   .karten li.breit {
     grid-column: auto;
   }
-  .zahlen {
-    gap: 1.5rem;
+  .sofort,
+  .sofortLinks {
+    grid-template-columns: 1fr;
+  }
+  .situation {
+    padding: 1.25rem 1.2rem 1rem;
   }
   .kbd {
     display: none;
@@ -578,9 +593,6 @@
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .cursor {
-    animation: none;
-  }
   .karte,
   .karte:hover {
     transform: none;

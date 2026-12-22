@@ -19,6 +19,16 @@
   --az-grid-line: rgba(31, 35, 40, 0.06);
   --az-glow: rgba(213, 116, 85, 0.18);
   --az-accent-soft: #fbeee9;
+
+  /* Zweitfarbe Petrol: Hinweise, Symbole, Farbflächen. Terrakotta bleibt für Knöpfe und Links. */
+  --az-petrol: #0f6470;
+  --az-petrol-soft: #e5f2f3;
+  --az-flaeche: #0c4a54;
+  --az-flaeche-linie: #13606c;
+  --az-flaeche-text: #cfe6e9;
+  --az-flaeche-knopf: #e08a6b;
+  --az-flaeche-knopf-text: #22100a;
+
   --az-shadow-sm: 0 1px 2px rgba(31, 35, 40, 0.06);
   --az-shadow-md: 0 6px 20px -8px rgba(31, 35, 40, 0.18);
   --az-shadow-lg: 0 24px 48px -20px rgba(31, 35, 40, 0.25);
@@ -74,6 +84,10 @@ html[data-theme='dark'] {
   --az-grid-line: rgba(201, 209, 217, 0.05);
   --az-glow: rgba(213, 116, 85, 0.16);
   --az-accent-soft: #2a1d19;
+  --az-petrol: #5bb8c4;
+  --az-petrol-soft: #10272c;
+  --az-flaeche: #0b343b;
+  --az-flaeche-linie: #124a54;
   --az-shadow-sm: 0 1px 2px rgba(1, 4, 9, 0.5);
   --az-shadow-md: 0 8px 24px -10px rgba(1, 4, 9, 0.8);
   --az-shadow-lg: 0 30px 60px -24px rgba(1, 4, 9, 0.9);
