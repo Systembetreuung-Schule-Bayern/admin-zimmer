@@ -1,10 +1,10 @@
-import React from 'react';
+import React, {useRef, useState} from 'react';
 import Link from '@docusaurus/Link';
 import Head from '@docusaurus/Head';
 import useDocusaurusContext from '@docusaurus/useDocusaurusContext';
 import {useAllDocsData} from '@docusaurus/plugin-content-docs/client';
-import {Search, ArrowUpRight, Check, Info} from 'lucide-react';
-import {KAPITEL, SOFORT, VORLAGEN, FRAGEN} from './daten';
+import {Search, ArrowUpRight, Info} from 'lucide-react';
+import {KAPITEL, SOFORT, SITUATIONEN, VORLAGEN, FRAGEN} from './daten';
 import styles from './styles.module.css';
 
 
@@ -17,7 +17,7 @@ function useSeitenProKapitel() {
     const ordner = doc.id.split('/')[0];
     zaehler[ordner] = (zaehler[ordner] ?? 0) + 1;
   }
-  return {zaehler, gesamt: docs.length};
+  return zaehler;
 }
 
 function sucheOeffnen(event) {
@@ -29,23 +29,37 @@ function sucheOeffnen(event) {
   }
 }
 
-function Hero({titel, seiten}) {
+function PrivatHinweis() {
+  return (
+    <aside className={styles.privat} aria-labelledby="privat-hinweis">
+      <span className={styles.privatIcon} aria-hidden="true"><Info size={20} strokeWidth={2} /></span>
+      <div>
+        <p id="privat-hinweis" className={styles.privatTitel}>
+          Private Seite, kein offizielles Angebot
+        </p>
+        <p className={styles.privatText}>
+          Diese Seite wird privat von einer Lehrkraft betrieben, die selbst als Systembetreuer tätig ist.
+          Sie enthält keine offiziellen Inhalte des Kultusministeriums, eines Schulamts oder
+          einer anderen Behörde, sondern Zusammenfassungen und Empfehlungen eines Kollegen.
+          Verbindlich sind allein die jeweils verlinkten Originalquellen.
+        </p>
+      </div>
+    </aside>
+  );
+}
+
+// Farbfläche über die ganze Breite: Leitsatz links, Privat-Hinweis rechts
+function Hero({titel}) {
   return (
     <section className={styles.hero}>
-      <div className={styles.heroText}>
-        <p className={styles.badge}>
-          <span className={styles.badgePunkt} aria-hidden="true" />
-          IT an Schulen in Bayern: pädagogische Systembetreuung
-        </p>
+      <div>
+        <p className={styles.marke}>{titel}</p>
         <h1 className={styles.titel}>
-          {titel}
-          <span className={styles.cursor} aria-hidden="true" />
+          Neu in der System&shy;betreuung? Hier steht, was wichtig ist.
         </h1>
         <p className={styles.lead}>
-          Praxiswissen zu Schul-IT und pädagogischer Systembetreuung: Computer, Tablets,
-          Netzwerk, Rechtsgrundlagen, Finanzierung, ByCS und Vorlagen, kompakt aufbereitet und
-          mit Quellen belegt. Geschrieben für Grundschule und Mittelschule; vieles gilt genauso für
-          Realschule und Gymnasium.
+          Von den ersten Tagen im Amt bis zum Förderantrag: verständlich erklärt, mit Quellen
+          belegt, für Schulen in Bayern.
         </p>
 
         <Link to="/search" className={styles.suche} onClick={sucheOeffnen}>
@@ -61,66 +75,96 @@ function Hero({titel, seiten}) {
           <Link className="button button--secondary button--lg" to="/faq">
             Häufige Fragen
           </Link>
-          <Link className="button button--secondary button--lg" to="/einstieg/begriffe">
-            Begriffe erklärt
-          </Link>
         </div>
-
-        <dl className={styles.zahlen}>
-          <div><dt>Kapitel</dt><dd>{KAPITEL.length}</dd></div>
-          <div><dt>Seiten</dt><dd>{seiten}</dd></div>
-          <div><dt>Vorlagen</dt><dd>{VORLAGEN.length}</dd></div>
-        </dl>
       </div>
 
-      <div className={styles.heroRechts}>
-        <aside className={styles.privat} aria-labelledby="privat-hinweis">
-          <span className={styles.privatIcon} aria-hidden="true"><Info size={20} strokeWidth={2} /></span>
-          <div>
-            <p id="privat-hinweis" className={styles.privatTitel}>
-              Private Seite, kein offizielles Angebot
-            </p>
-            <p className={styles.privatText}>
-              Diese Seite wird privat von einer Lehrkraft betrieben, die selbst als Systembetreuer tätig ist.
-              Sie enthält keine offiziellen Inhalte des Kultusministeriums, eines Schulamts oder
-              einer anderen Behörde, sondern Zusammenfassungen und Empfehlungen eines Kollegen.
-              Verbindlich sind allein die jeweils verlinkten Originalquellen.
-            </p>
-          </div>
-        </aside>
+      <PrivatHinweis />
+    </section>
+  );
+}
 
-        <div className={styles.terminal} aria-label="Die ersten Tage im Amt">
-          <div className={styles.terminalKopf}>
-            <span className={styles.ampel} aria-hidden="true"><i /><i /><i /></span>
-            <span className={styles.terminalTitel}>Neu im Amt?</span>
-          </div>
-          <div className={styles.terminalInhalt}>
-            <h2 className={styles.terminalUeberschrift}>Die ersten Tage im Amt</h2>
-            <p className={styles.prompt}>
-              Diese vier Dinge zuerst erledigen. Alles andere hat Zeit.
-            </p>
-            <ul className={styles.checkliste}>
-              {SOFORT.map((s) => (
-                <li key={s.titel}>
-                  <span className={styles.haken} aria-hidden="true"><Check size={14} strokeWidth={3} /></span>
-                  <span>
-                    <strong>{s.titel}</strong>
-                    <span className={styles.checkText}>{s.text}</span>
-                  </span>
-                </li>
-              ))}
-            </ul>
-            <div className={styles.terminalLinks}>
-              <Link className={styles.terminalLink} to="/einstieg/erste-schritte">
-                Schritt für Schritt erklärt
-                <ArrowUpRight size={16} aria-hidden="true" />
-              </Link>
-              <Link className={styles.terminalLink} to="/einstieg/uebergabe-checkliste">
-                Checkliste zum Abhaken
-                <ArrowUpRight size={16} aria-hidden="true" />
-              </Link>
+// Karte, die in die Farbfläche hineinragt: Situation wählen, passende Seiten erscheinen daneben.
+// Alle Inhalte stehen im HTML; nicht gewählte Reiter sind nur ausgeblendet.
+function Einstiegsfrage() {
+  const [aktiv, setAktiv] = useState(0);
+  const reiter = useRef([]);
+
+  function tasten(event) {
+    const letzter = SITUATIONEN.length - 1;
+    const ziel = {
+      ArrowDown: aktiv === letzter ? 0 : aktiv + 1,
+      ArrowUp: aktiv === 0 ? letzter : aktiv - 1,
+      Home: 0,
+      End: letzter,
+    }[event.key];
+    if (ziel === undefined) return;
+    event.preventDefault();
+    setAktiv(ziel);
+    reiter.current[ziel]?.focus();
+  }
+
+  return (
+    <section className={styles.frage} aria-labelledby="einstiegsfrage">
+      <h2 id="einstiegsfrage" className={styles.frageTitel}>Was steht an der Schule gerade an?</h2>
+      <div className={styles.frageInhalt}>
+        <div className={styles.reiterListe} role="tablist" aria-orientation="vertical" aria-labelledby="einstiegsfrage" onKeyDown={tasten}>
+          {SITUATIONEN.map(({id, Icon, reiter: name}, i) => (
+            <button
+              key={id}
+              ref={(el) => { reiter.current[i] = el; }}
+              type="button"
+              role="tab"
+              id={`reiter-${id}`}
+              aria-controls={`situation-${id}`}
+              aria-selected={i === aktiv}
+              tabIndex={i === aktiv ? 0 : -1}
+              className={styles.reiter}
+              onClick={() => setAktiv(i)}
+            >
+              <Icon size={22} strokeWidth={1.75} aria-hidden="true" />
+              {name}
+            </button>
+          ))}
+        </div>
+        <div className={styles.situationen}>
+          {SITUATIONEN.map(({id, titel, text, sofort, links}, i) => (
+            <div
+              key={id}
+              role="tabpanel"
+              id={`situation-${id}`}
+              aria-labelledby={`reiter-${id}`}
+              className={i === aktiv ? styles.situation : `${styles.situation} ${styles.versteckt}`}
+            >
+              <h3>{titel}</h3>
+              <p>{text}</p>
+              {sofort && (
+                <ol className={styles.sofort}>
+                  {SOFORT.map((s) => (
+                    <li key={s.titel}>
+                      <s.Icon size={20} strokeWidth={1.75} aria-hidden="true" />
+                      <span>
+                        <strong>{s.titel}</strong>
+                        <small>{s.text}</small>
+                      </span>
+                    </li>
+                  ))}
+                </ol>
+              )}
+              <ul className={sofort ? styles.sofortLinks : styles.ziellinks}>
+                {links.map((l) => (
+                  <li key={l.to}>
+                    <Link to={l.to} className={styles.listeLink}>
+                      <span>
+                        {l.titel}
+                        {l.text && <small>{l.text}</small>}
+                      </span>
+                      <ArrowUpRight size={18} aria-hidden="true" />
+                    </Link>
+                  </li>
+                ))}
+              </ul>
             </div>
-          </div>
+          ))}
         </div>
       </div>
     </section>
@@ -198,7 +242,8 @@ function Ziele() {
         <p>
           Die pädagogische Systembetreuung verbindet Technik, Pädagogik und Verwaltung. Diese
           Seite bündelt das dafür nötige Wissen an einem Ort, insbesondere für alle, die das Amt
-          neu übernehmen.
+          neu übernehmen. Geschrieben für Grundschule und Mittelschule; vieles gilt genauso für
+          Realschule und Gymnasium.
         </p>
       </div>
       <div className={styles.ziele}>
@@ -248,7 +293,7 @@ function Hinweise() {
 
 export default function Startseite() {
   const {siteConfig} = useDocusaurusContext();
-  const {zaehler, gesamt} = useSeitenProKapitel();
+  const zaehler = useSeitenProKapitel();
   // Strukturierte Daten (schema.org) für die Startseite: Name der Website und Sprache,
   // damit Suchmaschinen den Seitennamen „Systembetreuung kompakt“ korrekt anzeigen.
   const webseite = {
@@ -264,7 +309,8 @@ export default function Startseite() {
       <Head>
         <script type="application/ld+json">{JSON.stringify(webseite)}</script>
       </Head>
-      <Hero titel={siteConfig.title} seiten={gesamt} />
+      <Hero titel={siteConfig.title} />
+      <Einstiegsfrage />
       <Ziele />
       <Hinweise />
       <Kapitel zaehler={zaehler} />

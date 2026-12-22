@@ -3,6 +3,7 @@
 // Neues Kapitel: hier eintragen (ordner = Ordnername in docs/ ohne Nummer, z. B. 'technik').
 import {
   Flag, Scale, Wallet, KanbanSquare, Tablet, Router, Cloud, AppWindow, GraduationCap, FileText, Sparkles,
+  MessagesSquare, KeyRound, Eye, Contact, Wrench, ShieldCheck,
 } from 'lucide-react';
 
 export const KAPITEL = [
@@ -21,10 +22,60 @@ export const KAPITEL = [
 
 // Kurzfassung von docs/01-einstieg/erste-schritte.md, Abschnitt „Das Wichtigste in den ersten Tagen“
 export const SOFORT = [
-  {titel: 'Mit der bisherigen Systembetreuung sprechen', text: 'Was läuft an der Schule wie, was ist zu beachten?'},
-  {titel: 'Passwörter und Zugänge übernehmen', text: 'Für alle wichtigen Systeme, z. B. Schulserver und ByCS'},
-  {titel: 'Überblick verschaffen', text: 'Welche Geräte, Server und Programme gibt es an der Schule?'},
-  {titel: 'Ansprechpartner notieren', text: 'Wer ist bei der Gemeinde bzw. Stadt und bei der IT-Firma zuständig?'},
+  {titel: 'Mit der bisherigen Systembetreuung sprechen', text: 'Was läuft an der Schule wie, was ist zu beachten?', Icon: MessagesSquare},
+  {titel: 'Passwörter und Zugänge übernehmen', text: 'Für alle wichtigen Systeme, z. B. Schulserver und ByCS', Icon: KeyRound},
+  {titel: 'Überblick verschaffen', text: 'Welche Geräte, Server und Programme gibt es an der Schule?', Icon: Eye},
+  {titel: 'Ansprechpartner notieren', text: 'Wer ist bei der Gemeinde bzw. Stadt und bei der IT-Firma zuständig?', Icon: Contact},
+];
+
+// Einstiegsfrage „Was steht an der Schule gerade an?“: je Situation ein Reiter mit passenden Seiten.
+// sofort: true zeigt zusätzlich die vier Punkte aus SOFORT.
+export const SITUATIONEN = [
+  {
+    id: 'neu', Icon: Flag, reiter: 'Ich bin neu im Amt', titel: 'Diese vier Dinge zuerst',
+    text: 'Alles andere hat Zeit.', sofort: true,
+    links: [
+      {titel: 'Schritt für Schritt erklärt', to: '/einstieg/erste-schritte'},
+      {titel: 'Checkliste zum Abhaken', to: '/einstieg/uebergabe-checkliste'},
+    ],
+  },
+  {
+    id: 'stoerung', Icon: Wrench, reiter: 'Etwas funktioniert nicht', titel: 'Störungen in den Griff bekommen',
+    text: 'Damit Meldungen nicht untergehen und an der richtigen Stelle landen.',
+    links: [
+      {titel: 'Ticketsystem und Meldungen', text: 'Störungen sammeln, vom Zettel bis zum Schulserver', to: '/organisation/ticketsystem'},
+      {titel: 'Vorlage: Störungsmeldung', text: 'Für das Kollegium und für den Sachaufwandsträger', to: '/vorlagen/stoerungsmeldung'},
+      {titel: 'WLAN', text: 'Standort der Access Points, Passwort und Netz', to: '/technik/wlan'},
+    ],
+  },
+  {
+    id: 'tablets', Icon: Tablet, reiter: 'Tablets für Schüler kommen', titel: 'Digitale Schule der Zukunft (DSDZ)',
+    text: 'Was auf die Schule zukommt, der Reihe nach.',
+    links: [
+      {titel: 'DSDZ im Überblick', text: 'Wer teilnehmen kann und was vorher nötig ist', to: '/dsdz/grundlagen'},
+      {titel: 'Ablauf und Zuständigkeiten', text: 'Von der Anmeldung bis zur Auszahlung', to: '/dsdz/ablauf'},
+      {titel: 'Förderung und Gerätekauf', text: 'Zuschuss, Fristen und Kaufwege für Eltern', to: '/dsdz/eltern'},
+    ],
+  },
+  {
+    id: 'geld', Icon: Wallet, reiter: 'Es geht um Geld', titel: 'Wer bezahlt die Schul-IT?',
+    text: 'Zuschüsse und Zuständigkeiten.',
+    links: [
+      {titel: 'Förderprogramme', text: 'Welche Mittel es gibt und was sich 2027 ändert', to: '/finanzierung/foerderprogramme'},
+      {titel: 'Der Sachaufwandsträger', text: 'Zusammenarbeit mit Gemeinde, Stadt oder Schulverband', to: '/finanzierung/sachaufwandstraeger'},
+      {titel: 'Das Votum', text: 'Offizielle Empfehlungen zur IT-Ausstattung', to: '/technik/votum'},
+    ],
+  },
+  {
+    id: 'erlaubt', Icon: ShieldCheck, reiter: 'Darf man das benutzen?', titel: 'Programme, Dienste, Datenschutz',
+    text: 'Was dienstlich erlaubt ist und wer darüber entscheidet.',
+    links: [
+      {titel: 'Dienstliche Werkzeuge', text: 'Regeln für E-Mail, Messenger, Cloud und Videokonferenz', to: '/software/dienstliche-werkzeuge'},
+      {titel: 'Microsoft 365', text: 'Was das Kultusministerium verlangt', to: '/software/microsoft-365'},
+      {titel: 'Datenschutz', text: 'Rechtsgrundlagen, Berechtigungen, private Geräte', to: '/rolle-recht/datenschutz'},
+      {titel: 'ChatGPT und andere KI', text: 'Freigabe, Daten und Regeln', to: '/ki/externe-ki'},
+    ],
+  },
 ];
 
 export const VORLAGEN = [
