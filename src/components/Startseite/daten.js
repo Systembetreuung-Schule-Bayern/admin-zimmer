@@ -85,6 +85,7 @@ export const VORLAGEN = [
   {titel: 'ByCS-Aushang fürs Lehrerzimmer', to: '/bycs/probleme-loesen'},
   {titel: 'Geräteliste (Excel)', to: '/vorlagen/geraeteinventar'},
   {titel: 'Zugangsliste', to: '/vorlagen/zugangsliste'},
+  {titel: 'Jahresplan', to: '/organisation/jahresplan'},
   {titel: 'Übergabeprotokoll und Leihgeräte', to: '/vorlagen/leihgeraete'},
   {titel: 'Medienkonzept-Gerüst', to: '/vorlagen/medienkonzept'},
   {titel: 'iPad-Regeln', to: '/vorlagen/ipad-regeln'},

@@ -171,6 +171,17 @@ Mehr dazu: [ByCS-Probleme lösen](./07-bycs/probleme-loesen.md)
 
 </details>
 
+<details id="kann-ich-die-dienst-e-mail-in-outlook-oder-am-handy-nutzen">
+<summary>Kann ich die Dienst-E-Mail in Outlook oder am Handy nutzen?</summary>
+
+Nein. Das Postfach lässt sich nur im Browser öffnen, andere E-Mail-Programme sind nicht möglich. Auf Smartphones wird die Ansicht nicht unterstützt, auf Tablets ab etwa 10 Zoll funktioniert sie.
+
+→ [ByCS: FAQ zu Dienst-E-Mail](https://www.bycs.de/hilfe-und-tutorials/e-mail/faq-zu-dienst-e-mail/index.html)
+
+Mehr dazu: [Dienst-E-Mail](./07-bycs/dienst-e-mail.md)
+
+</details>
+
 <details id="wie-werde-ich-bycs-admin">
 <summary>Wie werde ich ByCS-Admin?</summary>
 

@@ -7,7 +7,7 @@ description: "Private Schülergeräte rechtlich: Nutzungsordnung, Durchsuchen un
 
 # Rechtliches zu Schülergeräten
 
-Die häufigsten Fragen aus dem Kollegium, nach den Hinweisen des Kultusministeriums. Die Systembetreuung muss sie nicht entscheiden, sollte die Antworten aber kennen.
+Die häufigsten Fragen aus dem Kollegium, nach den Hinweisen des Kultusministeriums. Die Regeln für Handys stehen kurz gefasst unter [Handynutzung](../02-rolle-recht/handynutzung.md). Die Systembetreuung muss sie nicht entscheiden, sollte die Antworten aber kennen.
 
 ---
 
