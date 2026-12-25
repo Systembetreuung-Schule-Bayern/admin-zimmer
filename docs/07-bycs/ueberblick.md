@@ -29,7 +29,15 @@ Neu zum Schuljahr 2026/27 sind u. a. eine Desktop-App für ViKo, KI-Funktionen i
 
 ---
 
+## Etwas funktioniert nicht?
+
+Passwort vergessen, 4-Wort-Schlüssel weg, Drive gleicht nicht ab: Die häufigsten Fälle stehen unter **[Probleme lösen](./probleme-loesen.md)**, auch als Aushang fürs Lehrerzimmer.
+
+---
+
 ## Hilfe für ByCS-Admins
+
+Wie man die Rolle bekommt, steht unter [ByCS-Admin werden](./admin-werden.md).
 
 * **E-Mail-Support:** support@bycs.de. Mit **„ByCS-Administration“** im Betreff wird die Anfrage bevorzugt bearbeitet.
 * **Telefon nur für ByCS-Admins:** 089 660677071 (für dringende Fragen zur Nutzerdatenpflege)

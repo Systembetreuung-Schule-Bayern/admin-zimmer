@@ -18,7 +18,7 @@ Die häufigsten Fragen aus dem Kollegium, nach den Hinweisen des Kultusministeri
 | Braucht die Schule eine **Nutzungsordnung**? | **Ja.** Sie wird unter Mitwirkung der Personalvertretung erlassen. Ob und wie private Geräte ins Schulnetz dürfen, regelt die Schule darin mit dem Sachaufwandsträger. |
 | Darf eine Lehrkraft das Gerät **durchsuchen**? | **Nein**, nicht gegen den Willen des Schülers bzw. der Eltern. Eine pauschale Einwilligung im Voraus ist unwirksam. |
 | Darf eine Lehrkraft das Gerät **einziehen**? | **Ja, vorübergehend**, bei unerlaubter Nutzung (Art. 56 Abs. 5 BayEUG). Vorher zum Sperren oder Ausschalten auffordern. Die Dauer liegt im pädagogischen Ermessen. |
-| Wann ist die Nutzung **erlaubt**? | Im Unterricht nur, wenn die Lehrkraft es gestattet. Sonst auf dem Schulgelände nur, wenn Schulleitung (mit Schulforum) oder Aufsicht es erlauben. |
+| Wann ist die Nutzung **erlaubt**? | Im Unterricht nur, wenn die Lehrkraft es gestattet. Sonst auf dem Schulgelände nur, wenn die Aufsicht es im Einzelfall erlaubt oder die Schulleitung (mit Schulforum) es allgemein gestattet. Diese allgemeine Erlaubnis ist **für die Jahrgangsstufen 1 bis 7 nicht möglich** (Art. 56 Abs. 5 Satz 3 BayEUG). |
 | Was gilt bei **strafbaren Inhalten**? | Sofort die Schulleitung informieren. Das Gerät darf zur Beweissicherung abgenommen, aber **nicht selbst durchsucht** werden. Die Schulleitung entscheidet über weitere Schritte. |
 | Dürfen Schüler **fotografieren oder filmen**? | Nur, wenn die Aufsicht es erlaubt. Aufnahmen von Personen brauchen in der Regel deren **Einwilligung**. |
 | Braucht die **ByCS** eine Einwilligung? | **Nein** für die schulische Nutzung der zentralen Angebote. Für bestimmte freiwillige Anwendungen ja. |
@@ -36,7 +36,7 @@ Die häufigsten Fragen aus dem Kollegium, nach den Hinweisen des Kultusministeri
 Für die Informationspflichten nach Art. 13 DSGVO gibt es ein [Muster des KM](https://www.km.bayern.de/recht/datenschutz-an-schulen).
 
 :::tip Regeln gemeinsam aufstellen
-Das KM empfiehlt, die Regeln für die Gerätenutzung mit **Schülervertretung und Eltern** zu erarbeiten. Beispiele: [Regeln zur Tablet- und Notebook-Nutzung (Klickpunkt Schule)](https://klickpunktschule.bycs.de/beitrag/regeln-zur-tablet-notebook-nutzung).
+Das KM empfiehlt, die Regeln für die Gerätenutzung mit **Schülervertretung und Eltern** zu erarbeiten. Eine fertige Vorlage gibt es unter [iPad-Regeln](../10-vorlagen/ipad-regeln.md), weitere Beispiele hier: [Regeln zur Tablet- und Notebook-Nutzung (Klickpunkt Schule)](https://klickpunktschule.bycs.de/beitrag/regeln-zur-tablet-notebook-nutzung).
 :::
 
 ---

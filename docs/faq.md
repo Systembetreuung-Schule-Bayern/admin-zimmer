@@ -160,6 +160,28 @@ Mehr dazu: [Was ist erlaubt?](./08-software/dienstliche-werkzeuge.md) · [Micros
 
 </details>
 
+<details id="wie-setze-ich-ein-bycs-passwort-zurück">
+<summary>Ein Schüler hat sein ByCS-Passwort vergessen. Was tun?</summary>
+
+Eine Lehrkraft kann es in der ByCS-Administration zurücksetzen: Schüler suchen, Profil öffnen, Schlüssel-Symbol, „Passwort zurücksetzen“. Für eine ganze Klasse gibt es ein temporäres Passwort, das 15 Minuten gilt.
+
+→ [ByCS: Passwort zurücksetzen](https://www.bycs.de/hilfe-und-tutorials/administration/passwort-zuruecksetzen/index.html)
+
+Mehr dazu: [ByCS-Probleme lösen](./07-bycs/probleme-loesen.md)
+
+</details>
+
+<details id="wie-werde-ich-bycs-admin">
+<summary>Wie werde ich ByCS-Admin?</summary>
+
+Den Zertifikatskurs der ALP Dillingen machen (Selbstlernkurs, Anmeldung über FIBS), das Zertifikat einschicken und sich die Funktion von der Schulleitung in der ByCS-Administration zuweisen lassen.
+
+→ [ByCS: Fortbildungsangebote für ByCS-Admins](https://www.bycs.de/hilfe-und-tutorials/administration/fortbildungsangebote-fuer-bycs-admins/index.html)
+
+Mehr dazu: [ByCS-Admin werden](./07-bycs/admin-werden.md)
+
+</details>
+
 <details id="brauchen-wir-eine-nutzungsordnung">
 <summary>Brauchen wir eine Nutzungsordnung?</summary>
 
@@ -241,5 +263,16 @@ Die Rechtslage ist vielschichtig und hängt vom Einzelfall ab. Sie ist deshalb a
 → [KM: Rechtliche Fragen zu Schülergeräten](https://www.km.bayern.de/digitale-schule-der-zukunft/schulleitungen-steuerungsgruppen/rechtliche-fragen-zu-schuelergeraeten)
 
 Mehr dazu: [Rechtliches zu Schülergeräten](./05-dsdz/rechtliches.md)
+
+</details>
+
+<details id="dürfen-schüler-tablet-und-handy-in-der-pause-nutzen">
+<summary>Dürfen Schüler Tablet und Handy in der Pause nutzen?</summary>
+
+In den **Jahrgangsstufen 1 bis 7** nur, wenn die Aufsicht es im Einzelfall erlaubt. **Ab Jahrgangsstufe 8** kann die Schulleitung im Einvernehmen mit dem Schulforum die Nutzung allgemein gestatten. Ohne eine solche Regelung gilt auch dort: nur mit Erlaubnis der Aufsicht.
+
+→ [Art. 56 Abs. 5 BayEUG (gesetze-bayern.de)](https://www.gesetze-bayern.de/Content/Document/BayEUG-56)
+
+Mehr dazu: [Vorlage iPad-Regeln](./10-vorlagen/ipad-regeln.md)
 
 </details>
