@@ -32,10 +32,18 @@ Bei der [Digitalen Schule der Zukunft](../05-dsdz/technik-mdm.md) gehören die G
 | :--- | :--- | :--- |
 | **Wer legt sie an?** | Systembetreuung oder Dienstleister über Apple School Manager bzw. MDM | die Lehrkraft in der App |
 | **Vorteil** | Klassen sind einfach da, Schüler müssen nichts tun | ohne Vorarbeit nutzbar |
-| **Nachteil** | einmalige Einrichtung | Schüler treten selbst bei und können je nach Einstellung mitbestimmen |
+| **Nachteil** | Einrichtung vorab, auch für jede gemischte Gruppe (siehe unten) | Schüler treten selbst bei und können je nach Einstellung mitbestimmen |
 | **Geeignet für** | feste iPad-Klassen | Vertretung, einzelne Stunden, zum Ausprobieren |
 
-**Empfehlung des Autors:** Bei festen iPad-Klassen die verwaltete Klasse. Der Aufwand fällt einmal an, danach läuft es.
+**Empfehlung des Autors:** Bei festen iPad-Klassen die verwaltete Klasse. Der größte Aufwand fällt bei der ersten Einrichtung an. Zum Schuljahreswechsel müssen Klassen und Gruppen angepasst werden.
+
+### Gemischte Gruppen nicht vergessen {#gruppen}
+
+In manchen Fächern sitzen Schüler aus **mehreren Klassen** zusammen, z. B. in Religion und Ethik, in Wahlfächern oder in Differenzierungsgruppen. Jede dieser Gruppen muss als **eigene Klasse** angelegt werden. Sonst sieht die Lehrkraft in Classroom nicht alle Schüler ihrer Gruppe gleichzeitig.
+
+* **Vorher sammeln:** Zum Schuljahresanfang bei der Stundenplanung nachfragen, welche Gruppen es gibt und wer sie unterrichtet.
+* **Eindeutig benennen**, z. B. „Religion ev. 7abc“ statt „Reli“.
+* **Bei Wechseln anpassen:** Wechselt ein Schüler die Gruppe, muss er auch hier umgetragen werden.
 
 ### Selbst eine Klasse anlegen
 
