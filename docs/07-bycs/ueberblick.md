@@ -14,12 +14,12 @@ Die ByCS ist die zentrale Plattform des Freistaats für alle Schulen. Alle Nutze
 
 | Dienst | Wofür? |
 | :--- | :--- |
-| **Lernplattform** (früher „mebis Lernplattform“) | Kurse, Aufgaben, Materialien |
+| **[Lernplattform](./lernplattform.md)** (früher „mebis Lernplattform“) | Kurse, Aufgaben, Materialien |
 | **Board** | Digitale Tafel |
-| **Drive** (mit integriertem Office) | Dateiablage und gemeinsames Bearbeiten |
+| **[Drive](./drive.md)** (mit integriertem Office) | Dateiablage und gemeinsames Bearbeiten |
 | **Messenger** | Dienstliche Kommunikation, Ende-zu-Ende-verschlüsselt |
-| **Videokonferenz (ViKo)** | Unterricht, Konferenzen, Elterngespräche |
-| **Dienst-E-Mail** | Dienstliches Postfach für Lehrkräfte |
+| **[Videokonferenz (ViKo)](./viko.md)** | Unterricht, Konferenzen, Elterngespräche |
+| **[Dienst-E-Mail](./dienst-e-mail.md)** | Dienstliches Postfach für Lehrkräfte |
 | **Mediathek, teachSHARE, Tube** | Medien und Unterrichtsmaterial |
 | **Kurzlinks** | QR-Codes und kurze URLs |
 

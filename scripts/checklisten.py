@@ -76,6 +76,46 @@ LISTEN = {
         "fuss": None,
         "datum_spalten": True,
     },
+    "jahresplan-checkliste": {
+        "titel": "Jahresplan Systembetreuung",
+        "hinweis": "Vorschlag von systembetreuung-bayern.de, keine amtliche Vorgabe. Die Liste zeigt den Optimalfall: "
+                   "Je nach Schule und Umfang des Amtes kann es deutlich weniger sein. Nicht Zutreffendes streichen.",
+        "kopf": ["Schule", "Schuljahr"],
+        "gruppen": [
+            ("Letzte Ferienwoche und Schuljahresanfang", [
+                "ByCS: neue Konten importiert, Zugangsdaten verteilt",
+                "Neue Lehrkräfte: Dienststellenwechsel, Dienst-E-Mail, Dienstgerät",
+                "Tablets: Klassen und gemischte Gruppen im MDM angepasst",
+                "Klassenzimmer geprüft (Bild, Ton, WLAN)",
+                "Kollegium informiert, wie Störungen gemeldet werden",
+            ]),
+            ("Herbst", [
+                "Leihgeräte ausgegeben, Nutzungsbedingungen eingesammelt",
+                "Nutzungsordnung unterschrieben, Klassenregeln besprochen",
+                "Geräteliste aktualisiert",
+                "Eigene Fortbildung gebucht",
+            ]),
+            ("Winter und Frühjahr", [
+                "Zertifikate, Lizenzen und Garantien geprüft, Termine im Kalender",
+                "Zu- und Abgänge zum Halbjahr in ByCS und MDM nachgezogen",
+                "Bedarf gesammelt und beim Sachaufwandsträger angemeldet",
+                "Medienkonzept durchgesehen",
+                "Neue Tabletklassen vorbereitet (falls DSDZ)",
+            ]),
+            ("Vor und in den Sommerferien", [
+                "Leihgeräte eingesammelt, geprüft, zurückgesetzt",
+                "Abgänger: Geräte aus MDM und Apple School Manager entfernt",
+                "Lehrkräfte, die gehen: Dienstgerät zurück, Dienststellenwechsel",
+                "ByCS: Konten, Gruppen, Kurse und Freigaben aufgeräumt",
+                "Alte Geräte ausgesondert, Daten gelöscht (Löschprotokoll)",
+                "WLAN- und Admin-Passwörter geändert, Zugangsliste aktuell",
+            ]),
+        ],
+        "notizen": 1,
+        "notiz_titel": "Eigene Termine",
+        "fuss": None,
+        "datum_spalten": True,
+    },
     "eigene-programme-checkliste": {
         "titel": "Checkliste: Eigenes Programm betreiben",
         "hinweis": "Persönliche Empfehlung des Autors von systembetreuung-bayern.de, keine amtliche Vorgabe und nicht verpflichtend. "

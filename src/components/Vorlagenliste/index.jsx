@@ -6,6 +6,7 @@ import styles from './styles.module.css';
 // Ohne Datei steht die Vorlage direkt auf der verlinkten Seite.
 const EINTRAEGE = [
   {titel: 'Übergabe-Checkliste', text: 'Amt übernehmen: Zugänge, Unterlagen, offene Fragen', to: '/vorlagen/uebergabe', dateien: ['uebergabe-checkliste.docx', 'uebergabe-checkliste.pdf']},
+  {titel: 'Jahresplan', text: 'Was im Schuljahr wann ansteht', to: '/organisation/jahresplan', dateien: ['jahresplan-checkliste.docx', 'jahresplan-checkliste.pdf']},
   {titel: 'Zugangsliste', text: 'Administrator-Zugänge der Schule festhalten', to: '/vorlagen/zugangsliste'},
   {titel: 'Geräteinventar', text: 'Geräteliste mit Auswahllisten und Garantie-Ampel', to: '/vorlagen/geraeteinventar', dateien: ['geraeteliste.xlsx']},
   {titel: 'Störungsmeldung', text: 'Für das Kollegium und den Sachaufwandsträger', to: '/vorlagen/stoerungsmeldung'},

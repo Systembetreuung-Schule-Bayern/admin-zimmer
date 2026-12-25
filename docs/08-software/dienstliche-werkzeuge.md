@@ -27,7 +27,7 @@ Die **Schule** (also die Schulleitung) entscheidet im gesetzlichen Rahmen, welch
 
 ## Die wichtigsten Regeln
 
-* **E-Mail:** Keine automatische Weiterleitung an private Postfächer. Starke Anmeldung (z. B. Zwei-Faktor).
+* **E-Mail:** Keine automatische Weiterleitung an private Postfächer. Starke Anmeldung (z. B. Zwei-Faktor). → [Dienst-E-Mail der ByCS](../07-bycs/dienst-e-mail.md)
 * **Messenger:** Ende-zu-Ende-Verschlüsselung ist Pflicht. Gruppennamen ohne Schülernamen oder sensible Inhalte. App mit PIN schützen.
 * **Cloud:** Verwaltung und Pädagogik trennen. Freigabelinks befristen und mit Passwort schützen.
 * **Videokonferenz:** Neuer Raum pro Sitzung, Warteraum oder persönliche Links. Für Inhalte mit hohem Schutzbedarf nur die vom Freistaat bereitgestellten Werkzeuge.
@@ -38,7 +38,7 @@ Die **Schule** (also die Schulleitung) entscheidet im gesetzlichen Rahmen, welch
 
 Laut KM:
 * **ByCS-Messenger** und **ByCS Drive** (pädagogischer Bereich)
-* die **zentrale Videokonferenz** des Freistaats, auch für hohen Schutzbedarf
+* die **zentrale Videokonferenz** des Freistaats ([ViKo](../07-bycs/viko.md)), auch für hohen Schutzbedarf
 * **Microsoft 365** nur nach Härtung, siehe [Microsoft 365](./microsoft-365.md)
 
 Für **KI-Dienste** wie ChatGPT gelten eigene Regeln: [Regeln für ChatGPT und andere](../11-ki/externe-ki.md)

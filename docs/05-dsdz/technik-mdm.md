@@ -83,7 +83,7 @@ Das ist die häufigste Sorge von Eltern und sollte am Elternabend aktiv angespro
 * **Bildungskonto beim Hersteller** wird benötigt (z. B. Apple School Manager, Google Workspace for Education, Microsoft 365).
 * **Sicher administrieren:** Zwei-Faktor-Anmeldung für Admins, Rechte nur so weit wie nötig, Updates zeitnah.
 * **Maß halten:** Das KM rät, weitreichende Sperren kritisch zu hinterfragen. Einschränkungen sollen möglichst **zeitlich begrenzt** sein (z. B. nur im Unterricht).
-* **Beim Schulaustritt** das Gerät aus dem MDM entfernen.
+* **Beim Schulaustritt** das Gerät aus dem MDM entfernen und bei iPads auch im Apple School Manager freigeben. → [Ein iPad richtig abmelden](../06-technik/schulserver-mdm/mdm.md#abmelden)
 
 ---
 

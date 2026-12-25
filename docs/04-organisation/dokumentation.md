@@ -17,7 +17,7 @@ Eine gute Dokumentation ist das Wichtigste, was man der Nachfolge (und sich selb
 * **Geräteliste:** Inventar mit Raum, Gerätetyp, Seriennummer, Beschaffungsjahr, Garantieende.
 * **Lizenzen:** Welche Software ist für wie viele Geräte bis wann lizenziert? Wer verlängert?
 * **Kontakte:** Ansprechpartner beim Sachaufwandsträger, externe IT-Firma, Hotline-Nummern, Vertragsnummern.
-* **Wiederkehrende Aufgaben:** z. B. Schuljahreswechsel in der ByCS, Konten löschen, Geräte zurücksetzen, Lizenzverlängerungen.
+* **Wiederkehrende Aufgaben:** z. B. Schuljahreswechsel in der ByCS, Konten löschen, Geräte zurücksetzen, Lizenzverlängerungen. Ein Gerüst dafür bietet der [Jahresplan](./jahresplan.md).
 
 :::tip Praxis-Tipp
 Die Dokumentation gehört an einen Ort, auf den auch die Schulleitung im Notfall zugreifen kann. Eine Liste, die nur auf einem privaten Laptop liegt, hilft bei Krankheit niemandem.
