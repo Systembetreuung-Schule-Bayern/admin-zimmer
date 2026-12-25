@@ -13,6 +13,10 @@ Die **[Übergabe-Checkliste](./uebergabe-checkliste.md)** fasst alles Wichtige z
 
 Wer das Amt neu übernimmt, fühlt sich anfangs oft überfordert. Das ist normal. Diese Seite zeigt, was zuerst wichtig ist und was warten kann.
 
+:::note Erfahrungen und Empfehlungen des Autors
+Diese Seite beruht auf der Praxis des Autors als Systembetreuer. Sie enthält Empfehlungen, keine amtlichen Vorgaben. Wo eine Vorschrift dahintersteht, ist sie genannt.
+:::
+
 ---
 
 ## Das Wichtigste in den ersten Tagen
@@ -53,16 +57,16 @@ Das Amt wird in der Regel von der Schulleitung übertragen, sie ist also über d
 * Was ist der Schulleitung in Bezug auf die IT wichtig? Will sie damit weniger zu tun haben? Soll einfach alles stabil laufen, wie es ist? Möchte sie ggf. Erneuerungen und Schulentwicklung in diesem Bereich vorantreiben?
 * Wie sind die Kontaktdaten der zuständigen Personen beim Sachaufwandsträger? Gibt es zusätzlich Firmen, die regelmäßig für die IT der  Schule aktiv sind?
 * Gibt es Punkte, die die Schulleitung an der Systembetreuung ändern möchte?
-* Wie viele Anrechnungsstunden können gewährt werden (Hintergrund: [Anrechnungsstunden](../02-rolle-recht/anrechnungsstunden.md))? Üblich ist zunächst eine Anrechnungsstunde pro Woche. Bei aktuell vielen IT-Problemen sind auch zwei Stunden verhandelbar, bei hohem Aufwand sind drei Stunden ebenfalls begründbar. Der tatsächliche Aufwand sollte im Gespräch klar benannt werden.
+* Wie viele Anrechnungsstunden können gewährt werden (Hintergrund: [Anrechnungsstunden](../02-rolle-recht/anrechnungsstunden.md))? *Erfahrungswert des Autors:* Üblich ist zunächst eine Anrechnungsstunde pro Woche. Bei aktuell vielen IT-Problemen sind auch zwei Stunden verhandelbar, bei hohem Aufwand sind drei Stunden ebenfalls begründbar. Der tatsächliche Aufwand sollte im Gespräch klar benannt werden.
 
 ### Schritt 4: Aufgaben und Dienstordnung
-Dieser Punkt ist auf der [Seite zu den Aufgaben](../02-rolle-recht/aufgaben-dienstordnung.md) ausführlicher beschrieben. Die Kenntnis der Vorschriften und Aufgaben ist Grundlage für alles Weitere.
+Dieser Punkt ist auf der [Seite zu den Aufgaben](../02-rolle-recht/aufgaben-dienstordnung.md) ausführlicher beschrieben. Die Kenntnis der Vorschriften und Aufgaben ist Grundlage für alles Weitere. Maßgeblich ist die [Bekanntmachung „System- und Anwenderbetreuung an Schulen“](https://www.gesetze-bayern.de/Content/Document/BayVV_2230_1_1_1_2_4_K_15127/true).
 
 ### Schritt 5: Ticketsystem einführen
 Ein Ticketsystem vereinfacht die Arbeit kurz-, mittel- und langfristig erheblich. Auch hierfür gibt es eine [extra Seite](../04-organisation/ticketsystem.md).
 
 ### Schritt 6: Fortbildung buchen
-Die Anmeldung zur Basisqualifizierung [SCHULNETZ](../09-fortbildung/schulnetz.md) sollte früh erfolgen. Wer zusätzlich ByCS-Admin wird, absolviert außerdem den Selbstlernkurs für ByCS-Admins (siehe [ByCS](../07-bycs/ueberblick.md)).
+Die Anmeldung zur Basisqualifizierung [SCHULNETZ](../09-fortbildung/schulnetz.md) sollte früh erfolgen. Die Bekanntmachung erwartet die Teilnahme je nach Bedarf (Nr. 3.2). Wer zusätzlich ByCS-Admin wird, absolviert außerdem den Selbstlernkurs für ByCS-Admins (siehe [ByCS](../07-bycs/ueberblick.md)).
 
 ---
 

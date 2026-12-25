@@ -17,9 +17,11 @@ Vier technische Voraussetzungen muss die Schule für die 1:1-Klassen bestätigen
 * **Ein Access Point pro Klassenzimmer**, per Kabel angebunden und über PoE versorgt, aktueller Standard (z. B. Wi-Fi 6E).
 * **Zentrale Verwaltung** der Access Points über einen WLAN-Controller.
 * **Verschlüsselung** mit WPA2 oder WPA3. Zugangsdaten per QR-Code-Aushang oder automatisch über das MDM verteilen.
-* **Ein gemeinsames pädagogisches Netz:** Schülergeräte, Lehrergeräte, Tafeln und Drucker im Unterricht am besten in **einem** Netz, ohne Trennung nach Schülern und Lehrkräften. Nur so finden die iPads die Tafeln und Apple TVs für die Bildübertragung zuverlässig, und die Daten laufen direkt statt über die Firewall. Das **Verwaltungsnetz** bleibt davon unberührt und ist ohnehin getrennt. Ausführlich unter [WLAN](../06-technik/wlan.md).
+Quelle: [ALP: Technischer Leitfaden 1:1-Ausstattung (PDF)](https://fibs.alp.dillingen.de/fileadmin/themenseiten/schulnetz/Material_MDM/Implementierungsleitfaden_1zu1_Setting.pdf), Richtwert für das Internet aus der [KMBek „Digitale Schule der Zukunft“](https://www.gesetze-bayern.de/Content/Document/BayVV_2230_1_3_K_14543/true) (Nr. 3).
 
-:::tip Vorher testen
+* **Empfehlung des Autors, ein gemeinsames pädagogisches Netz:** Schülergeräte, Lehrergeräte, Tafeln und Drucker im Unterricht am besten in **einem** Netz, ohne Trennung nach Schülern und Lehrkräften. Nur so finden die iPads die Tafeln und Apple TVs für die Bildübertragung zuverlässig, und die Daten laufen direkt statt über die Firewall. Das **Verwaltungsnetz** bleibt davon unberührt und ist ohnehin getrennt. Ausführlich unter [WLAN](../06-technik/wlan.md).
+
+:::tip Tipp des Autors: vorher testen
 30 Geräte in einem Raum sind etwas anderes als 3 Lehrergeräte. Das WLAN sollte geprüft werden, **bevor** die Geräte kommen. Mehr dazu unter [WLAN](../06-technik/wlan.md).
 :::
 
@@ -37,6 +39,8 @@ Ergänzend sind möglich:
 
 Notebooks brauchen oft mehr als 65 Watt, Tablets deutlich weniger.
 
+Quelle: [ALP: Hinweise zu Auflademöglichkeiten (PDF)](https://fibs.alp.dillingen.de/fileadmin/themenseiten/schulnetz/Material_MDM/Hinweise_Auflademoeglichkeiten_V3.pdf)
+
 ---
 
 ## Bildübertragung
@@ -53,14 +57,16 @@ Jedes Betriebssystem nutzt einen eigenen Standard:
 
 Umgesetzt wird das über das **Display selbst**, ein **Zusatzgerät** am Display (z. B. Apple TV oder spezielle Präsentationssysteme) oder eine **Software** auf dem Klassen-PC (oft zu langsam). Bei einheitlichen Geräten reicht ein Standard. Bei verschiedenen Betriebssystemen müssen alle drei abgedeckt werden.
 
-:::tip Erfahrung aus der Praxis
+Quelle: [ALP: Konzepte zur drahtlosen Bildübertragung (PDF)](https://fibs.alp.dillingen.de/fileadmin/themenseiten/schulnetz/Material_MDM/Uebersicht_drahtlose_Bilduebertragung.pdf)
+
+:::tip Erfahrung des Autors
 * **Vorher testen:** Bevor die Klassen starten, in jedem Raum ausprobieren, wie gut die drahtlose Übertragung klappt, am besten mit mehreren Geräten gleichzeitig.
 * **Eindeutig benennen:** Tafeln bzw. Empfänger nach der **Raumnummer** benennen (z. B. „Raum 112“). Sonst landet das Bild schnell im Nachbarraum.
 :::
 
 ---
 
-**Quellen:**
+**Alle Quellen:**
 * [KMBek „Digitale Schule der Zukunft“](https://www.gesetze-bayern.de/Content/Document/BayVV_2230_1_3_K_14543/true), Nr. 3
 * [ALP Schulnetz: Technischer Leitfaden 1:1-Ausstattung (PDF)](https://fibs.alp.dillingen.de/fileadmin/themenseiten/schulnetz/Material_MDM/Implementierungsleitfaden_1zu1_Setting.pdf)
 * [ALP Schulnetz: Hinweise zu Auflademöglichkeiten (PDF)](https://fibs.alp.dillingen.de/fileadmin/themenseiten/schulnetz/Material_MDM/Hinweise_Auflademoeglichkeiten_V3.pdf)

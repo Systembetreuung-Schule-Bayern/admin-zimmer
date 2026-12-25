@@ -6,6 +6,8 @@ description: "Vorlage für eine Liste der Administrator-Zugänge an der Schule."
 
 # Vorlage: Zugangsliste
 
+Vorschlag des Autors, keine amtliche Vorgabe.
+
 Die Liste gehört ausgedruckt in einen verschlossenen Umschlag im Schultresor oder in einen Passwortmanager mit Notfallzugang. **Nicht** als offene Datei auf einem Netzlaufwerk speichern.
 
 | System | Adresse / Ort | Benutzername | Passwort | Zuständig | Stand |

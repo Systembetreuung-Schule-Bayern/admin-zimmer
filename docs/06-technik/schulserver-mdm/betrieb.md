@@ -17,7 +17,7 @@ Das gilt für jeden lokalen Server, ob ASV-Server oder Schulplattform:
   * automatisch und **regelmäßig testen**, ob sich die Daten auch wiederherstellen lassen
   * mindestens **eine Kopie offline** oder unveränderbar, z. B. eine abgezogene externe Festplatte im Tresor
   * Cloud-Backups können lokale Sicherungen ergänzen oder ersetzen (dann mit AVV)
-* **Serverraum** abschließen, Zugang dokumentieren (siehe [Netzwerk und Serverraum](../netzwerk.md)).
+* **Serverraum:** Zugang so weit wie möglich beschränken (KM: Berechtigungsmanagement). Abschließen und den Zugang dokumentieren ist die Empfehlung des Autors dazu (siehe [Netzwerk und Serverraum](../netzwerk.md)).
 
 ---
 

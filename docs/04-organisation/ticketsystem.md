@@ -8,6 +8,10 @@ description: "Ein Ticketsystem für die Systembetreuung einführen: Möglichkeit
 
 Diese Seite enthält Hinweise und Ideen, um die Arbeit der Systembetreuung zu erleichtern und zu dokumentieren.
 
+:::note Erfahrungen und Empfehlungen des Autors
+Diese Seite beruht auf der Praxis des Autors als Systembetreuer. Sie enthält Empfehlungen, keine amtlichen Vorgaben.
+:::
+
 **Grundsätzliches**
 Es ist absolut empfehlenswert, im Kollegium ein Ticketsystem für alle anfallenden Aufgaben, Probleme und Anfragen an die Systembetreuung zu implementieren und etablieren. Die wenigsten schaffen es auf Dauer, jegliche Probleme und Wünsche per Zuruf in der Pause oder auf dem Gang, per Post-It im Fach und per E-Mail unter einen Hut zu kriegen und dabei nichts zu vergessen.
 

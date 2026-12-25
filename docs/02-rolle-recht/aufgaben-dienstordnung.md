@@ -28,15 +28,21 @@ Die Bekanntmachung ist kurz und sollte in jedem Fall vollständig gelesen werden
 | 2.3 | Technisch-unterstützend (First-Level-Support) | Benutzersupport, Anleitungen, Fehlermeldungen weitergeben, kleine Störungen beheben | Systembetreuung, „in vertretbarem Rahmen“ |
 | 2.4 | Technische IT-Administration | Server, Netzwerk, Installation, Wartung | **Sachaufwandsträger** |
 
+Quelle: [Bekanntmachung](https://www.gesetze-bayern.de/Content/Document/BayVV_2230_1_1_1_2_4_K_15127/true), Nr. 1 und 2.1 bis 2.4. Die Beispiele sind verkürzt wiedergegeben. „Server, Netzwerk, Installation, Wartung“ sind Beispiele des Autors, die Bekanntmachung zählt sie nicht einzeln auf.
+
 :::warning Wichtig
-Nach Nr. 2.4 sollen Lehrkräfte **keine technischen Aufgaben übernehmen, die über den First-Level-Support hinausgehen**. Dieser Satz ist zentral, wenn es um die Abgrenzung zum Sachaufwandsträger geht.
+Nach Nr. 2.4 Satz 5 sollen Lehrkräfte **keine technischen Aufgaben übernehmen, die über den First-Level-Support hinausgehen**. Dieser Satz ist zentral, wenn es um die Abgrenzung zum Sachaufwandsträger geht.
 :::
 
 ---
 
 ## Und in der Praxis?
 
-Der pädagogische Systembetreuer ist die Gelenkstelle zwischen Schulleitung, Lehrkräften, Schülern und dem Sachaufwandsträger. Im Fokus stehen laut Bekanntmachung Organisation und Pädagogik, nicht die technische Wartung.
+:::note Erfahrung des Autors
+Dieser Abschnitt beschreibt den Alltag aus Sicht des Autors. Er steht so in keiner Vorschrift.
+:::
+
+Der pädagogische Systembetreuer ist die Gelenkstelle zwischen Schulleitung, Lehrkräften, Schülern und dem Sachaufwandsträger. Im Fokus stehen laut Bekanntmachung Organisation und Pädagogik, nicht die technische Wartung (Nr. 2 Satz 2).
 *Eigentlich zumindest.*
 In der Realität kann das oft anders sein. Erfahrungsgemäß liegt ein Großteil der Aufgaben sogar eher im technischen Bereich. 
 Der größte Teil der zu erledigenden Aufgaben wird sich in der Regel auf diese Tätigkeiten beschränken:

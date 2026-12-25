@@ -13,6 +13,8 @@ Die Tabelle hat fertige Auswahllisten (Gerätetyp, Status, Finanzierung), färbt
 
 Das Inventar ist die Grundlage für jede Beschaffung, jeden Garantiefall und jedes Gespräch mit dem Sachaufwandsträger. Viele Sachaufwandsträger führen ein eigenes Inventar. Vorher nachfragen vermeidet doppelte Arbeit.
 
+Vorlage und Tipps sind ein Vorschlag des Autors. Eine Vorschrift, wie die Schule ihr Inventar führt, gibt es nicht.
+
 ---
 
 ## Spalten
@@ -27,7 +29,7 @@ Das Inventar ist die Grundlage für jede Beschaffung, jeden Garantiefall und jed
 
 ---
 
-## Tipps
+## Tipps des Autors
 
 * Das Inventar als Tabelle führen (z. B. in ByCS Drive), nicht als Papierliste.
 * Wenn möglich: Daten aus dem **MDM exportieren** statt abtippen. Seriennummern stimmen dann sicher.

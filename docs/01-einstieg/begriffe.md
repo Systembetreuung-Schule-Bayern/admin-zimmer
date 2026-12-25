@@ -9,6 +9,8 @@ description: "ASV, ByCS, MDM, Sachaufwandsträger, Votum und mehr: die wichtigst
 
 In der Systembetreuung fallen viele Abkürzungen und Fachwörter. Diese Liste erklärt die wichtigsten in einfachen Worten, jeweils mit Link zur ausführlichen Seite. Über das Inhaltsverzeichnis (rechts bzw. oben) lässt sich direkt zu einem Begriff springen.
 
+Die Erklärungen hat der Autor in eigenen Worten verfasst. Die Quellen stehen jeweils auf der verlinkten Seite.
+
 ---
 
 ## Access Point

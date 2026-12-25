@@ -26,11 +26,15 @@ Für ByCS-Admins wird die ASV-Rolle **„Betreuer ByCS“** empfohlen. Damit las
 * Schülerkonten, die im Import fehlen, landen zunächst im **Papierkorb** und bleiben dort **30 Tage**.
 * Klassen aus dem Import lassen sich in der ByCS **nicht von Hand ändern**. Erst in der ASV korrigieren, dann neu importieren.
 
+Quelle: [ByCS: FAQ zur Administration](https://www.bycs.de/hilfe-und-tutorials/administration/faq-zur-administration/index.html) (Importwege), [Kontaktbrief des ISB, Juli 2026 (PDF)](https://www.bycs.de/medien/administration/kontaktbrief_bycs_it-service-management_juli_2026.pdf) (Neuerungen ab 2026/27 und ASV 26.2).
+
 ### Wenn beim Import etwas schiefgeht
 
 * **Doppelte Konten:** Das von Hand angelegte Konto ist nicht mit dem ASV-Eintrag verknüpft. Das neue, ungenutzte Konto löschen, auch aus dem Papierkorb, bis zum nächsten Tag warten und neu importieren. Dann bietet die ByCS an, beide zu verknüpfen.
 * **Lehrkraft in der falschen Klasse:** Zuordnung in der ASV prüfen und neu importieren.
 * **Zugangsdaten verteilen:** Neue Passwörter lassen sich für höchstens **100 Personen auf einmal** erzeugen, z. B. als Accountbriefe oder Kärtchen.
+
+Quelle: [ByCS: FAQ zur Administration](https://www.bycs.de/hilfe-und-tutorials/administration/faq-zur-administration/index.html), [Passwörter und Accountbriefe erstellen](https://www.bycs.de/hilfe-und-tutorials/administration/neue-passwoerter-und-accountbriefe-fuer-neue-nutzende-erstellen/index.html)
 
 Kommt jemand nicht ins Konto: [Probleme lösen](./probleme-loesen.md)
 
@@ -42,11 +46,13 @@ Kommt jemand nicht ins Konto: [Probleme lösen](./probleme-loesen.md)
 * **Schulleitung / stellvertretende Schulleitung:** brauchen E-Mail-Adresse und Amtsbezeichnung im Konto.
 * **Redakteure:** pflegen Inhalte, z. B. auf dem Dashboard.
 
+Quelle: [ByCS: Checkliste zum Schuljahresanfang (PDF)](https://www.bycs.de/medien/administration/checkliste-bycs-admin-schuljahresanfang.pdf) (Punkt „Rollen anpassen“). Die Erläuterungen sind verkürzt.
+
 ---
 
 ## Checkliste Schuljahresanfang
 
-Kurzfassung der offiziellen Checkliste. Die Originalliste stammt von 2023, Begriffe in der Administration können sich seitdem geändert haben.
+Kurzfassung der offiziellen [Checkliste der ByCS zum Schuljahresanfang (PDF)](https://www.bycs.de/medien/administration/checkliste-bycs-admin-schuljahresanfang.pdf). Die Originalliste stammt von 2023, Begriffe in der Administration können sich seitdem geändert haben.
 
 - [ ] Neue Lehrkräfte zum **Dienststellenwechsel** auffordern und die Anträge bearbeiten
 - [ ] In der ASV Klassenzuteilung abschließen (Wiederholer und Nachprüfungen beachten), Export erstellen
@@ -63,7 +69,7 @@ Kurzfassung der offiziellen Checkliste. Die Originalliste stammt von 2023, Begri
 
 ---
 
-**Quellen:**
+**Alle Quellen:**
 * [ByCS: FAQ zur Administration](https://www.bycs.de/hilfe-und-tutorials/administration/faq-zur-administration/index.html)
 * [ByCS: Passwörter und Accountbriefe erstellen](https://www.bycs.de/hilfe-und-tutorials/administration/neue-passwoerter-und-accountbriefe-fuer-neue-nutzende-erstellen/index.html)
 * [ByCS: Checkliste ByCS-Admin zum Schuljahresanfang, Stand 09/2023 (PDF)](https://www.bycs.de/medien/administration/checkliste-bycs-admin-schuljahresanfang.pdf)

@@ -9,11 +9,13 @@ description: "Welche digitalen Werkzeuge Lehrkräfte in Bayern dienstlich nutzen
 
 Die häufigste Frage im Kollegium: „Darf ich das benutzen?“ Das Kultusministerium hat dazu Mindestanforderungen für **Groupware (E-Mail, Kalender), Messenger, Cloud-Speicher und Videokonferenz** veröffentlicht.
 
+Alle Angaben auf dieser Seite stammen von dort: [KM: Dienstliche Verwendung digitaler Werkzeuge](https://www.km.bayern.de/gestalten/digitalisierung/datensicherheit/dienstliche-verwendung-digitaler-werkzeuge) (Stand der Seite: 25.09.2026).
+
 ---
 
 ## Wer entscheidet?
 
-Die **Schule** (also die Schulleitung) entscheidet im gesetzlichen Rahmen, welche Daten mit welchem Werkzeug verarbeitet werden. Dazu gehört, die Muster-Verarbeitungsbeschreibungen des KM zu ergänzen und ins Verarbeitungsverzeichnis aufzunehmen. Die Systembetreuung berät dabei, die Entscheidung trifft die Schulleitung.
+Die **Schule** (also die Schulleitung) entscheidet im gesetzlichen Rahmen, welche Daten mit welchem Werkzeug verarbeitet werden. Dazu gehört, die Muster-Verarbeitungsbeschreibungen des KM zu ergänzen und ins Verarbeitungsverzeichnis aufzunehmen. Die Systembetreuung berät dabei ([Bekanntmachung zur Systembetreuung](https://www.gesetze-bayern.de/Content/Document/BayVV_2230_1_1_1_2_4_K_15127/true), Nr. 2.1), die Entscheidung trifft die Schulleitung.
 
 ---
 

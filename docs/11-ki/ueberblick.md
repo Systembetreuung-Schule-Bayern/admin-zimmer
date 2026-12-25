@@ -18,6 +18,8 @@ Der Freistaat stellt allen Schulen seit Dezember 2025 eigene, geprüfte KI-Angeb
 3. **Keine personenbezogenen Daten in frei verfügbare KI-Dienste.** Keine Namen, Noten, Fotos, Stimmen oder Schülertexte mit Namen.
 4. **Der Mensch entscheidet.** KI-Ergebnisse werden geprüft, Noten vergibt immer die Lehrkraft.
 
+Quelle: [Handlungsleitfaden des KM](https://www.km.bayern.de/gestalten/digitalisierung/kuenstliche-intelligenz), Kap. 2 und 3.2. Die Auswahl und Kurzfassung der vier Regeln stammt vom Autor.
+
 ---
 
 ## Was gibt es?
@@ -29,11 +31,15 @@ Der Freistaat stellt allen Schulen seit Dezember 2025 eigene, geprüfte KI-Angeb
 | **ByLKI** | Fortbildung und Ausprobieren | nur Lehrkräfte | nichts, Zugang nach einem Selbstlernkurs |
 | **Andere Anbieter** (z. B. ChatGPT, Claude, Gemini, schulische KI-Portale) | je nach Produkt | je nach Freigabe und Nutzungsbedingungen | prüfen, ggf. Vertrag schließen, freigeben |
 
+Quelle: [klickpunkt.schule: KI-Angebote für Schulen in Bayern](https://klickpunktschule.bycs.de/themenwelt-ki/ki-angebote-fuer-schulen-in-bayern), [Handlungsleitfaden des KM](https://www.km.bayern.de/gestalten/digitalisierung/kuenstliche-intelligenz) (Kap. 2)
+
 Ausführlich: [KI in der ByCS](./bycs-ki.md) · [AIS.chat und ByLKI](./ais-chat-bylki.md) · [Regeln für ChatGPT und andere](./externe-ki.md)
 
 ---
 
 ## Wobei kann KI helfen?
+
+Beispiele, vom Autor zusammengestellt.
 
 | Bereich | Beispiele |
 | :--- | :--- |
@@ -46,14 +52,14 @@ Ausführlich: [KI in der ByCS](./bycs-ki.md) · [AIS.chat und ByLKI](./ais-chat-
 
 ## Was kommt auf die Systembetreuung zu?
 
-Die Entscheidung über KI trifft die **Schulleitung**. Die Systembetreuung berät und richtet ein:
+Die Entscheidung über KI trifft die **Schulleitung** ([Handlungsleitfaden des KM](https://www.km.bayern.de/gestalten/digitalisierung/kuenstliche-intelligenz), Kap. 3.2). Wie sich die Arbeit an der Schule verteilt, ist eine Einordnung des Autors. Die Systembetreuung berät und richtet ein:
 
 * **Einschalten und einstellen:** KI in der ByCS aktivieren (sofern man ByCS-Admin ist) und die Zahl der Anfragen festlegen.
 * **Beraten:** Welches Angebot passt? Muss ein Dienst geprüft werden? Dazu gehört auch der örtliche [Datenschutzbeauftragte](../02-rolle-recht/datenschutz.md).
 * **Kollegium informieren:** Was ist freigegeben, was nicht? Eine kurze Liste im Lehrerzimmer oder in der ByCS erspart viele Einzelfragen.
 * **Nicht Aufgabe der Systembetreuung:** Verträge unterschreiben, Dienste freigeben oder über den Einsatz im Unterricht entscheiden.
 
-:::tip Ein guter Anfang
+:::tip Tipp des Autors: ein guter Anfang
 Selbstlernkurs der ALP absolvieren, die ByCS-KI mit zwei oder drei interessierten Kollegen testen, danach im Kollegium vorstellen. Auch der Leitfaden empfiehlt eine Pilotphase mit einem kleinen Kreis.
 :::
 
@@ -67,7 +73,7 @@ Für Schüler gibt es den [KI-Kompass](https://klickpunktschule.bycs.de/digitalk
 
 ---
 
-**Quellen:**
+**Alle Quellen:**
 * [KM: Künstliche Intelligenz in Schule und Unterricht](https://www.km.bayern.de/gestalten/digitalisierung/kuenstliche-intelligenz) (Stand 20.05.2026), dort der Handlungsleitfaden, Version 19.05.2026, Kap. 1, 2, 3.2 und 3.3
 * [klickpunkt.schule: KI-Angebote für Schulen in Bayern](https://klickpunktschule.bycs.de/themenwelt-ki/ki-angebote-fuer-schulen-in-bayern) (Stand 22.09.2026)
 * [VOTUM 2026 (PDF)](https://klickpunktschule.bycs.de/cdn/assets/dsc/posts/c689622e-9b9e-48f4-8704-c5b6c770cfd2/votum-2026.pdf), Kap. 6.6, S. 56–58

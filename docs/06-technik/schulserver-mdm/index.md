@@ -30,6 +30,8 @@ Ein Server ist ein Rechner (oder ein Dienst im Internet), der für andere Gerät
 | **Eigener Server nötig?** | Nicht immer. An kleinen Schulen reicht ein Verwaltungs-PC ([mehr dazu](./asv-verwaltungsnetz.md)). | Nein. Freiwillig, Entscheidung von Schule und Sachaufwandsträger. |
 | **Daten** | Besonders schutzbedürftige personenbezogene Daten | Unterrichtsdaten, Konten, Dateien von Lehrkräften und Schülern |
 
+Die Gegenüberstellung ist eine Einordnung des Autors nach dem Votum 2026 (Kap. 1.3 b/c, 1.4 und 4.5) und der KMBek IT-Nutzung (Nr. 2.6, Netztrennung).
+
 ---
 
 ## Die Seiten in diesem Bereich
@@ -42,6 +44,6 @@ Ein Server ist ein Rechner (oder ein Dienst im Internet), der für andere Gerät
 
 ---
 
-**Quellen:**
+**Alle Quellen:**
 * [VOTUM 2026 (PDF)](https://klickpunktschule.bycs.de/cdn/assets/dsc/posts/c689622e-9b9e-48f4-8704-c5b6c770cfd2/votum-2026.pdf), Kap. 1.3 b/c (S. 8–9), 1.4 (S. 11–13), 4.5 (S. 39)
 * [KMBek „Hinweise zur Nutzung der IT-Infrastruktur und des Internetzugangs an Schulen“](https://www.gesetze-bayern.de/Content/Document/BayVV_2010_K_13179/true), Nr. 2.6

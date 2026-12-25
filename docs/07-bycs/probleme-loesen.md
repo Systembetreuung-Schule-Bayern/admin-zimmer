@@ -15,6 +15,8 @@ Die häufigsten Probleme mit der BayernCloud Schule und was dagegen hilft. Viele
 
 ## Erst prüfen: Liegt es an der ByCS oder an uns? {#stoerung}
 
+Diese drei Schritte sind Tipps des Autors.
+
 1. **Anderes Gerät oder anderen Browser** testen.
 2. **Anderes Netz** testen, z. B. mit dem Handy ohne Schul-WLAN. Geht es dort, liegt das Problem im Schulnetz.
 3. **Im Kollegium fragen.** Sind alle betroffen, ist eine Störung wahrscheinlich. Dann hilft meist nur warten oder der Support.
@@ -50,6 +52,8 @@ Das alte Passwort gilt danach sofort nicht mehr.
 
 Es gilt **15 Minuten** und ist für alle Ausgewählten gleich. Das bisherige Passwort bleibt gültig, bis der Schüler ein neues setzt. Wer sein altes Passwort doch noch weiß, verliert also nichts.
 
+Quelle: [ByCS: Passwort zurücksetzen](https://www.bycs.de/hilfe-und-tutorials/administration/passwort-zuruecksetzen/index.html), [Passwort für eine ganze Klasse](https://www.bycs.de/hilfe-und-tutorials/administration/passwort-fuer-eine-ganze-klasse-oder-mehrere-lernende-vergeben/index.html), [Plakat Passwortprobleme (PDF)](https://www.bycs.de/medien/administration/bycs-plakat-passwortprobleme-beheben.pdf)
+
 ---
 
 ## Messenger: 4-Wort-Schlüssel vergessen {#messenger}
@@ -59,14 +63,16 @@ Der **4-Wort-Schlüssel** schützt die Nachrichten. Er wird nur **einmal** angez
 * **Noch auf einem anderen Gerät angemeldet?** Dort **nicht abmelden**. Das neue Gerät lässt sich über das alte bestätigen (QR-Code oder Vergleich von Symbolen). Alle Nachrichten bleiben lesbar.
 * **Nirgends mehr angemeldet?** Beim Anmelden „Setze hier deinen 4-Wort-Schlüssel zurück“ wählen und den Anweisungen folgen. Den neuen Schlüssel gleich speichern. **Alte Nachrichten sind danach in der Regel nicht mehr lesbar.**
 
-[Anleitung mit Bildern (bycs.de)](https://www.bycs.de/hilfe-und-tutorials/messenger/4-wort-schluessel-im-anmeldeprozess-zuruecksetzen/index.html)
+Quelle: [ByCS: 4-Wort-Schlüssel zurücksetzen, mit Bildern](https://www.bycs.de/hilfe-und-tutorials/messenger/4-wort-schluessel-im-anmeldeprozess-zuruecksetzen/index.html)
 
 ### Weitere Fragen zum Messenger
 
 * **Nachrichten bleiben verschlüsselt:** Das kann passieren, wenn Nachrichten ankommen, während man nirgends angemeldet ist. Deshalb möglichst auf einem Gerät angemeldet bleiben.
 * **Eine Person fehlt im Kontaktbuch:** Links das Symbol der eigenen Schule (Space) anklicken und dort noch einmal suchen. Personen anderer Schulen findet man nur über die vollständige Messenger-Adresse.
 
-:::tip Erfahrungstipp
+Quelle: [ByCS: FAQ zum Messenger](https://www.bycs.de/hilfe-und-tutorials/messenger/faq-zum-messenger/index.html)
+
+:::tip Tipp des Autors
 Beim Einführen des Messengers gleich dazusagen, **wo** der Schlüssel aufbewahrt wird, z. B. im Passwortmanager oder zu Hause auf Papier. Das erspart später die meisten Anfragen.
 :::
 
@@ -91,6 +97,8 @@ Weitere Meldungen:
 * **Schloss-Symbol an einer Datei:** Jemand bearbeitet sie gerade. Solange lässt sie sich nicht löschen oder verschieben.
 * **Jemand sieht fremde Dateien nach den Ferien:** Freigaben ohne Ablaufdatum gelten im neuen Schuljahr weiter. Freigabe aufheben und den ByCS-Admin informieren.
 
+Quelle: [ByCS: FAQ zu Drive](https://www.bycs.de/hilfe-und-tutorials/cloudspeicher/faq-zu-drive/index.html)
+
 ---
 
 ## Support anrufen {#support}
@@ -100,11 +108,13 @@ Weitere Meldungen:
 | **Alle Lehrkräfte** | 089 95 44 55 44, Mo bis Fr 6 bis 22 Uhr, Sa 10 bis 18 Uhr, oder support@bycs.de |
 | **Nur ByCS-Admins** | 089 660677071 |
 
-In die Meldung gehören: Was passiert genau, seit wann, welches Gerät, welcher Browser oder welche Programmversion, ein Screenshot (ohne Passwörter). Für Meldungen aus dem Kollegium gibt es die [Vorlage Störungsmeldung](../10-vorlagen/stoerungsmeldung.md).
+Quelle: [Kontaktbrief des ISB, Juli 2026 (PDF)](https://www.bycs.de/medien/administration/kontaktbrief_bycs_it-service-management_juli_2026.pdf)
+
+*Tipp des Autors:* In die Meldung gehören: Was passiert genau, seit wann, welches Gerät, welcher Browser oder welche Programmversion, ein Screenshot (ohne Passwörter). Für Meldungen aus dem Kollegium gibt es die [Vorlage Störungsmeldung](../10-vorlagen/stoerungsmeldung.md).
 
 ---
 
-**Quellen** (abgerufen im Dezember 2026):
+**Alle Quellen** (abgerufen im Dezember 2026):
 * [ByCS: Passwort zurücksetzen](https://www.bycs.de/hilfe-und-tutorials/administration/passwort-zuruecksetzen/index.html) · [Passwort für eine ganze Klasse](https://www.bycs.de/hilfe-und-tutorials/administration/passwort-fuer-eine-ganze-klasse-oder-mehrere-lernende-vergeben/index.html) · [Zugangsdaten erhalten](https://www.bycs.de/hilfe-und-tutorials/administration/zugangsdaten-fuer-die-bayerncloud-schule-erhalten/index.html)
 * [ByCS: Plakat Passwortprobleme (PDF)](https://www.bycs.de/medien/administration/bycs-plakat-passwortprobleme-beheben.pdf)
 * [ByCS: FAQ zum Messenger](https://www.bycs.de/hilfe-und-tutorials/messenger/faq-zum-messenger/index.html) · [FAQ zu Drive](https://www.bycs.de/hilfe-und-tutorials/cloudspeicher/faq-zu-drive/index.html)

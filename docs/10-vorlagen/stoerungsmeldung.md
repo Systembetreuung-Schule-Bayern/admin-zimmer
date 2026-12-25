@@ -6,7 +6,7 @@ description: "Vorlage für eine Störungsmeldung an die Systembetreuung und eine
 
 # Vorlage: Störungsmeldung
 
-Zwei Vorlagen: eine für das **Kollegium** (Meldung an die Systembetreuung) und eine für die **Systembetreuung** (Meldung an den Sachaufwandsträger bzw. IT-Dienstleister). Die Bekanntmachung verlangt von der Systembetreuung ausdrücklich „qualifizierte Fehlerberichte“ an die technische IT-Administration (Nr. 2.3).
+Zwei Vorlagen: eine für das **Kollegium** (Meldung an die Systembetreuung) und eine für die **Systembetreuung** (Meldung an den Sachaufwandsträger bzw. IT-Dienstleister). Die [Bekanntmachung zur Systembetreuung](https://www.gesetze-bayern.de/Content/Document/BayVV_2230_1_1_1_2_4_K_15127/true) nennt als Aufgabe ausdrücklich die qualifizierte Fehlermeldung an die technische IT-Administration (Nr. 2.3). Die beiden Vorlagen selbst sind ein Vorschlag des Autors.
 
 ---
 
@@ -39,6 +39,6 @@ Auswirkung:      [z. B. Raum ohne Präsentationstechnik, 3 Klassen betroffen]
 Anhang:          [Fotos, Screenshots]
 ```
 
-:::tip Erfahrungstipp
+:::tip Tipp des Autors
 „Beamer geht nicht“ führt zu Rückfragen. „Display Raum 104 zeigt kein Signal über HDMI, anderer Laptop getestet, Kabel getauscht, seit 12.01.“ führt zur Lösung.
 :::

@@ -21,6 +21,8 @@ Laut Leitfaden des Kultusministeriums muss die **Schulleitung** jedes KI-System 
 | **Dienst, der personenbezogene Daten verarbeiten soll** | zusätzlich: Verarbeitung ist für eine schulische Aufgabe erforderlich, Vertrag zur Auftragsverarbeitung (AVV), Kontrolle durch den Datenschutzbeauftragten |
 | **Nutzung durch Schüler** | zusätzlich: ausdrückliche Freigabe für Schüler, Schulung, Aufsicht, Information der Eltern. Altersgrenzen des Anbieters beachten |
 
+Quelle: [Handlungsleitfaden des KM](https://www.km.bayern.de/gestalten/digitalisierung/kuenstliche-intelligenz), Kap. 3.2 und 3.3
+
 ---
 
 ## Was darf eingegeben werden?
@@ -35,13 +37,17 @@ Personenbezogen ist mehr als nur der Name. Der Leitfaden nennt auch Alters- und 
 | erfundene Beispieldaten („Max Muster, Klasse 7x“) | Fotos, Tonaufnahmen, eingescannte Schülerarbeiten |
 | | Passwörter, Zugangsschlüssel, Netzwerkpläne der Schule |
 
-:::warning Name weglassen reicht oft nicht
+Die Regel stammt aus dem Leitfaden (Kap. 3.2). Die Beispiele in der Tabelle hat der Autor zusammengestellt.
+
+:::tip Hinweis des Autors: Name weglassen reicht oft nicht
 Auch „Schüler aus der 8b, wiederholt, Vater Bürgermeister“ ist erkennbar. Im Zweifel den Fall komplett verfremden oder ohne KI arbeiten.
 :::
 
 ---
 
 ## Einen neuen Dienst prüfen lassen
+
+Ablauf nach dem Leitfaden (Kap. 3.2), vom Autor in Schritte gefasst. Schritt 1, 4 und 6 sind Empfehlungen des Autors.
 
 <div className="az-schritte">
 
@@ -70,13 +76,15 @@ Auch „Schüler aus der 8b, wiederholt, Vater Bürgermeister“ ist erkennbar. 
 
 * **Korrektur und Benotung** durch KI gilt laut Leitfaden als **Hochrisiko-KI** mit sehr strengen Auflagen. In der Praxis heißt das: nicht machen. Über Noten entscheidet immer die Lehrkraft.
 * **Rückmeldungen zum Üben**, die nicht in Noten einfließen, sind dagegen möglich.
+Quelle: [Handlungsleitfaden des KM](https://www.km.bayern.de/gestalten/digitalisierung/kuenstliche-intelligenz), Kap. 3.3
+
 * **Täuschung mit KI** in Prüfungen (z. B. über Smartwatch oder smarte Brille): Dazu gibt es eine eigene [Seite des Kultusministeriums](https://www.km.bayern.de/ki/unterschleif) mit Handlungsempfehlungen.
 
 ---
 
 ## Urheberrecht
 
-Beim Hochladen fremder Texte gelten die normalen Regeln für Schulen (in der Regel höchstens **15 Prozent** eines Werks). Außerdem darf der Dienst die Inhalte nicht dauerhaft speichern, z. B. zum Training. Ganze Schulbuchkapitel in einen freien Chatbot zu laden, ist deshalb nicht erlaubt.
+Beim Hochladen fremder Texte gelten die normalen Regeln für Schulen (in der Regel höchstens **15 Prozent** eines Werks, § 60a UrhG). Außerdem darf der Dienst die Inhalte nicht dauerhaft speichern, z. B. zum Training. Ganze Schulbuchkapitel in einen freien Chatbot zu laden, ist deshalb nach Einschätzung des Autors nicht erlaubt. Quelle für die Bedingungen: Leitfaden, Kap. 3.2.
 
 ---
 
@@ -90,7 +98,11 @@ Beim Hochladen fremder Texte gelten die normalen Regeln für Schulen (in der Reg
 
 ---
 
-**Quellen:**
+Quelle der Tabelle: [EU-Kommission: Regeln für Künstliche Intelligenz (englisch)](https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai) und Leitfaden
+
+---
+
+**Alle Quellen:**
 * [KM: Handlungsleitfaden „KI in der pädagogischen Praxis“](https://www.km.bayern.de/gestalten/digitalisierung/kuenstliche-intelligenz) (Version 19.05.2026), Kap. 2, 3.2 und 3.3
 * [Bayerischer Landesbeauftragter für den Datenschutz: 35. Tätigkeitsbericht, Kap. 3 „Künstliche Intelligenz“](https://www.datenschutz-bayern.de/tbs/tb35/k3.html)
 * [EU-Kommission: Regeln für Künstliche Intelligenz (englisch)](https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai) (Fristen und Verbote, abgerufen im Dezember 2026)

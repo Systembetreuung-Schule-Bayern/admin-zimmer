@@ -92,7 +92,7 @@ function Kachel({aktiv, bereich, setAktiv, setBereich}) {
         <dl className={styles.fakten}>
           <dt>Votum 2026</dt>
           <dd>{k.votum}</dd>
-          <dt>Empfehlung</dt>
+          <dt>Empfehlung des Autors</dt>
           <dd>{k.empfehlung}</dd>
         </dl>
         <p className={styles.weiterTitel}>Weiterlesen</p>

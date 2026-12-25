@@ -19,7 +19,9 @@ AIS.chat kommt vom FWU, dem Medieninstitut der Länder. Bis Mai 2026 hieß der C
 * **Schüler** brauchen kein Konto. Sie bekommen von der Lehrkraft einen **Link oder QR-Code** zu einem vorbereiteten Szenario.
 * Laut FWU laufen die Modelle ausschließlich auf Servern in der EU, und die Eingaben werden nicht zum Training verwendet.
 
-Gut geeignet ist AIS.chat für den ersten Einstieg und für Klassen, die in der Lernplattform (noch) keinen eigenen Kurs haben.
+Quelle: [ByCS: KI-Systeme für bayerische Schulen](https://www.bycs.de/ki-systeme/index.html), [FWU: Aus telli wird AIS.chat (PDF)](https://fwu.de/wp-content/uploads/2026/05/PM-Aus-tellli-wird-AIS.chat_.pdf)
+
+*Einschätzung des Autors:* Gut geeignet ist AIS.chat für den ersten Einstieg und für Klassen, die in der Lernplattform (noch) keinen eigenen Kurs haben.
 
 ### Freischalten
 
@@ -48,11 +50,15 @@ Die **Bayerische Lehrkräfte-KI (ByLKI)** gehört zur ALP Dillingen. Lehrkräfte
 * **Kosten:** keine, die Nutzung ist zeitlich unbegrenzt
 * **Nicht für Schüler:** ByLKI ist für die Fortbildung gedacht, nicht für die Arbeit mit einer Klasse
 
-Für die Systembetreuung ist ByLKI ein guter Ort, um [Vibecoding](./vibecoding.md) auszuprobieren. In der staatlichen Lehrerfortbildung wurde sie genau dafür schon eingesetzt.
+Quelle: [klickpunkt.schule: KI-Angebote für Schulen in Bayern](https://klickpunktschule.bycs.de/themenwelt-ki/ki-angebote-fuer-schulen-in-bayern)
+
+*Einschätzung des Autors:* Für die Systembetreuung ist ByLKI ein guter Ort, um [Vibecoding](./vibecoding.md) auszuprobieren. In der staatlichen Lehrerfortbildung wurde sie genau dafür schon eingesetzt ([FIBS-Ausschreibung, PDF](https://fibs.alp.dillingen.de/lehrgangssuche/pdf?container_id=435746)).
 
 ---
 
 ## Welches Angebot wofür?
+
+Empfehlung des Autors:
 
 | Situation | Empfehlung |
 | :--- | :--- |
@@ -63,7 +69,7 @@ Für die Systembetreuung ist ByLKI ein guter Ort, um [Vibecoding](./vibecoding.m
 
 ---
 
-**Quellen:**
+**Alle Quellen:**
 * [ByCS: KI-Systeme für bayerische Schulen](https://www.bycs.de/ki-systeme/index.html)
 * [FWU: Aus telli wird AIS.chat (PDF, 07.05.2026)](https://fwu.de/wp-content/uploads/2026/05/PM-Aus-tellli-wird-AIS.chat_.pdf)
 * [klickpunkt.schule: KI-Angebote für Schulen in Bayern](https://klickpunktschule.bycs.de/themenwelt-ki/ki-angebote-fuer-schulen-in-bayern) (Stand 22.09.2026)
