@@ -1,0 +1,49 @@
+/* Kompakte Liste: links Name und Kurztext, rechts die Dateien */
+.liste {
+  margin: 1.5rem 0 2rem;
+  padding: 0;
+  list-style: none;
+  border-top: 1px solid var(--az-line);
+}
+
+.zeile {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  margin: 0 !important;
+  padding: 0.5rem 0.25rem;
+  border-bottom: 1px solid var(--az-line);
+  line-height: 1.4;
+}
+
+.zeile:hover {
+  background: var(--az-surface);
+}
+
+.listeLink {
+  display: block;
+  font-weight: 600;
+}
+
+.text {
+  display: block;
+  font-size: 0.88rem;
+  color: var(--az-muted);
+}
+
+.dateien {
+  display: flex;
+  flex-shrink: 0;
+  gap: 1rem;
+  font-size: 0.92rem;
+}
+
+.dateien a {
+  padding: 0.25rem 0;
+}
+
+.ohneDatei {
+  color: var(--az-muted);
+  font-size: 0.88rem;
+}
