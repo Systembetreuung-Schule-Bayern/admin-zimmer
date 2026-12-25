@@ -13,7 +13,7 @@ Ein MDM ist ein Programm, mit dem Tablets und Notebooks **zentral verwaltet** we
 * Neue Geräte möglichst **schon beim Händler registrieren** lassen. Dann tauchen sie beim ersten Einschalten automatisch im MDM auf.
 * Schülereigene Geräte nur nach **vorheriger informierter Einwilligung** einbinden (siehe [DSDZ: Geräte und MDM](../../05-dsdz/technik-mdm.md)).
 
-:::danger Niemals ohne MDM beschaffen
+:::tip Praxis-Tipp: nicht ohne MDM beschaffen
 Tablets und Notebooks ohne Verwaltungssoftware werden im Schulalltag schnell unbrauchbar. MDM-Lizenzen sollten bei jeder Beschaffung mitgeplant werden.
 :::
 
