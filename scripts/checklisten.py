@@ -78,7 +78,8 @@ LISTEN = {
     },
     "jahresplan-checkliste": {
         "titel": "Jahresplan Systembetreuung",
-        "hinweis": "Vorschlag von systembetreuung-bayern.de, keine amtliche Vorgabe. Nicht Zutreffendes streichen.",
+        "hinweis": "Vorschlag von systembetreuung-bayern.de, keine amtliche Vorgabe. Die Liste zeigt den Optimalfall: "
+                   "Je nach Schule und Umfang des Amtes kann es deutlich weniger sein. Nicht Zutreffendes streichen.",
         "kopf": ["Schule", "Schuljahr"],
         "gruppen": [
             ("Letzte Ferienwoche und Schuljahresanfang", [

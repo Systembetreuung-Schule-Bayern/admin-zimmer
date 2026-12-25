@@ -7,12 +7,12 @@ description: "Was steht wann an? Jahresplan für Systembetreuer an Schulen in Ba
 
 # Jahresplan: Was steht wann an?
 
-Vieles in der Systembetreuung kommt jedes Jahr wieder. Wer die Termine kennt, wird nicht überrascht. Die Liste ist ein Gerüst: Was an der eigenen Schule nicht vorkommt, wird gestrichen.
+Vieles in der Systembetreuung kommt jedes Jahr wieder. Wer die Termine kennt, wird nicht überrascht. Die Liste ist ein Gerüst: Was an der eigenen Schule nicht vorkommt oder nicht zum eigenen Aufgabenbereich gehört, wird gestrichen.
 
 **Checkliste zum Ausdrucken:** [PDF herunterladen](pathname:///downloads/jahresplan-checkliste.pdf) · [Word-Datei herunterladen (zum Anpassen)](pathname:///downloads/jahresplan-checkliste.docx)
 
 :::note Vorschlag des Autors
-Der Plan ist aus der Praxis entstanden und keine amtliche Vorgabe. Die Zeitpunkte sind Richtwerte.
+Der Plan ist aus der Praxis entstanden und keine amtliche Vorgabe. Er zeigt den **Optimalfall**. Je nach Größe der Schule und Umfang des Amtes kann es auch deutlich weniger sein. Niemand muss alle Punkte abarbeiten.
 :::
 
 ---
