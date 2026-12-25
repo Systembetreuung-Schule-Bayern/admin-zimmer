@@ -14,7 +14,8 @@ Die Bekanntmachung **„Hinweise zur Nutzung der IT-Infrastruktur und des Intern
 ## Nutzungsordnung (Nr. 2.11)
 
 * **Jede Schule braucht eine Nutzungsordnung.** Lehrkräfte sind verpflichtet, sie einzuhalten.
-* Die Kenntnisnahme wird **per Unterschrift** dokumentiert. Ein Muster liegt der Bekanntmachung als Anhang bei.
+* Die Kenntnisnahme wird **per Unterschrift** dokumentiert. Das Kultusministerium bietet [Muster als Word-Dateien](https://www.km.bayern.de/gestalten/digitalisierung/datensicherheit/nutzungsordnung) an, auch für die Erklärungen von Schülern und Lehrkräften.
+* Ergänzend für den Alltag: Vorlagen für [iPad-Regeln](../10-vorlagen/ipad-regeln.md) und [KI-Regeln](../10-vorlagen/ki-regeln.md).
 * Ob **private Geräte** genutzt werden dürfen, regelt die Nutzungsordnung in Abstimmung mit dem Sachaufwandsträger (Nr. 2.6.2.2).
 
 ## Netztrennung (Nr. 2.6)

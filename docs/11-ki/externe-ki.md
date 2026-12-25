@@ -62,6 +62,10 @@ Auch „Schüler aus der 8b, wiederholt, Vater Bürgermeister“ ist erkennbar. 
 
 ---
 
+**Vorlage:** Welche KI erlaubt ist und wie sie genutzt wird, lässt sich auf einer Seite festhalten: [KI-Regeln für die Schule](../10-vorlagen/ki-regeln.md)
+
+---
+
 ## Noten und Leistungsnachweise
 
 * **Korrektur und Benotung** durch KI gilt laut Leitfaden als **Hochrisiko-KI** mit sehr strengen Auflagen. In der Praxis heißt das: nicht machen. Über Noten entscheidet immer die Lehrkraft.

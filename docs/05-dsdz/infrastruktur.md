@@ -41,6 +41,8 @@ Notebooks brauchen oft mehr als 65 Watt, Tablets deutlich weniger.
 
 ## Bildübertragung
 
+Schritt für Schritt für iPad-Klassen: [Apple Classroom und Apple TV](../06-technik/apple-classroom.md)
+
 Jedes Betriebssystem nutzt einen eigenen Standard:
 
 | Standard | Betriebssysteme |

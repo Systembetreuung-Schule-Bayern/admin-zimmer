@@ -1,10 +1,15 @@
 ---
+title: "Geräteliste für die Schule: Excel-Vorlage"
 sidebar_position: 3
 sidebar_label: "Geräteinventar"
-description: "Vorlage für ein Geräteinventar der Schul-IT: welche Spalten sinnvoll sind und wie es aktuell bleibt."
+description: "Geräteliste für die Schul-IT als Excel-Vorlage: Inventar mit Auswahllisten, Garantie-Ampel und Übersicht, dazu Tipps zum Aktuellhalten."
 ---
 
 # Vorlage: Geräteinventar
+
+**Geräteliste:** [Excel-Datei herunterladen](pathname:///downloads/geraeteliste.xlsx)
+
+Die Tabelle hat fertige Auswahllisten (Gerätetyp, Status, Finanzierung), färbt abgelaufene Garantien rot und bald ablaufende gelb und zählt die Geräte automatisch. Die Auswahllisten lassen sich auf dem Blatt „Auswahllisten“ anpassen.
 
 Das Inventar ist die Grundlage für jede Beschaffung, jeden Garantiefall und jedes Gespräch mit dem Sachaufwandsträger. Viele Sachaufwandsträger führen ein eigenes Inventar. Vorher nachfragen vermeidet doppelte Arbeit.
 

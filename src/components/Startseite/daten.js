@@ -45,6 +45,7 @@ export const SITUATIONEN = [
     links: [
       {titel: 'Ticketsystem und Meldungen', text: 'Störungen sammeln, vom Zettel bis zum Schulserver', to: '/organisation/ticketsystem'},
       {titel: 'Vorlage: Störungsmeldung', text: 'Für das Kollegium und für den Sachaufwandsträger', to: '/vorlagen/stoerungsmeldung'},
+      {titel: 'ByCS-Probleme lösen', text: 'Passwort, Messenger, Drive: schnelle Hilfe', to: '/bycs/probleme-loesen'},
       {titel: 'WLAN', text: 'Standort der Access Points, Passwort und Netz', to: '/technik/wlan'},
     ],
   },
@@ -81,10 +82,15 @@ export const SITUATIONEN = [
 export const VORLAGEN = [
   {titel: 'Übergabe-Checkliste', to: '/vorlagen/uebergabe'},
   {titel: 'Störungsmeldung', to: '/vorlagen/stoerungsmeldung'},
-  {titel: 'Geräteinventar', to: '/vorlagen/geraeteinventar'},
+  {titel: 'ByCS-Aushang fürs Lehrerzimmer', to: '/bycs/probleme-loesen'},
+  {titel: 'Geräteliste (Excel)', to: '/vorlagen/geraeteinventar'},
   {titel: 'Zugangsliste', to: '/vorlagen/zugangsliste'},
-  {titel: 'Leihgeräte und Lehrergeräte', to: '/vorlagen/leihgeraete'},
+  {titel: 'Übergabeprotokoll und Leihgeräte', to: '/vorlagen/leihgeraete'},
   {titel: 'Medienkonzept-Gerüst', to: '/vorlagen/medienkonzept'},
+  {titel: 'iPad-Regeln', to: '/vorlagen/ipad-regeln'},
+  {titel: 'KI-Regeln', to: '/vorlagen/ki-regeln'},
+  {titel: 'IT-Notfallplan', to: '/vorlagen/it-notfallplan'},
+  {titel: 'Löschprotokoll', to: '/vorlagen/loeschprotokoll'},
 ];
 
 export const FRAGEN = [

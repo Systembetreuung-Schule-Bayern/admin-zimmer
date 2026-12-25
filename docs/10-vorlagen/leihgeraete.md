@@ -1,7 +1,8 @@
 ---
+title: "Übergabeprotokoll Laptop und Leihgeräte"
 sidebar_position: 5
 sidebar_label: "Leihgeräte und Lehrergeräte"
-description: "Ausgabe von Schülerleihgeräten und Lehrerdienstgeräten: Muster des Kultusministeriums und Checklisten für Ausgabe und Rückgabe."
+description: "Übergabeprotokoll für Lehrergeräte als Word-Vorlage, Muster und Checkliste für Schülerleihgeräte: Laptops und Tablets an der Schule ausgeben."
 ---
 
 # Leihgeräte und Lehrergeräte ausgeben
@@ -40,18 +41,11 @@ Diese Muster sollten als Grundlage dienen, statt einen eigenen Vertrag zu entwer
 
 ---
 
-## Lehrerdienstgeräte: Übergabeprotokoll
+## Lehrerdienstgeräte: Übergabeprotokoll {#uebergabeprotokoll}
 
-| Feld | Eintrag |
-| :--- | :--- |
-| Lehrkraft | |
-| Gerät, Modell | |
-| Seriennummer / Inventarnr. | |
-| Zubehör | |
-| Ausgabe am | |
-| Zustand bei Ausgabe | |
-| Unterschrift Lehrkraft | |
-| Rückgabe am / Zustand | |
+**Vorlage für Ausgabe und Rückgabe:** [Word-Datei herunterladen (zum Anpassen)](pathname:///downloads/uebergabeprotokoll-lehrergeraet.docx) · [PDF herunterladen](pathname:///downloads/uebergabeprotokoll-lehrergeraet.pdf)
+
+Auf einer Seite: Gerät mit Seriennummer, Zubehör, Zustand, eine kurze Abhakliste und Unterschriften für Ausgabe und Rückgabe. Das Protokoll enthält bewusst **keine Haftungsregelung**, denn Vereinbarungen über die gesetzliche Haftung hinaus sind laut Votum 2026 (Kap. 5.6) regelmäßig unzulässig. Hat der Sachaufwandsträger ein eigenes Formular, geht dieses vor.
 
 Hintergrund zu Weisungsrecht und Haftung: [Lehrerdienstgeräte](../06-technik/lehrerdienstgeraete.md).
 
