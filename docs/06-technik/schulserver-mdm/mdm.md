@@ -28,6 +28,7 @@ Bei iPads arbeiten immer zwei Systeme zusammen:
 | **Was ist das?** | Kostenloses Portal von Apple für Schulen | Verwaltungsprogramm, kostet Lizenzen pro Gerät |
 | **Was steht dort?** | Welche Geräte der Schule gehören und welche App-Lizenzen sie hat | Welche Apps und Einstellungen auf welchem Gerät landen |
 | **Wer trägt Geräte ein?** | Der Händler beim Kauf | Kommt automatisch aus dem ASM |
+| **Woher kommen die Apps?** | Hier werden sie zuerst geladen (auch kostenlose) | Hier werden sie nach dem Abgleich mit dem ASM verteilt |
 
 Übernimmt ein Dienstleister die Verwaltung, erledigt er die folgenden Aufgaben. Die Systembetreuung sollte trotzdem wissen, dass es sie gibt, und einen eigenen Zugang zum ASM haben.
 
@@ -35,9 +36,12 @@ Die Menüpunkte sind so genannt wie in den englischen Anleitungen von Apple und 
 
 ### Apps beschaffen {#apps}
 
+Eine App kann **nicht direkt im MDM** ausgewählt werden. Sie muss immer zuerst im Apple School Manager geladen werden, auch wenn sie nichts kostet:
+
 1. Im Apple School Manager unter **„Apps and Books“** die App suchen.
 2. Den Standort (die Schule) wählen und die Zahl der Lizenzen angeben. Auch **kostenlose Apps** brauchen Lizenzen.
-3. Die Lizenzen erscheinen danach im MDM. Dort wird die App den Geräten oder Klassen zugewiesen und automatisch installiert.
+3. Der Apple School Manager wird mit dem MDM **abgeglichen (synchronisiert)**. Danach erscheint die App im MDM.
+4. Im MDM die App den Geräten oder Klassen zuweisen. Sie wird dann automatisch installiert.
 
 Lizenzen gehören der Schule, nicht dem Schüler. Wird eine App von einem Gerät entfernt, ist die Lizenz wieder frei. Ausnahme: Bücher lassen sich nicht zurückholen.
 
