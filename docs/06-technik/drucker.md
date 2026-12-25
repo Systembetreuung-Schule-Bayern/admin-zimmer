@@ -9,11 +9,11 @@ description: "Drucker an Schulen: Empfehlungen aus dem Votum."
 
 ---
 
-* Das Votum empfiehlt Geräte mit **geringer Geräusch- und Feinstaubemission**, besonders in Büro- und Unterrichtsräumen. Orientierung gibt z. B. der **Blaue Engel**.
-* Die Nutzungsdauer hängt vor allem vom mechanischen Verschleiß ab. Ein **Wartungsvertrag (SLA)** kann sinnvoll sein.
+* Das Votum empfiehlt Geräte mit **geringer Geräusch- und Feinstaubemission**, besonders in Büro- und Unterrichtsräumen. Orientierung gibt z. B. der **Blaue Engel** (Kap. 8.15, S. 118).
+* Die Nutzungsdauer hängt vor allem vom mechanischen Verschleiß ab. Ein **Wartungsvertrag (SLA)** kann sinnvoll sein (Kap. 2.3, S. 17–18).
 * Gerätespezifikationen: Kapitel 8.15 (S. 118).
 
-:::tip Praxis-Tipp
+:::tip Praxis-Tipp des Autors
 Empfehlenswert ist ein **Servicevertrag**, der Wartung und die **Lieferung von Toner bzw. Patronen** umfasst. Den Vertrag schließt der **Sachaufwandsträger** ab, nicht die Schule. Aufgabe der Systembetreuung ist es, Störungen zu melden und darauf zu achten, dass Nachschub automatisch geliefert wird.
 :::
 

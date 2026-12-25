@@ -20,7 +20,7 @@ Das Kultusministerium beschreibt die Gerätebeschaffung in acht Schritten. Die S
 4. **Eltern informieren**
    Meist an einem Elternabend: Gerät, Zuschuss, Kaufzeitraum, MDM, Nutzungsregeln.
 5. **Eltern beim Kauf unterstützen**
-   Die Schule kann Angebote von Händlern einholen und weitergeben. Kaufen müssen die Eltern selbst. → [Förderung und Gerätekauf](./eltern.md)
+   Die Schule kann laut Praxisleitfaden Angebote von Händlern einholen und weitergeben. Kaufen müssen die Eltern selbst. → [Förderung und Gerätekauf](./eltern.md)
 6. **Förderantrag stellen**
    Die Eltern beantragen den Zuschuss online unter [www.dsdz.bayern.de](https://formularserver.bayern.de/intelliform/forms/rzsued/stmuk/stmuk/digitale_schule_foerderantrag/index).
 7. **Prüfung**
@@ -30,6 +30,8 @@ Das Kultusministerium beschreibt die Gerätebeschaffung in acht Schritten. Die S
 
 </div>
 
+Quelle: [KM: Gerätebeschaffung](https://www.km.bayern.de/digitale-schule-der-zukunft/schulleitungen-steuerungsgruppen/geraetebeschaffung) (acht Schritte), Schritt 5 ergänzt nach dem [Leitfaden: Organisationsform des Beschaffungsprozesses](https://klickpunktschule.bycs.de/leitfaden/schulentwicklung-digital/leitfaden-dsdz/geraetebeschaffung/die-organisationsform-des-beschaffungsprozesses-waehlen).
+
 ---
 
 ## Wer ist wofür zuständig?
@@ -37,18 +39,20 @@ Das Kultusministerium beschreibt die Gerätebeschaffung in acht Schritten. Die S
 | Wer | Aufgabe |
 | :--- | :--- |
 | **Schulleitung / Steuergruppe** | Anmeldung, pädagogisches Konzept, Medienkonzept, Elternarbeit, Prüfung der Förderanträge |
-| **Systembetreuung** | technische Beratung, Prüfung der Infrastruktur, Mitarbeit an den Mindestkriterien, ggf. MDM nach Absprache |
+| **Systembetreuung** (Einordnung des Autors) | technische Beratung, Prüfung der Infrastruktur, Mitarbeit an den Mindestkriterien, ggf. MDM nach Absprache |
 | **Sachaufwandsträger** | Zustimmung zur Teilnahme, IT-Infrastruktur (WLAN, Internet, Laden, Bildübertragung), ggf. MDM und Leihgeräte |
 | **Elternbeirat** | muss bei den technischen Mindestkriterien beteiligt werden |
 | **Lehrerkonferenz** | soll möglichst früh einbezogen werden (Empfehlung des KM) |
 | **Eltern** | kaufen das Gerät, stellen den Förderantrag, sind Eigentümer |
 | **Landesamt für Schule (LAS)** | Bewilligung und Auszahlung des Zuschusses |
 
+Quelle: [KM: Gerätebeschaffung](https://www.km.bayern.de/digitale-schule-der-zukunft/schulleitungen-steuerungsgruppen/geraetebeschaffung), [KM: Teilnahme](https://www.km.bayern.de/digitale-schule-der-zukunft/schulleitungen-steuerungsgruppen/teilnahme), [KMBek „Digitale Schule der Zukunft“](https://www.gesetze-bayern.de/Content/Document/BayVV_2230_1_3_K_14543/true) (Nr. 3, 6.1.4, 6.2, 7.9). Welche Aufgaben die Systembetreuung übernimmt, ist dort nicht festgelegt. Das entscheidet die Schulleitung.
+
 Unterstützung für Schulen gibt es von der **[Beratung digitale Bildung](https://mebis.bycs.de/bdb)** (schulspezifische Beratung) und der **ALP Dillingen** (Fortbildungen für Systembetreuer). → [Offizielle Materialien](./materialien.md)
 
 ---
 
-**Quellen:**
+**Alle Quellen:**
 * [KM: Gerätebeschaffung](https://www.km.bayern.de/digitale-schule-der-zukunft/schulleitungen-steuerungsgruppen/geraetebeschaffung) (acht Schritte)
 * [KM: Teilnahme](https://www.km.bayern.de/digitale-schule-der-zukunft/schulleitungen-steuerungsgruppen/teilnahme)
 * [KM: Beratung und Unterstützung](https://www.km.bayern.de/digitale-schule-der-zukunft/schulleitungen-steuerungsgruppen/beratung-und-unterstuetzung)

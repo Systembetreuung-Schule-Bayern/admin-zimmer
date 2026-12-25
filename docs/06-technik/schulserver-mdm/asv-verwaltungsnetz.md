@@ -27,18 +27,18 @@ Die ASV kann auch an einen **externen Dienstleister** ausgelagert werden, z. B. 
 * Das KM betont: Zwischen den beiden Netzen soll Kommunikation **unmöglich oder auf wenige Ausnahmen beschränkt** sein (KM-Seite „Schulnetz“).
 * Für Lehrkräfte im Lehrerzimmer sollen deshalb **eigene Geräte** bereitstehen, nicht die Verwaltungs-PCs (Votum 2026, Kap. 4.3 a, S. 38).
 
-Daraus folgt für die Praxis:
+Daraus folgt nach Einschätzung des Autors für die Praxis:
 
 * Eine **Schulplattform gehört nicht ins Verwaltungsnetz**, und Verwaltungsdaten gehören nicht auf die Schulplattform.
 * Der ASV-Rechner ist **kein** „Schulserver für alles“. Dort werden keine Unterrichtsdateien abgelegt und keine Schülergeräte angebunden.
 
 ## Wer kümmert sich darum?
 
-Das ist von Schule zu Schule verschieden: An manchen Schulen betreut der **Sachaufwandsträger** oder ein **externer Dienstleister** das Verwaltungsnetz, an anderen übernimmt es die Systembetreuung. Das sollte gleich zu Beginn geklärt und in der [IT-Dokumentation](../../04-organisation/dokumentation.md) festgehalten werden. Bei Fragen zur Installation und zu Updates der ASV ist der zuständige **ASV-Multiplikator** die richtige Anlaufstelle (ASV-Installationsleitfaden).
+*Erfahrung des Autors:* Das ist von Schule zu Schule verschieden. An manchen Schulen betreut der **Sachaufwandsträger** oder ein **externer Dienstleister** das Verwaltungsnetz, an anderen übernimmt es die Systembetreuung. Das sollte gleich zu Beginn geklärt und in der [IT-Dokumentation](../../04-organisation/dokumentation.md) festgehalten werden. Bei Fragen zur Installation und zu Updates der ASV ist der zuständige **ASV-Multiplikator** die richtige Anlaufstelle (ASV-Installationsleitfaden).
 
 ---
 
-**Quellen:**
+**Alle Quellen:**
 * [VOTUM 2026 (PDF)](https://klickpunktschule.bycs.de/cdn/assets/dsc/posts/c689622e-9b9e-48f4-8704-c5b6c770cfd2/votum-2026.pdf), Kap. 1.3 b/c (S. 8–9), 4.3 a (S. 38), 4.5 (S. 39)
 * [KMBek „Hinweise zur Nutzung der IT-Infrastruktur und des Internetzugangs an Schulen“](https://www.gesetze-bayern.de/Content/Document/BayVV_2010_K_13179/true), Nr. 2.6
 * [KM: Schulnetz](https://www.km.bayern.de/gestalten/digitalisierung/datensicherheit/schulnetz)

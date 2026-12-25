@@ -17,6 +17,8 @@ Den ausgefüllten Plan **auf Papier** aufbewahren, z. B. im Sekretariat, bei der
 
 ## Verdacht auf Virus oder Hackerangriff: sofort {#sofort}
 
+Nach der [IT-Notfallkarte des BSI (PDF)](https://www.cyber-sicherheitsnetzwerk.sachsen.de/download/IT-Notfallkarte.pdf), vom Autor für die Schule angepasst und ergänzt.
+
 1. **Ruhe bewahren** und nicht weiterarbeiten.
 2. **Netzwerkkabel ziehen**, WLAN trennen. Das Gerät **eingeschaltet lassen**, damit Spuren erhalten bleiben.
 3. **Anrufen:** Systembetreuung und Schulleitung, dann Sachaufwandsträger bzw. IT-Firma.
@@ -39,9 +41,13 @@ Eine Datenpanne ist nicht nur der große Hackerangriff. Auch ein verlorener USB-
 * **Frist:** Eine meldepflichtige Panne geht unverzüglich und möglichst binnen **72 Stunden** an den [Bayerischen Landesbeauftragten für den Datenschutz](https://www.datenschutz-bayern.de/service/data_breach.html) (Art. 33 DSGVO). Keine Meldung ist nötig, wenn voraussichtlich kein Risiko für die Betroffenen besteht.
 * **Immer dokumentieren**, auch wenn nicht gemeldet wird.
 
+Quelle: Art. 33 DSGVO, [KM: Datenschutz an Schulen](https://www.km.bayern.de/recht/datenschutz-an-schulen)
+
 ---
 
 ## Vor dem Ernstfall
+
+Empfehlungen des Autors, soweit nicht das Votum genannt ist.
 
 * Den Plan **gemeinsam mit dem Sachaufwandsträger** ausfüllen. Das Votum 2026 (Kap. 3.4) empfiehlt ausdrücklich gemeinsame Notfallpläne.
 * Klären: Wer macht die Backups, und wurde das Zurückspielen schon einmal getestet? → [Schulserver betreiben](../06-technik/schulserver-mdm/betrieb.md)
@@ -50,7 +56,7 @@ Eine Datenpanne ist nicht nur der große Hackerangriff. Auch ein verlorener USB-
 
 ---
 
-**Quellen:**
+**Alle Quellen:**
 * [BSI: IT-Notfallkarte „Verhalten bei IT-Notfällen“ (PDF)](https://www.cyber-sicherheitsnetzwerk.sachsen.de/download/IT-Notfallkarte.pdf)
 * [VOTUM 2026 (PDF)](https://klickpunktschule.bycs.de/cdn/assets/dsc/posts/c689622e-9b9e-48f4-8704-c5b6c770cfd2/votum-2026.pdf), Kap. 3.4 (S. 28–29)
 * [KM: Datenschutz an Schulen](https://www.km.bayern.de/recht/datenschutz-an-schulen)

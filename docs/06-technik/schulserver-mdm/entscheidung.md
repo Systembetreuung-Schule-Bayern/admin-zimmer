@@ -7,7 +7,9 @@ description: "Entscheidungshilfe: wann eine Schulplattform sinnvoll ist, wann ni
 
 # Braucht die Schule eine Schulplattform?
 
-Eine Vorgabe dazu gibt es nicht. Die folgende Einschätzung beruht auf **Praxiserfahrung** und den Grundsätzen des Votums.
+:::note Einschätzung des Autors
+Eine Vorgabe dazu gibt es nicht. Die ganze Seite ist eine Einschätzung aus der Praxis des Autors. Wo das Votum etwas dazu sagt, ist die Stelle genannt.
+:::
 
 ## Meist nicht nötig
 

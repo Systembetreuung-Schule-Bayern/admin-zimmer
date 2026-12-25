@@ -9,7 +9,7 @@ description: "SCHULNETZ 2.0 der ALP Dillingen: Basisqualifizierung für pädagog
 
 Die Bekanntmachung von 2025 erwartet, dass Systembetreuer eine **Basisqualifizierung** besuchen (Nr. 3.2), z. B. über die Fortbildungsinitiative **SCHULNETZ** der Akademie für Lehrerfortbildung und Personalführung (ALP) in Dillingen.
 
-[Zur SCHULNETZ-Themenseite der ALP](https://fibs.alp.dillingen.de/themenseiten/schulnetz/start)
+Quelle für diese Seite: [Bekanntmachung „System- und Anwenderbetreuung an Schulen“](https://www.gesetze-bayern.de/Content/Document/BayVV_2230_1_1_1_2_4_K_15127/true), Nr. 3.2, und die [SCHULNETZ-Themenseite der ALP](https://fibs.alp.dillingen.de/themenseiten/schulnetz/start)
 
 ---
 
@@ -26,7 +26,7 @@ Zuerst gibt es einen **Online-Selbstlernkurs**, danach **Präsenzlehrgänge**. A
 
 **Anmeldung:** über [FIBS](https://fibs.alp.dillingen.de), die Fortbildungsplattform in Bayern.
 
-:::tip
+:::tip Empfehlung des Autors
 Der Besuch aller Module ist in jedem Fall empfehlenswert. Neben den Inhalten ist der Austausch mit Kolleginnen und Kollegen anderer Schulen besonders wertvoll.
 :::
 

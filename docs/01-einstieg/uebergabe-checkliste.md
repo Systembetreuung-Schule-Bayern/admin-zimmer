@@ -19,6 +19,8 @@ import UebergabeListe from '../10-vorlagen/_uebergabe-liste.md';
 
 Diese Liste dient zum Abhaken beim Übergabegespräch mit der bisherigen Systembetreuung. Was es an der eigenen Schule nicht gibt, wird einfach übersprungen. Ausführlich erklärt ist alles unter [Erste Schritte](./erste-schritte.md).
 
+Die Liste ist ein Vorschlag des Autors aus der Praxis, keine amtliche Vorgabe.
+
 ---
 
 <UebergabeListe />

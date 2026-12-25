@@ -23,9 +23,11 @@ Die ByCS ist die zentrale Plattform des Freistaats für alle Schulen. Alle Nutze
 | **Mediathek, teachSHARE, Tube** | Medien und Unterrichtsmaterial |
 | **Kurzlinks** | QR-Codes und kurze URLs |
 
+Quelle: [KM: BayernCloud Schule](https://www.km.bayern.de/gestalten/digitalisierung/Digitale-Bildungsinfrastruktur-an-Schulen/bayerncloud-schule)
+
 Dazu kommen Anbindungen, z. B. an **FIBS** (Fortbildungen) und **VIDIS** (Zugang zu externen Angeboten wie digitalen Schulbüchern).
 
-Neu zum Schuljahr 2026/27 sind u. a. eine Desktop-App für ViKo, KI-Funktionen in der Lernplattform (pro Kurs durch die Lehrkraft steuerbar) und klickpunkt.schule als Nachfolger des mebis Magazins.
+Neu zum Schuljahr 2026/27 sind laut [Kontaktbrief des ISB, Juli 2026 (PDF)](https://www.bycs.de/medien/administration/kontaktbrief_bycs_it-service-management_juli_2026.pdf) u. a. eine Desktop-App für ViKo, KI-Funktionen in der Lernplattform (pro Kurs durch die Lehrkraft steuerbar) und klickpunkt.schule als Nachfolger des mebis Magazins.
 
 ---
 
@@ -52,6 +54,6 @@ Angaben laut Kontaktbrief des ISB vom 20.07.2026. Telefonnummern und Links ände
 
 ---
 
-**Quellen:**
+**Alle Quellen:**
 * [KM: BayernCloud Schule](https://www.km.bayern.de/gestalten/digitalisierung/Digitale-Bildungsinfrastruktur-an-Schulen/bayerncloud-schule)
 * [ISB: Kontaktbrief ByCS IT-Service-Management, Juli 2026 (PDF)](https://www.bycs.de/medien/administration/kontaktbrief_bycs_it-service-management_juli_2026.pdf)

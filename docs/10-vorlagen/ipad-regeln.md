@@ -28,13 +28,15 @@ Das sind zwei verschiedene Dinge, und beide haben ihren Platz:
 | **Wer beschließt?** | Schule, unter Mitwirkung der Personalvertretung | Lehrkraft und Klasse, abgestimmt mit der Schulleitung |
 | **Muster** | [Word-Muster des Kultusministeriums](https://www.km.bayern.de/gestalten/digitalisierung/datensicherheit/nutzungsordnung) | die Vorlage oben |
 
+Quelle zur Nutzungsordnung: [KMBek IT-Nutzung, Nr. 2.11](https://www.gesetze-bayern.de/Content/Document/BayVV_2010_K_13179/true). Die Spalte zu den Klassenregeln ist eine Einschätzung des Autors.
+
 Die Klassenregeln dürfen der Nutzungsordnung nicht widersprechen. Mehr dazu: [IT-Nutzung und Nutzungsordnung](../02-rolle-recht/it-nutzung.md)
 
 ---
 
 ## Was gilt in der Pause? {#pause}
 
-Das regelt Art. 56 Abs. 5 BayEUG:
+Das regelt [Art. 56 Abs. 5 BayEUG](https://www.gesetze-bayern.de/Content/Document/BayEUG-56):
 
 * **Im Unterricht, bei Schulveranstaltungen und im Einzelfall:** erlaubt, soweit die Aufsicht führende Person es gestattet. Das gilt für alle Jahrgangsstufen.
 * **Sonst auf dem Schulgelände:** Eine allgemeine Erlaubnis kann die Schulleitung im Einvernehmen mit dem Schulforum geben, aber **nicht für die Jahrgangsstufen 1 bis 7**.
@@ -45,14 +47,16 @@ In der Vorlage steht deshalb: Das iPad bleibt in der Pause in der Tasche, außer
 
 ## So gelingt die Einführung
 
-* **Gemeinsam erarbeiten:** Das KM empfiehlt, Schülervertretung und Eltern einzubeziehen. Regeln, die die Klasse mitformuliert hat, werden eher eingehalten.
+Empfehlungen des Autors. Vom Kultusministerium stammt nur der erste Punkt.
+
+* **Gemeinsam erarbeiten:** Das KM empfiehlt, Schülervertretung und Eltern einzubeziehen ([Klickpunkt Schule: Regeln zur Tablet- und Notebook-Nutzung](https://klickpunktschule.bycs.de/beitrag/regeln-zur-tablet-notebook-nutzung)). Regeln, die die Klasse mitformuliert hat, werden eher eingehalten.
 * **Wenige Regeln:** lieber acht, die alle kennen, als dreißig im Ordner.
 * **Alle Lehrkräfte der Klasse** halten sich daran. Sonst gilt am Ende keine Regel.
 * **Technik nutzen:** Manches muss man nicht verbieten, wenn es während des Unterrichts gesperrt ist. → [MDM und Classroom-Management](../05-dsdz/technik-mdm.md)
 
 ---
 
-**Quellen:**
+**Alle Quellen:**
 * [Art. 56 BayEUG](https://www.gesetze-bayern.de/Content/Document/BayEUG-56)
 * [KMBek IT-Nutzung, Nr. 2.11](https://www.gesetze-bayern.de/Content/Document/BayVV_2010_K_13179/true) · [KM: Nutzungsordnung](https://www.km.bayern.de/gestalten/digitalisierung/datensicherheit/nutzungsordnung)
 * [Klickpunkt Schule: Regeln zur Tablet- und Notebook-Nutzung](https://klickpunktschule.bycs.de/beitrag/regeln-zur-tablet-notebook-nutzung) (Tipps zur Erstellung, rechtlicher Teil von 2022)

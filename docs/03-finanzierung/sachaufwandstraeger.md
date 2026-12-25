@@ -17,7 +17,7 @@ Bei Grund- und Mittelschulen in Bayern ist der Sachaufwandsträger in der Regel 
 
 Die Aufgabenverteilung zwischen Schule (Freistaat Bayern / Lehrkräfte) und Sachaufwandsträger (Kommune) ist in der [KMBek „System- und Anwenderbetreuung an Schulen“ (Nr. 2.3 und 2.4)](../02-rolle-recht/aufgaben-dienstordnung.md) geregelt. 
 
-Vereinfacht lässt sich sagen: **Die Schule pädagogisiert, der Sachaufwandsträger technisiert.**
+Vereinfacht lässt sich sagen: **Die Schule pädagogisiert, der Sachaufwandsträger technisiert.** Die Tabelle ist eine vereinfachte Zusammenfassung des Autors nach Nr. 2.1 bis 2.4 der Bekanntmachung. Die Beispiele stehen dort nicht alle wörtlich.
 
 | Bereich | Pädagogische Systembetreuung (Schule) | Technische Systembetreuung (Sachaufwandsträger / IT) |
 | :--- | :--- | :--- |
@@ -26,13 +26,16 @@ Vereinfacht lässt sich sagen: **Die Schule pädagogisiert, der Sachaufwandsträ
 | **Schnittstelle** | Erfassung von Fehlern, Weitergabe an den IT-Ansprechpartner | Behebung von tiefergehenden Hard- und Softwareproblemen |
 
 :::info Wichtig zu wissen
-Alles, was über die reine Nutzung und einfache First-Level-Tätigkeiten (wie z. B. das Zurücksetzen eines Schülerpassworts) hinausgeht, liegt in der Verantwortung des Sachaufwandsträgers. Server eigenmächtig zu konfigurieren oder Netzwerkkabel im Gebäude zu verlegen, gehört ausdrücklich nicht zu den Aufgaben der Systembetreuung.
-In der Praxis wird man als Systembetreuer auch mal die eine oder andere Aufgabe des Sachaufwandsträgers übernehmen. Die Zeit, die es braucht, um ein vernünftiges Ticket zu schreiben, ist oft dieselbe, wenn man das Problem direkt selbst löst.
+Alles, was über die reine Nutzung und einfache First-Level-Tätigkeiten (wie z. B. das Zurücksetzen eines Schülerpassworts) hinausgeht, liegt in der Verantwortung des Sachaufwandsträgers ([Bekanntmachung](https://www.gesetze-bayern.de/Content/Document/BayVV_2230_1_1_1_2_4_K_15127/true), Nr. 2.4 Satz 5). Server eigenmächtig zu konfigurieren oder Netzwerkkabel im Gebäude zu verlegen, gehört nicht zu den Aufgaben der Systembetreuung.
+
+*Erfahrung des Autors:* In der Praxis wird man als Systembetreuer auch mal die eine oder andere Aufgabe des Sachaufwandsträgers übernehmen. Die Zeit, die es braucht, um ein vernünftiges Ticket zu schreiben, ist oft dieselbe, wenn man das Problem direkt selbst löst.
 :::
 
 ---
 
-## Tipps für eine gelungene Zusammenarbeit
+## Tipps des Autors für eine gelungene Zusammenarbeit
+
+Dieser Abschnitt enthält Erfahrungen und Empfehlungen, keine Vorschriften.
 
 Die Erfahrung zeigt: Die IT einer Schule steht und fällt mit der Beziehung zwischen Schulleitung, pädagogischer Systembetreuung und den IT-Verantwortlichen im Rathaus. 
 
@@ -43,15 +46,15 @@ Ein schneller Kommunikationskanal bewirkt Wunder.
 Für den schnellen Dienstweg eignen sich DSGVO-konforme Dienste wie die Schul-E-Mail, ein gemeinsames Ticketsystem oder feste Telefonzeiten mit den Technikern.
 :::
 
-:::danger Achtung bei WhatsApp
+:::note Einschätzung des Autors zu WhatsApp
 Auch wenn es pragmatisch erscheint: Die Absprache über private WhatsApp-Gruppen ist bei schulischen Belangen (insbesondere wenn es um Schüler- oder Lehrerdaten sowie interne Netzwerkinformationen geht) aus Datenschutzgründen **nicht zulässig**. In der Praxis wird es natürlich trotzdem häufig gemacht und ist häufig am schnellsten und unbürokratischsten. Insbesondere bei Dingen, die keine relevanten Daten und Informationen beinhalten, wird der eine oder andere über den Datenschutz hinweg sehen können.
 :::
 
 ### 2. Den kommunalen Haushaltsplan im Blick behalten
 Wenn  größere Anschaffungen geplant sind (z. B. einen neuen Satz iPads, Beamer oder die Modernisierung des Computerraums), laufen diese Gelder über den Haushalt der Gemeinde.
 
-:::note Pro-Tipp für die Budgetierung
-Kommunen planen ihre Haushalte meist im **Herbst** für das darauffolgende Jahr. Größere Wünsche sollten daher rechtzeitig im **Frühjahr oder Sommer** angemeldet werden, damit die IT-Verantwortlichen die Kosten rechtzeitig in den Haushaltsplan einstellen können. Eine Anschaffung ist natürlich nie garantiert, aber auch der ITler der Gemeinde will i.d.R. nur das Beste für die Ausstattung.
+:::tip Tipp für die Budgetierung
+*Erfahrungswert des Autors:* Kommunen planen ihre Haushalte meist im **Herbst** für das darauffolgende Jahr. Größere Wünsche sollten daher rechtzeitig im **Frühjahr oder Sommer** angemeldet werden, damit die IT-Verantwortlichen die Kosten rechtzeitig in den Haushaltsplan einstellen können. Eine Anschaffung ist natürlich nie garantiert, aber auch der ITler der Gemeinde will i.d.R. nur das Beste für die Ausstattung.
 :::
 
 ### 3. Einbindung externer Dienstleister

@@ -7,7 +7,7 @@ description: "Private Schülergeräte rechtlich: Nutzungsordnung, Durchsuchen un
 
 # Rechtliches zu Schülergeräten
 
-Die häufigsten Fragen aus dem Kollegium, nach den Hinweisen des Kultusministeriums. Die Regeln für Handys stehen kurz gefasst unter [Handynutzung](../02-rolle-recht/handynutzung.md). Die Systembetreuung muss sie nicht entscheiden, sollte die Antworten aber kennen.
+Die häufigsten Fragen aus dem Kollegium, nach den Hinweisen des Kultusministeriums ([KM: Rechtliche Fragen zu Schülergeräten](https://www.km.bayern.de/digitale-schule-der-zukunft/schulleitungen-steuerungsgruppen/rechtliche-fragen-zu-schuelergeraeten), Stand 12.11.2026). Die Regeln für Handys stehen kurz gefasst unter [Handynutzung](../02-rolle-recht/handynutzung.md). Die Systembetreuung muss sie nicht entscheiden, sollte die Antworten aber kennen.
 
 ---
 
@@ -24,6 +24,8 @@ Die häufigsten Fragen aus dem Kollegium, nach den Hinweisen des Kultusministeri
 | Braucht die **ByCS** eine Einwilligung? | **Nein** für die schulische Nutzung der zentralen Angebote. Für bestimmte freiwillige Anwendungen ja. |
 | Braucht das **MDM** eine Einwilligung? | **Ja.** → [MDM und Classroom-Management](./technik-mdm.md) |
 
+Quelle der Tabelle: [KM: Rechtliche Fragen zu Schülergeräten](https://www.km.bayern.de/digitale-schule-der-zukunft/schulleitungen-steuerungsgruppen/rechtliche-fragen-zu-schuelergeraeten), dazu [Art. 56 Abs. 5 BayEUG](https://www.gesetze-bayern.de/Content/Document/BayEUG-56) (Einziehen, Erlaubnis) und die KMBek IT-Nutzung (Nutzungsordnung).
+
 ---
 
 ## Einwilligungen richtig einholen
@@ -33,6 +35,8 @@ Die häufigsten Fragen aus dem Kollegium, nach den Hinweisen des Kultusministeri
 * **Freiwillig**: Wer nicht einwilligt, darf nicht unter Druck gesetzt werden.
 * Die Schule muss die Einwilligung **nachweisen** können.
 
+Quelle: [KM: Rechtliche Fragen zu Schülergeräten](https://www.km.bayern.de/digitale-schule-der-zukunft/schulleitungen-steuerungsgruppen/rechtliche-fragen-zu-schuelergeraeten)
+
 Für die Informationspflichten nach Art. 13 DSGVO gibt es ein [Muster des KM](https://www.km.bayern.de/recht/datenschutz-an-schulen).
 
 :::tip Regeln gemeinsam aufstellen
@@ -41,7 +45,7 @@ Das KM empfiehlt, die Regeln für die Gerätenutzung mit **Schülervertretung un
 
 ---
 
-**Quellen:**
+**Alle Quellen:**
 * [KM: Rechtliche Fragen zu Schülergeräten](https://www.km.bayern.de/digitale-schule-der-zukunft/schulleitungen-steuerungsgruppen/rechtliche-fragen-zu-schuelergeraeten) (Stand 12.11.2026)
 * [Art. 56 BayEUG](https://www.gesetze-bayern.de/Content/Document/BayEUG-56)
 * [Hinweise zur Nutzung der IT-Infrastruktur und des Internetzugangs an Schulen (KMBek vom 14.07.2022)](https://www.gesetze-bayern.de/Content/Document/BayVV_2010_K_13179)

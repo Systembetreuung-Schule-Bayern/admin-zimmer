@@ -26,9 +26,13 @@ Der **ByCS-Admin** verwaltet die Benutzerkonten der Schule in der BayernCloud Sc
 
 Wer schon zertifiziert ist, muss den neuen Kurs nicht machen. Wegen der neuen Benutzerverwaltung wird er aber empfohlen.
 
+Quelle: [ByCS: Fortbildungsangebote für ByCS-Admins](https://www.bycs.de/hilfe-und-tutorials/administration/fortbildungsangebote-fuer-bycs-admins/index.html) (Schritt 1 und 2), [ByCS-Admin hinzufügen oder wechseln](https://www.bycs.de/hilfe-und-tutorials/administration/hinzufuegen-oder-wechseln-eines-bycs-admins/index.html) (Schritt 3). Der Rat, das Verschicken vorher abzusprechen, ist ein Tipp des Autors.
+
 ---
 
 ## Häufige Fragen
+
+Quelle der Antworten: [ByCS: FAQ zur Administration](https://www.bycs.de/hilfe-und-tutorials/administration/faq-zur-administration/index.html) und [ByCS-Admin hinzufügen oder wechseln](https://www.bycs.de/hilfe-und-tutorials/administration/hinzufuegen-oder-wechseln-eines-bycs-admins/index.html), bei den Anrechnungsstunden die verlinkte Seite.
 
 **Wie viele ByCS-Admins braucht eine Schule?**
 In der Regel **zwei**, damit es eine Vertretung gibt. Je nach Größe der Schule werden bis zu fünf empfohlen.
@@ -46,12 +50,14 @@ Die Schulleitung gibt der neuen Person die Funktion und entfernt sie bei der bis
 
 ## Was gehört zu den Aufgaben?
 
+Zusammenfassung des Autors nach der [ByCS-FAQ zur Administration](https://www.bycs.de/hilfe-und-tutorials/administration/faq-zur-administration/index.html):
+
 * Konten zum Schuljahresanfang importieren und Zugangsdaten verteilen → [Konten und Schuljahreswechsel](./konten-import.md)
 * Neue Lehrkräfte aufnehmen (Dienststellenwechsel) und Rollen vergeben
 * Dienste für die Schule freischalten
 * Helfen, wenn sich jemand nicht anmelden kann → [Probleme lösen](./probleme-loesen.md)
 
-Passwörter von Schülern können auch Lehrkräfte zurücksetzen. Das sollte im Kollegium bekannt sein, es entlastet spürbar.
+Passwörter von Schülern können auch Lehrkräfte zurücksetzen. *Tipp des Autors:* Das sollte im Kollegium bekannt sein, es entlastet spürbar.
 
 ---
 
@@ -61,9 +67,11 @@ Passwörter von Schülern können auch Lehrkräfte zurücksetzen. Das sollte im 
 * **E-Mail:** support@bycs.de, im Betreff „ByCS-Administration“
 * **Online-Sprechstunde der ALP:** [bycs.link/Admin-Sprechstunde](https://bycs.link/Admin-Sprechstunde)
 
+Quelle: [Kontaktbrief des ISB, Juli 2026 (PDF)](https://www.bycs.de/medien/administration/kontaktbrief_bycs_it-service-management_juli_2026.pdf)
+
 ---
 
-**Quellen** (abgerufen im Dezember 2026):
+**Alle Quellen** (abgerufen im Dezember 2026):
 * [ByCS: Fortbildungsangebote für ByCS-Admins](https://www.bycs.de/hilfe-und-tutorials/administration/fortbildungsangebote-fuer-bycs-admins/index.html)
 * [ByCS: ByCS-Admin hinzufügen oder wechseln](https://www.bycs.de/hilfe-und-tutorials/administration/hinzufuegen-oder-wechseln-eines-bycs-admins/index.html)
 * [ByCS: FAQ zur Administration](https://www.bycs.de/hilfe-und-tutorials/administration/faq-zur-administration/index.html)

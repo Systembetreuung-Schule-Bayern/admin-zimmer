@@ -19,6 +19,8 @@ Die KI-Funktionen sind direkt in die Lernplattform eingebaut (früher mebis). Le
 * **Fragen für Tests** erzeugen
 * **Rückmeldungen** zu Schülerantworten vorschlagen
 
+Quelle: [klickpunkt.schule: Begleitmappe für Lehrkräfte](https://klickpunktschule.bycs.de/beitrag/begleitmappe-zur-ki-integration-in-die-bycs-lernplattform-fuer-lehrkraefte)
+
 ---
 
 ## Wer macht was?
@@ -28,6 +30,8 @@ Die KI-Funktionen sind direkt in die Lernplattform eingebaut (früher mebis). Le
 | **Schulleitung** | gibt die KI für die Schule frei und informiert Kollegium und Eltern |
 | **ByCS-Admin** (oft die Systembetreuung) | schaltet die KI ein, wählt Modelle, legt die Zahl der Anfragen fest |
 | **Lehrkraft** | schaltet die KI in ihrem Kurs für die Klasse frei, führt ein und beaufsichtigt |
+
+Quelle: [klickpunkt.schule: Begleitmappe für Schulleitungen](https://klickpunktschule.bycs.de/beitrag/begleitmappe-zur-ki-integration-in-die-bycs-lernplattform-fuer-schulleitungen)
 
 ---
 
@@ -50,6 +54,8 @@ Die KI-Funktionen sind direkt in die Lernplattform eingebaut (früher mebis). Le
 
 </div>
 
+Quelle: [klickpunkt.schule: Begleitmappe für ByCS-Admins](https://klickpunktschule.bycs.de/beitrag/begleitmappe-zur-ki-integration-in-die-bycs-lernplattform-fuer-bycs_administratoren) und die verlinkten Anleitungen der ByCS. Schritt 6 und der Rat, die Freigabe schriftlich festzuhalten, sind Tipps des Autors.
+
 :::warning Vorsicht bei eigenen Schlüsseln von externen Anbietern
 In den Einstellungen lassen sich auch Modelle externer Anbieter mit einem eigenen Zugriffsschlüssel (API-Key) eintragen. Dann ist die **Schule allein** für den Datenschutz verantwortlich. Für den Alltag reicht „ByCS-Standard“.
 :::
@@ -62,7 +68,9 @@ In den Einstellungen lassen sich auch Modelle externer Anbieter mit einem eigene
 2. Haken bei **„KI-Kontrollzentrum hinzufügen“** setzen, auf Wunsch auch bei „KI-Chat zum Kurs hinzufügen“.
 3. Im **KI-Kontrollzentrum** (Block am rechten Rand) die KI einschalten, Zeitraum und Funktionen festlegen, speichern.
 
-Über „Prompts einsehen“ sieht die Lehrkraft, was die Schüler eingegeben haben. Darauf sollte die Klasse vorher hingewiesen werden.
+Quelle: ByCS-Anleitungen [KI im Kurs aktivieren](https://www.bycs.de/hilfe-und-tutorials/lernplattform/ki-funktionalitaeten-fuer-einen-kurs-aktivieren/index.html) und [KI-Kontrollzentrum nutzen](https://www.bycs.de/hilfe-und-tutorials/lernplattform/ki-kontrollzentrum-nutzen/index.html)
+
+Über „Prompts einsehen“ sieht die Lehrkraft, was die Schüler eingegeben haben. *Empfehlung des Autors:* Darauf sollte die Klasse vorher hingewiesen werden.
 
 **Wenn etwas nicht geht:** Eine Funktion lässt sich im Kurs auch dann anklicken, wenn sie an der Schule gar nicht eingerichtet ist. In diesem Fall die Zuordnung der Einsatzzwecke prüfen (Schritt 4 oben).
 
@@ -78,6 +86,8 @@ In den Einstellungen lassen sich auch Modelle externer Anbieter mit einem eigene
 * Vor der ersten Nutzung müssen Schüler **geschult** werden und die Nutzungsbedingungen kennen.
 * Vor dem Einsatz von KI bei **Hausaufgaben oder beim Lernen zu Hause** müssen die Eltern informiert werden. Für eine uneingeschränkte freiwillige Nutzung ist ihre **Zustimmung** nötig.
 
+Quelle: ByCS, [Nutzungsbedingungen der Lernplattform](https://www.bycs.de/rechtliche-dokumente/lernplattform/nutzungsbedingungen/index.html), Nr. 4.2
+
 :::note Unterschiedliche Angaben zum Schreibtisch-Chatbot
 Die Nutzungsbedingungen (Stand Dezember 2026) nennen Jahrgangsstufe **7**, die ältere Begleitmappe für Schulleitungen (Stand Mai 2026) noch Jahrgangsstufe **8**. Hier ist die neuere Angabe übernommen.
 :::
@@ -91,9 +101,11 @@ Die Nutzungsbedingungen (Stand Dezember 2026) nennen Jahrgangsstufe **7**, die �
 * **Was passiert mit den Eingaben?** Die Modelle laufen bei externen Anbietern (genannt werden u. a. Microsoft Azure und Ionos). Übermittelt wird nur der eingegebene Text, nicht aber Name oder IP-Adresse der Person. Wer einen Namen in den Text schreibt, gibt ihn also trotzdem weiter.
 * **Noten:** Die KI darf bei der Bewertung nur unterstützen. Die Entscheidung trifft die Lehrkraft.
 
+Quelle: ByCS, [Nutzungsbedingungen der Lernplattform](https://www.bycs.de/rechtliche-dokumente/lernplattform/nutzungsbedingungen/index.html), Nr. 4.2, und [Handlungsleitfaden des KM](https://www.km.bayern.de/gestalten/digitalisierung/kuenstliche-intelligenz), Kap. 3.3
+
 ---
 
-**Quellen:**
+**Alle Quellen:**
 * [ByCS: Nutzungsbedingungen der Lernplattform](https://www.bycs.de/rechtliche-dokumente/lernplattform/nutzungsbedingungen/index.html) (Stand Dezember 2026), Nr. 4.2
 * [KM: Handlungsleitfaden „KI in der pädagogischen Praxis“](https://www.km.bayern.de/gestalten/digitalisierung/kuenstliche-intelligenz) (Version 19.05.2026), Kap. 2 und 3.3
 * klickpunkt.schule, KI-Integration in die Lernplattform: [für Schulleitungen](https://klickpunktschule.bycs.de/beitrag/begleitmappe-zur-ki-integration-in-die-bycs-lernplattform-fuer-schulleitungen) (Stand 31.05.2026), [für ByCS-Admins](https://klickpunktschule.bycs.de/beitrag/begleitmappe-zur-ki-integration-in-die-bycs-lernplattform-fuer-bycs_administratoren) (Stand 16.10.2026), [für Lehrkräfte](https://klickpunktschule.bycs.de/beitrag/begleitmappe-zur-ki-integration-in-die-bycs-lernplattform-fuer-lehrkraefte) (Stand 11.06.2026)

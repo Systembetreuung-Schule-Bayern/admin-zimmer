@@ -20,6 +20,8 @@ Classroom ist eine App von Apple für das iPad oder den Mac der **Lehrkraft**. D
 * Bildschirme ansehen und Geräte stumm schalten,
 * Dokumente verteilen und Schülerbildschirme über ein Apple TV zeigen.
 
+Quelle: [Apple: Voraussetzungen für Classroom (englisch)](https://support.apple.com/guide/classroom/cladaa7fa11f/web)
+
 :::warning Private Schülergeräte
 Bei der [Digitalen Schule der Zukunft](../05-dsdz/technik-mdm.md) gehören die Geräte den Eltern. Für ein Classroom-Management ist laut technischem Leitfaden der ALP eine **eigene Einwilligung** nötig. Und die Klasse sollte wissen, was die Lehrkraft sehen kann.
 :::
@@ -35,11 +37,13 @@ Bei der [Digitalen Schule der Zukunft](../05-dsdz/technik-mdm.md) gehören die G
 | **Nachteil** | Einrichtung vorab, auch für jede gemischte Gruppe (siehe unten) | Schüler treten selbst bei und können je nach Einstellung mitbestimmen |
 | **Geeignet für** | feste iPad-Klassen | Vertretung, einzelne Stunden, zum Ausprobieren |
 
+Die beiden Wege beschreibt Apple (siehe Quellen). Vor- und Nachteile sind eine Einschätzung des Autors.
+
 **Empfehlung des Autors:** Bei festen iPad-Klassen die verwaltete Klasse. Der größte Aufwand fällt bei der ersten Einrichtung an. Zum Schuljahreswechsel müssen Klassen und Gruppen angepasst werden.
 
 ### Gemischte Gruppen nicht vergessen {#gruppen}
 
-In manchen Fächern sitzen Schüler aus **mehreren Klassen** zusammen, z. B. in Religion und Ethik, in Wahlfächern oder in Differenzierungsgruppen. Jede dieser Gruppen muss als **eigene Klasse** angelegt werden. Sonst sieht die Lehrkraft in Classroom nicht alle Schüler ihrer Gruppe gleichzeitig.
+In manchen Fächern sitzen Schüler aus **mehreren Klassen** zusammen, z. B. in Religion und Ethik, in Wahlfächern oder in Differenzierungsgruppen. Jede dieser Gruppen muss als **eigene Klasse** angelegt werden. Sonst sieht die Lehrkraft in Classroom nicht alle Schüler ihrer Gruppe gleichzeitig. Das ist ein Erfahrungswert des Autors, die Tipps darunter ebenso.
 
 * **Vorher sammeln:** Zum Schuljahresanfang bei der Stundenplanung nachfragen, welche Gruppen es gibt und wer sie unterrichtet.
 * **Eindeutig benennen**, z. B. „Religion ev. 7abc“ statt „Reli“.
@@ -53,6 +57,8 @@ In manchen Fächern sitzen Schüler aus **mehreren Klassen** zusammen, z. B. in 
 4. Liste prüfen, falsche Einträge entfernen und auf **„Hinzufügen“** tippen.
 
 Ist die Schule im Apple School Manager, muss dort die Nutzung nicht verwalteter Klassen erlaubt sein.
+
+Quelle: [Apple: Nicht verwaltete Klassen erstellen](https://support.apple.com/de-ch/guide/classroom/clac1c715b6a/1.0/web/1.0)
 
 ---
 
@@ -74,6 +80,8 @@ Trifft es **immer ganze Klassen**, liegt es meist am Netz. Diese Punkte gehören
 * Lehrer- und Schülergeräte sind im **selben Netz**. → [WLAN: ein Netz für den Unterricht](./wlan.md)
 * Für das Schul-WLAN ist die **private WLAN-Adresse** auf den iPads ausgeschaltet, am besten über das MDM.
 
+Quelle: [Apple: Schüler erscheinen offline (englisch)](https://support.apple.com/guide/classroom/troubleshoot-why-students-appear-offline-cla0bbfba13a/1.0/web/1.0), [Voraussetzungen für Classroom (englisch)](https://support.apple.com/guide/classroom/cladaa7fa11f/web). Die Reihenfolge der Schritte hat der Autor gewählt.
+
 ---
 
 ## Apple TV im Klassenzimmer einrichten {#apple-tv}
@@ -87,6 +95,8 @@ Trifft es **immer ganze Klassen**, liegt es meist am Netz. Diese Punkte gehören
 
 Bei mehreren Apple TVs lohnt sich die Verwaltung über das **MDM**. Dann müssen diese Schritte nicht in jedem Raum einzeln gemacht werden.
 
+Quelle für Schritt 4 und 5: [Apple: Apple TV als Konferenzraum-Display](https://support.apple.com/de-de/guide/tv/atvbf5c9acea/tvos). Schritt 1 bis 3 und 6 sind Empfehlungen des Autors.
+
 ### Das iPad findet das Apple TV nicht {#airplay}
 
 * Sind beide im **selben Netz**? AirPlay sucht Geräte über einen Dienst namens Bonjour, und der funktioniert nur innerhalb eines Netzes.
@@ -94,11 +104,13 @@ Bei mehreren Apple TVs lohnt sich die Verwaltung über das **MDM**. Dann müssen
 * Apple TV und iPad **neu starten**, Updates prüfen.
 * Klappt es mit einem Gerät, aber nicht mit vielen gleichzeitig: WLAN prüfen lassen. → [WLAN](./wlan.md)
 
+Quelle: [Apple: AirPlay mit Apple-Geräten verwenden](https://support.apple.com/de-de/guide/deployment/dep9151c4ace/1/web/1.0). Die Schritte zur Fehlersuche sind Tipps des Autors.
+
 Andere Systeme als Apple (Miracast, Google Cast) sind unter [WLAN, Laden, Bildübertragung](../05-dsdz/infrastruktur.md) erklärt.
 
 ---
 
-**Quellen** (abgerufen im Dezember 2026):
+**Alle Quellen** (abgerufen im Dezember 2026):
 * [Apple: Voraussetzungen für Classroom (englisch)](https://support.apple.com/guide/classroom/cladaa7fa11f/web) · [Schüler erscheinen offline (englisch)](https://support.apple.com/guide/classroom/troubleshoot-why-students-appear-offline-cla0bbfba13a/1.0/web/1.0) · [Nicht verwaltete Klassen erstellen](https://support.apple.com/de-ch/guide/classroom/clac1c715b6a/1.0/web/1.0)
 * [Apple: Apple TV als Konferenzraum-Display](https://support.apple.com/de-de/guide/tv/atvbf5c9acea/tvos) · [AirPlay mit Apple-Geräten verwenden](https://support.apple.com/de-de/guide/deployment/dep9151c4ace/1/web/1.0)
 * [ALP Schulnetz: Technischer Leitfaden 1:1-Ausstattung (PDF)](https://fibs.alp.dillingen.de/fileadmin/themenseiten/schulnetz/Material_MDM/Implementierungsleitfaden_1zu1_Setting.pdf)

@@ -23,7 +23,9 @@ Bei der DSDZ gehören die Geräte den **Eltern**. Deshalb gelten andere Regeln a
 | **Austritt** | entfällt | jederzeit, Schulbereich wird entfernt | nur durch Zurücksetzen des Geräts, vorher sichern |
 | **Aufwand** | im Alltag hoch, weil jedes Gerät anders eingestellt ist | mittel | Einrichtung aufwendiger, danach überschaubar |
 
-In der Pilotphase nutzte gut die Hälfte der Schulen ein MDM. Die Einbindung in ein schulisches MDM braucht die **Zustimmung des Sachaufwandsträgers**.
+Quelle der Tabelle: [ALP: Hinweise zum Einsatz eines MDM-Systems (PDF)](https://fibs.alp.dillingen.de/fileadmin/themenseiten/schulnetz/Material_MDM/Konfigurationsempfehlungen_DSDZ_2024.pdf) (drei Modelle). Die Zeile „Aufwand“ ist eine Einschätzung des Autors.
+
+In der Pilotphase nutzte gut die Hälfte der Schulen ein MDM ([KM: Schule digital weiterentwickeln](https://www.km.bayern.de/digitale-schule-der-zukunft/schulleitungen-steuerungsgruppen/schule-digital-weiterentwickeln)). Die Einbindung in ein schulisches MDM braucht die **Zustimmung des Sachaufwandsträgers** ([KM: Mobile Device Management](https://www.km.bayern.de/gestalten/digitalisierung/datensicherheit/mobile-device-management)).
 
 ---
 
@@ -62,6 +64,8 @@ Die Nennung des Anbieters ist ein Erfahrungswert, keine Empfehlung im Sinne eine
 * Die Eltern müssen **umfassend und transparent** über alle Einschränkungen informiert werden, und die Schule muss nach Art. 13 DSGVO informieren. Das KM stellt dafür Muster bereit (siehe unten).
 * Für ein **Classroom-Management** auf privaten Geräten ist laut technischem Leitfaden der ALP eine **eigene Einwilligung** nötig.
 
+Quelle: [KM: Mobile Device Management](https://www.km.bayern.de/gestalten/digitalisierung/datensicherheit/mobile-device-management), [KM: Rechtliche Fragen zu Schülergeräten](https://www.km.bayern.de/digitale-schule-der-zukunft/schulleitungen-steuerungsgruppen/rechtliche-fragen-zu-schuelergeraeten), [ALP: Technischer Leitfaden 1:1-Ausstattung (PDF)](https://fibs.alp.dillingen.de/fileadmin/themenseiten/schulnetz/Material_MDM/Implementierungsleitfaden_1zu1_Setting.pdf)
+
 ---
 
 ## Was die Schule sieht und was nicht
@@ -73,11 +77,15 @@ Die Nennung des Anbieters ist ein Erfahrungswert, keine Empfehlung im Sinne eine
 | Inhalte privater Apps | zeitlich begrenzte Einschränkungen setzen |
 | Standort (soll laut KM über die Rechte ausgeschlossen werden) | Gerätedaten wie Modell und Betriebssystem sehen |
 
-Das ist die häufigste Sorge von Eltern und sollte am Elternabend aktiv angesprochen werden.
+Quelle: [KM: Mobile Device Management](https://www.km.bayern.de/gestalten/digitalisierung/datensicherheit/mobile-device-management)
+
+*Erfahrung des Autors:* Das ist die häufigste Sorge von Eltern und sollte am Elternabend aktiv angesprochen werden.
 
 ---
 
 ## Worauf die Systembetreuung achten sollte
+
+Nach den Hinweisen des KM zum MDM, ergänzt um Empfehlungen des Autors (erster und letzter Punkt).
 
 * **Zuständigkeit klären:** Wer betreibt das MDM (Schule oder Dienstleister), wer zahlt Lizenzen, wer hilft bei Problemen? Das sind Fragen an den **Sachaufwandsträger** (Kosten und Vergabe).
 * **Bildungskonto beim Hersteller** wird benötigt (z. B. Apple School Manager, Google Workspace for Education, Microsoft 365).
@@ -96,7 +104,7 @@ Das ist die häufigste Sorge von Eltern und sollte am Elternabend aktiv angespro
 
 ---
 
-**Quellen:**
+**Alle Quellen:**
 * [KM: Mobile Device Management](https://www.km.bayern.de/gestalten/digitalisierung/datensicherheit/mobile-device-management) (Stand 08.09.2026)
 * [KM: Classroom-Management](https://www.km.bayern.de/gestalten/digitalisierung/datensicherheit/classroom-management) (Stand 27.08.2026)
 * [KM: Rechtliche Fragen zu Schülergeräten](https://www.km.bayern.de/digitale-schule-der-zukunft/schulleitungen-steuerungsgruppen/rechtliche-fragen-zu-schuelergeraeten)

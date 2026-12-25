@@ -17,6 +17,8 @@ Für die Frage, **wie Schul-IT in Bayern aussehen soll**, ist das Votum die Grun
 
 ## Wofür es gebraucht wird
 
+Einschätzung des Autors:
+
 * **Gespräche mit dem Sachaufwandsträger:** „Das empfiehlt das Ministerium“ ist ein starkes Argument.
 * **Beschaffungen:** Kapitel 8 enthält **Auswahlkriterien und Gerätespezifikationen** (ab S. 69), z. B. für Displays, Dokumentenkameras und Drucker.
 * **Finanzierung:** Das Votum 2026 ist bereits auf den [Vier-Säulen-Zuschuss](../03-finanzierung/foerderprogramme.md) ab 2027 ausgerichtet.
@@ -35,6 +37,8 @@ Für die Frage, **wie Schul-IT in Bayern aussehen soll**, ist das Votum die Grun
 | Großbilddarstellungen | 8.13 | 109 |
 | Dokumentenkameras | 8.14 | 117 |
 | Drucker | 8.15 | 118 |
+
+Quelle: Inhaltsverzeichnis des [VOTUM 2026 (PDF)](https://klickpunktschule.bycs.de/cdn/assets/dsc/posts/c689622e-9b9e-48f4-8704-c5b6c770cfd2/votum-2026.pdf)
 
 :::tip
 Es lohnt sich, das Inhaltsverzeichnis griffbereit zu haben. Fast jede Ausstattungsfrage wird dort beantwortet.

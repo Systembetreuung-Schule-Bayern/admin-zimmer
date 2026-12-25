@@ -97,7 +97,7 @@ Mehr dazu: [Sachaufwandsträger](./03-finanzierung/sachaufwandstraeger.md)
 
 Ab 2027 bekommt der Sachaufwandsträger einen festen Betrag pro Schüler für Netzwerk, Geräte, digitale Medien und Wartung. Das ersetzt zwölf einzelne Förderprogramme. Förderanträge (z. B. für Tablets) entfallen.
 
-→ [KM: Vier-Säulen-Zuschuss](https://www.km.bayern.de/gestalten/digitalisierung/Digitale-Bildungsinfrastruktur-an-Schulen/vier-saeulen-zuschuss)
+→ [KM: Vier-Säulen-Zuschuss](https://www.km.bayern.de/gestalten/digitalisierung/Digitale-Bildungsinfrastruktur-an-Schulen/vier-saeulen-zuschuss) · [Bayerischer Städtetag, Informationsbrief 10/2026, S. 4 (PDF)](https://www.bay-staedtetag.de/fileadmin/Downloads/Infobriefe/2026/IB_10_2026.pdf)
 
 Mehr dazu: [Förderprogramme](./03-finanzierung/foerderprogramme.md)
 
@@ -117,7 +117,7 @@ Mehr dazu: [Förderprogramme](./03-finanzierung/foerderprogramme.md)
 <details id="welche-ausstattung-empfiehlt-das-ministerium">
 <summary>Welche Ausstattung empfiehlt das Ministerium?</summary>
 
-Das steht im sogenannten Votum, einer Ausstattungsempfehlung von Kultusministerium und ALP Dillingen. Aktuell ist das VOTUM 2026. Es ist ein gutes Argument in Gesprächen mit dem Sachaufwandsträger.
+Das steht im sogenannten Votum, einer Ausstattungsempfehlung von Kultusministerium und ALP Dillingen. Aktuell ist das VOTUM 2026. Nach Einschätzung des Autors ist es ein gutes Argument in Gesprächen mit dem Sachaufwandsträger.
 
 → [VOTUM 2026 (PDF)](https://klickpunktschule.bycs.de/cdn/assets/dsc/posts/c689622e-9b9e-48f4-8704-c5b6c770cfd2/votum-2026.pdf) · [Alle Fassungen (klickpunkt.schule)](https://klickpunktschule.bycs.de/beitrag/votum)
 
@@ -247,9 +247,9 @@ Teilnehmen können diese Schularten. Pro Schuljahr können Klassen aus **bis zu 
 
 In der Regel beginnt die Ausstattung **ab Jahrgangsstufe 8**. **Ab Jahrgangsstufe 7** ist möglich, wenn das pädagogische Konzept der Schule das vorsieht und es im Medienkonzept festgehalten ist.
 
-Nicht genannt und damit nicht beteiligt sind Grundschulen, Förderschulen und berufliche Schulen. Übergangsweise ist in den Schuljahren 2025/26 und 2026/27 ein Einstieg schon ab Jahrgangsstufe 5 möglich, für Schulen, die spätestens seit 2025/26 teilnehmen.
+Andere Schularten, z. B. Grundschulen, nennt die Bekanntmachung nicht. Sie sind damit nicht beteiligt. Übergangsweise ist in den Schuljahren 2025/26 und 2026/27 ein Einstieg schon ab Jahrgangsstufe 5 möglich, für Schulen, die spätestens seit 2025/26 teilnehmen.
 
-→ [KM: Teilnahme an der DSDZ](https://www.km.bayern.de/digitale-schule-der-zukunft/schulleitungen-steuerungsgruppen/teilnahme) · [Bekanntmachung, Änderung vom 18.02.2026 (BayMBl. 2026 Nr. 96)](https://www.verkuendung-bayern.de/baymbl/2026-96)
+→ [KM: Teilnahme an der DSDZ](https://www.km.bayern.de/digitale-schule-der-zukunft/schulleitungen-steuerungsgruppen/teilnahme) · [Bekanntmachung „Digitale Schule der Zukunft“, Nr. 2 und 6.1.2](https://www.gesetze-bayern.de/Content/Document/BayVV_2230_1_3_K_14543/true) · [Änderung vom 18.02.2026 (BayMBl. 2026 Nr. 96)](https://www.verkuendung-bayern.de/baymbl/2026-96)
 
 Mehr dazu: [DSDZ im Überblick](./05-dsdz/grundlagen.md)
 
@@ -258,9 +258,9 @@ Mehr dazu: [DSDZ im Überblick](./05-dsdz/grundlagen.md)
 <details id="wie-viel-zuschuss-bekommen-eltern">
 <summary>Wie viel Zuschuss bekommen Eltern?</summary>
 
-350 € pro Gerät.
+350 € pro Gerät, höchstens aber den Kaufpreis.
 
-→ [KM: Digitale Schule der Zukunft, Allgemeines](https://www.km.bayern.de/digitale-schule-der-zukunft/allgemein)
+→ [Bekanntmachung „Digitale Schule der Zukunft“, Nr. 7.5.1](https://www.gesetze-bayern.de/Content/Document/BayVV_2230_1_3_K_14543/true) · [KM: Digitale Schule der Zukunft, Allgemeines](https://www.km.bayern.de/digitale-schule-der-zukunft/allgemein)
 
 Mehr dazu: [Förderung und Gerätekauf](./05-dsdz/eltern.md)
 

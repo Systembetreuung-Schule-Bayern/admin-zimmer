@@ -11,7 +11,7 @@ Bevor Geräte die Schule verlassen, müssen die Daten sicher weg sein. Das Proto
 
 **Vorlage:** [Word-Datei herunterladen (zum Anpassen)](pathname:///downloads/loeschprotokoll.docx) · [PDF herunterladen](pathname:///downloads/loeschprotokoll.pdf)
 
-:::warning Erst fragen, dann löschen
+:::tip Tipp des Autors: erst fragen, dann löschen
 Die Geräte gehören in der Regel dem **Sachaufwandsträger**. Er entscheidet, ob sie verkauft, weitergegeben oder entsorgt werden, und oft übernimmt seine IT auch das Löschen. Bei geförderten Geräten vorher klären, ob die Zweckbindung abgelaufen ist.
 :::
 
@@ -29,9 +29,13 @@ Die Geräte gehören in der Regel dem **Sachaufwandsträger**. Er entscheidet, o
 
 Nach dem Löschen kurz **prüfen**, ob noch auf Daten zugegriffen werden kann.
 
+Quelle der Tabelle: BSI, „Daten endgültig löschen“ (Link unten bei den Quellen)
+
 ---
 
 ## Leicht vergessen
+
+Tipps des Autors:
 
 * **Kopierer und Multifunktionsdrucker** haben oft eine eigene Festplatte. Bei Leasinggeräten vor der Rückgabe nach dem Löschen fragen.
 * **USB-Sticks und externe Festplatten** aus alten Schubladen

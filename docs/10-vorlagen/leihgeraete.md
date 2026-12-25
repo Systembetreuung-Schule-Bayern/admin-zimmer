@@ -20,9 +20,13 @@ Das Kultusministerium stellt Muster bereit:
 * **[Nutzungsbedingungen für Schülerleihgeräte (Word)](https://www.km.bayern.de/download/4-24-02/Nutzungsbedingungen-f%C3%BCr-Sch%C3%BClerleihger%C3%A4te.docx)** – richtet sich an Erziehungsberechtigte und Schüler. Die Schulleitung füllt die Platzhalter aus, ggf. zusammen mit dem Sachaufwandsträger. Das unterschriebene Exemplar wird in der Schule abgeheftet.
 * **[Mindestsicherheitsstandards für Schülerleihgeräte (PDF)](https://www.km.bayern.de/download/4-24-02/Mindestsicherheitsstandards_Schuelerleihger%C3%A4te_Stand_01.04.2024.pdf)** – die Geräte müssen vor dem ersten Einsatz sicher konfiguriert werden.
 
-Diese Muster sollten als Grundlage dienen, statt einen eigenen Vertrag zu entwerfen. Wer Vertragspartner ist (Schule oder Sachaufwandsträger), stimmen Schulleitung und Sachaufwandsträger ab.
+Quelle: [KM: Schülerleihgeräte](https://www.km.bayern.de/gestalten/digitalisierung/datensicherheit/schuelerleihgeraete)
+
+*Empfehlung des Autors:* Diese Muster sollten als Grundlage dienen, statt einen eigenen Vertrag zu entwerfen. Wer Vertragspartner ist (Schule oder Sachaufwandsträger), stimmen Schulleitung und Sachaufwandsträger ab.
 
 **Checkliste Ausgabe und Rückgabe zum Ausdrucken:** [PDF herunterladen](pathname:///downloads/leihgeraete-checkliste.pdf) · [Word-Datei herunterladen (zum Anpassen)](pathname:///downloads/leihgeraete-checkliste.docx)
+
+Die beiden Checklisten sind ein Vorschlag des Autors.
 
 ### Checkliste Ausgabe
 
@@ -51,4 +55,4 @@ Hintergrund zu Weisungsrecht und Haftung: [Lehrerdienstgeräte](../06-technik/le
 
 ---
 
-**Quelle:** [KM: Schülerleihgeräte](https://www.km.bayern.de/gestalten/digitalisierung/datensicherheit/schuelerleihgeraete)
+**Alle Quellen:** [VOTUM 2026 (PDF)](https://klickpunktschule.bycs.de/cdn/assets/dsc/posts/c689622e-9b9e-48f4-8704-c5b6c770cfd2/votum-2026.pdf), Kap. 5.6 · [KM: Schülerleihgeräte](https://www.km.bayern.de/gestalten/digitalisierung/datensicherheit/schuelerleihgeraete)

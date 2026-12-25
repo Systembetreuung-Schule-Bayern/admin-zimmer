@@ -8,6 +8,10 @@ description: "Was eine IT-Dokumentation an Grund- und Mittelschulen enthalten so
 
 Eine gute Dokumentation ist das Wichtigste, was man der Nachfolge (und sich selbst in einem Jahr) hinterlassen kann. Sie muss nicht schön sein. Sie muss aktuell und auffindbar sein.
 
+:::note Erfahrungen und Empfehlungen des Autors
+Diese Seite beruht auf der Praxis des Autors als Systembetreuer. Sie enthält Empfehlungen, keine amtlichen Vorgaben. Eine Vorschrift, die eine IT-Dokumentation in dieser Form verlangt, gibt es für die Systembetreuung nicht.
+:::
+
 ---
 
 ## Was gehört hinein?

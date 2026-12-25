@@ -23,7 +23,7 @@ Der Plan ist aus der Praxis entstanden und keine amtliche Vorgabe. Er zeigt den 
 
 Die arbeitsreichste Zeit des Jahres.
 
-* **ByCS:** neue Schüler und Lehrkräfte aus der ASV importieren, Zugangsdaten verteilen, alte Konten und Gruppen aufräumen. → [Konten und Schuljahreswechsel](../07-bycs/konten-import.md)
+* **ByCS:** neue Schüler und Lehrkräfte aus der ASV importieren, Zugangsdaten verteilen, alte Konten und Gruppen aufräumen (nach der ByCS-Checkliste zum Schuljahresanfang, siehe Quellen). → [Konten und Schuljahreswechsel](../07-bycs/konten-import.md)
 * **Neue Lehrkräfte:** an den Dienststellenwechsel in der ByCS erinnern, [Dienst-E-Mail](../07-bycs/dienst-e-mail.md) einschalten, Dienstgerät mit [Übergabeprotokoll](../10-vorlagen/leihgeraete.md) ausgeben.
 * **Tablets:** Klassen im MDM und in [Apple Classroom](../06-technik/apple-classroom.md) anpassen, auch die gemischten Gruppen wie Religion oder Wahlfächer.
 * **Klassenzimmer:** einmal durchgehen. Funktionieren Bildschirm, Ton und WLAN? Hängen die Kurzanleitungen noch?
@@ -52,7 +52,7 @@ Die arbeitsreichste Zeit des Jahres.
 
 * **Leihgeräte** einsammeln, prüfen und zurücksetzen.
 * **Abgänger:** Geräte von Schülern, die die Schule verlassen, aus dem MDM entfernen. → [Gerät richtig abmelden](../06-technik/schulserver-mdm/mdm.md#abmelden)
-* **Lehrkräfte, die gehen:** Dienstgerät zurücknehmen, an den Dienststellenwechsel in der ByCS erinnern. Wichtig: Das E-Mail-Postfach wird beim Wechsel geleert.
+* **Lehrkräfte, die gehen:** Dienstgerät zurücknehmen, an den Dienststellenwechsel in der ByCS erinnern. Wichtig: Das E-Mail-Postfach wird beim Wechsel geleert (Quelle: ByCS, siehe [Dienst-E-Mail](../07-bycs/dienst-e-mail.md)).
 * **ByCS:** Kursbereiche der Lernplattform aufräumen, Freigaben in Drive prüfen.
 * **Alte Geräte** aussondern und Daten sicher löschen. → [Löschprotokoll](../10-vorlagen/loeschprotokoll.md)
 
