@@ -8,12 +8,13 @@ import {KAPITEL, SOFORT, SITUATIONEN, VORLAGEN, FRAGEN} from './daten';
 import styles from './styles.module.css';
 
 
-// Zählt die Seiten je Kapitelordner (ohne die automatisch erzeugten Übersichtsseiten)
+// Zählt die Seiten je Kapitelordner (ohne die Übersichtsseiten)
 function useSeitenProKapitel() {
   const data = useAllDocsData();
   const docs = Object.values(data)[0]?.versions?.[0]?.docs ?? [];
   const zaehler = {};
   for (const doc of docs) {
+    if (doc.id.endsWith('/index')) continue; // Übersichtsseite eines Kapitels, z. B. Vorlagen
     const ordner = doc.id.split('/')[0];
     zaehler[ordner] = (zaehler[ordner] ?? 0) + 1;
   }
