@@ -172,7 +172,7 @@ const config = {
           ],
         },
       ],
-      copyright: `© ${new Date().getFullYear()} Systembetreuung kompakt. Private Seite eines Systembetreuers, kein Angebot des Kultusministeriums.`,
+      copyright: `© ${new Date().getFullYear()} Systembetreuung kompakt. Private Seite eines Systembetreuers, kein Angebot des Kultusministeriums. Alle Angaben ohne Gewähr. Für Richtigkeit, Vollständigkeit und Aktualität der Inhalte wird keine Haftung übernommen.`,
     },
     prism: {
       theme: githubThemes.github,

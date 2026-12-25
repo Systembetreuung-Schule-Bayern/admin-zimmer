@@ -23,8 +23,8 @@ Das Netzwerk ist Sache des **Sachaufwandsträgers**. Die Systembetreuung sollte 
 Ein Webfilter sperrt Internetseiten, die für Kinder und Jugendliche ungeeignet sind.
 
 * **Pflicht oder nicht?** Ein bestimmter Filter ist nicht vorgeschrieben. Laut Bekanntmachung zur IT-Nutzung **soll** der Zugriff auf jugendgefährdende Seiten aber verhindert werden, „z. B. über eine DNS-Filterung“ (Nr. 2.6.4). Auch das Votum **empfiehlt** eine technische Lösung (Kap. 7.7).
-* **Die Aufsicht bleibt.** Kein Filter erkennt alles. Er unterstützt die Lehrkraft, ersetzt sie aber nicht.
-* **Wer richtet ihn ein?** Der Filter gehört zum Internetzugang und damit zum Sachaufwandsträger bzw. zur IT-Firma. Die Systembetreuung meldet, wenn etwas fälschlich gesperrt ist oder durchrutscht.
+* **Die Aufsicht bleibt.** Kein Filter erkennt alles. Er unterstützt die Lehrkraft, ersetzt sie aber nicht (Bekanntmachung Nr. 2.2 und 2.3, Votum Kap. 7.7).
+* **Wer richtet ihn ein?** Das ist nirgends ausdrücklich geregelt. *Einschätzung des Autors:* Der Filter gehört zum Internetzugang und damit zum Sachaufwandsträger bzw. zur IT-Firma. Die Systembetreuung meldet, wenn etwas fälschlich gesperrt ist oder durchrutscht.
 
 | | DNS-Filter am Router | Proxy-Server |
 | :--- | :--- | :--- |
@@ -32,10 +32,12 @@ Ein Webfilter sperrt Internetseiten, die für Kinder und Jugendliche ungeeignet 
 | **Vorteile** | Einfach, wirkt für alle Geräte im Netz, auch für private Tablets, ohne dass dort etwas eingestellt werden muss | Sehr genaue Regeln möglich, z. B. je Benutzer oder Uhrzeit |
 | **Nachteile** | Sperrt nur ganze Adressen, erkennt keine Inhalte. Die Funktion muss am Router meist eigens lizenziert werden. | Macht mit Tablets und vielen Apps häufig Probleme. Laut Bekanntmachung „grundsätzlich nicht notwendig“ |
 
-Für die meisten Schulen ist der **DNS-Filter am Router** der übliche Weg. Technisch versierte Schüler können ihn unter Umständen umgehen. Die IT-Firma kann das über die Firewall erschweren.
+Quelle der Tabelle: Votum 2026, Kap. 7.7 f (S. 68–69) und Kap. 8.11 (Lizenz am Router), Bekanntmachung Nr. 2.6.4 (Proxy), [ALP: Webfilter in der Schule (PDF)](https://schulnetz.alp.dillingen.de/materialien/Webfilter_kurz.pdf).
+
+Laut Kultusministerium ist der **DNS-Filter am Router** am weitesten verbreitet ([KM: Schulnetz](https://www.km.bayern.de/gestalten/digitalisierung/datensicherheit/schulnetz)). Er lässt sich unter Umständen umgehen. Das kann über die Firewall erschwert werden (Votum Kap. 7.7 f).
 
 :::note Protokolle
-Eine umfassende Aufzeichnung, wer welche Seite aufruft, ist laut Bekanntmachung grundsätzlich nicht notwendig. Wird doch protokolliert, muss das datenschutzrechtlich geprüft sein. Das ist ein Fall für Schulleitung und Datenschutzbeauftragten.
+Eine umfassende Aufzeichnung, wer welche Seite aufruft, ist laut Bekanntmachung grundsätzlich nicht notwendig (Nr. 2.6.4). Wird doch protokolliert, muss das datenschutzrechtlich geprüft sein. *Aus Sicht des Autors* ist das ein Fall für Schulleitung und Datenschutzbeauftragten.
 :::
 
 ## Nutzungsdauer (laut Votum)
