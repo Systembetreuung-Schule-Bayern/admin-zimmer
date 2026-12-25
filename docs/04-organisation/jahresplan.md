@@ -9,6 +9,8 @@ description: "Was steht wann an? Jahresplan für Systembetreuer an Schulen in Ba
 
 Vieles in der Systembetreuung kommt jedes Jahr wieder. Wer die Termine kennt, wird nicht überrascht. Die Liste ist ein Gerüst: Was an der eigenen Schule nicht vorkommt oder nicht zum eigenen Aufgabenbereich gehört, wird gestrichen.
 
+Vieles davon erledigt ohnehin der **Sachaufwandsträger** bzw. die IT-Firma, z. B. Updates, Passwörter, Lizenzen und das Löschen alter Geräte. Dann genügt es, zum passenden Zeitpunkt nachzufragen, ob es erledigt ist. → [Wer macht was?](../03-finanzierung/sachaufwandstraeger.md)
+
 **Checkliste zum Ausdrucken:** [PDF herunterladen](pathname:///downloads/jahresplan-checkliste.pdf) · [Word-Datei herunterladen (zum Anpassen)](pathname:///downloads/jahresplan-checkliste.docx)
 
 :::note Vorschlag des Autors
