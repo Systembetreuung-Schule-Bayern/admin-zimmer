@@ -1,8 +1,10 @@
 ---
+slug: /bycs/viko
 title: "ByCS-ViKo: Videokonferenz einrichten"
-sidebar_position: 4.5
+sidebar_position: 5
 sidebar_label: "Videokonferenz (ViKo)"
 description: "ByCS-ViKo Schritt für Schritt: Raum erstellen, Eltern und Schüler einladen, Warteraum, Telefoneinwahl, App und Hilfe bei Problemen mit Kamera und Mikrofon."
+geprueft: 2026-12-25
 ---
 
 # ViKo: Videokonferenz der ByCS
@@ -98,7 +100,7 @@ Hilft nichts davon: [ByCS-Support](./probleme-loesen.md#support).
 
 ## Datenschutz {#datenschutz}
 
-* Die zentrale Videokonferenz des Freistaats ist laut Kultusministerium auch für Inhalte mit **hohem Schutzbedarf** geeignet. → [Dienstliche Werkzeuge](../08-software/dienstliche-werkzeuge.md)
+* Die zentrale Videokonferenz des Freistaats ist laut Kultusministerium auch für Inhalte mit **hohem Schutzbedarf** geeignet. → [Dienstliche Werkzeuge](../../08-software/dienstliche-werkzeuge.md)
 * Das KM empfiehlt: **neuer Raum pro Sitzung**, dazu Warteraum oder persönliche Links.
 * Die Verbindung ist verschlüsselt (Transportverschlüsselung, keine Ende-zu-Ende-Verschlüsselung). Die Server stehen in der EU bzw. im EWR.
 * Hochgeladene Dateien werden nach der Konferenz bzw. mit dem Löschen des Raums entfernt.

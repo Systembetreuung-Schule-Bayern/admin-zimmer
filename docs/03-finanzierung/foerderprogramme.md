@@ -3,6 +3,7 @@ title: "Förderprogramme für die Schul-IT in Bayern"
 sidebar_position: 2
 sidebar_label: "Förderprogramme"
 description: "Förderprogramme für Schul-IT, Computer, Tablets und iPads in Bayern: Vier-Säulen-Zuschuss ab 2027, SchulMobE, DigitalPakt 2.0."
+geprueft: 2026-12-25
 ---
 
 # Förderprogramme

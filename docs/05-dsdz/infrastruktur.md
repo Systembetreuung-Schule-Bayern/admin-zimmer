@@ -3,6 +3,7 @@ title: "DSDZ: WLAN, Laden, Bildübertragung"
 sidebar_position: 6
 sidebar_label: "WLAN, Laden, Bildübertragung"
 description: "DSDZ-Infrastruktur im Klassenzimmer: Internet und WLAN für 1:1-Klassen, Ladekonzepte und drahtlose Bildübertragung mit AirPlay, Miracast und Google Cast."
+geprueft: 2026-12-20
 ---
 
 # WLAN, Laden, Bildübertragung

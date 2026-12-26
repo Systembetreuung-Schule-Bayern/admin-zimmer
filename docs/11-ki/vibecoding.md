@@ -3,6 +3,7 @@ title: "Vibecoding in der Schule: Chancen, Risiken"
 sidebar_position: 5
 sidebar_label: "Vibecoding"
 description: "Vibecoding an der Schule: Programme mit KI erstellen ohne Programmierkenntnisse. Beispiele, Chancen, Risiken, Datenschutz und eine Anleitung."
+geprueft: 2026-12-22
 ---
 
 # Vibecoding: Programme mit KI selbst erstellen

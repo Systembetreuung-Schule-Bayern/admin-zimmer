@@ -3,6 +3,7 @@ title: "Aufgaben der Systembetreuung (KMBek 2025)"
 sidebar_position: 1
 sidebar_label: "Aufgaben (KMBek 2025)"
 description: "Aufgaben der pädagogischen Systembetreuung (IT-Betreuung) an Schulen in Bayern laut Bekanntmachung „System- und Anwenderbetreuung an Schulen“ vom 20.05.2025."
+geprueft: 2026-12-25
 ---
 
 # Aufgaben der pädagogischen Systembetreuung

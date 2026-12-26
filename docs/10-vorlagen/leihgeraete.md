@@ -3,6 +3,7 @@ title: "Übergabeprotokoll Laptop und Leihgeräte"
 sidebar_position: 5
 sidebar_label: "Leihgeräte und Lehrergeräte"
 description: "Übergabeprotokoll für Lehrergeräte als Word-Vorlage, Muster und Checkliste für Schülerleihgeräte: Laptops und Tablets an der Schule ausgeben."
+geprueft: 2026-12-25
 ---
 
 # Leihgeräte und Lehrergeräte ausgeben

@@ -3,6 +3,7 @@ title: "IT-Notfallplan für Schulen: Vorlage"
 sidebar_position: 9
 sidebar_label: "IT-Notfallplan"
 description: "IT-Notfallplan für die Schule als Vorlage (Word, PDF): Sofortschritte bei Virus oder Hackerangriff, Telefonliste, Datenpanne und Ausfall von Internet."
+geprueft: 2026-12-25
 ---
 
 # Vorlage: IT-Notfallplan

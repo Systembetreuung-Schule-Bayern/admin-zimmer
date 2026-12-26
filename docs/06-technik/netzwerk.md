@@ -3,6 +3,7 @@ title: "Schulnetzwerk und Serverraum"
 sidebar_position: 3
 sidebar_label: "Netzwerk und Serverraum"
 description: "Schulnetz in Bayern: Trennung von Verwaltungs- und Unterrichtsnetz, Webfilter und Jugendschutz, Nutzungsdauer der Komponenten, Serverraum."
+geprueft: 2026-12-13
 ---
 
 # Netzwerk und Serverraum

@@ -1,8 +1,10 @@
 ---
+slug: /bycs/probleme-loesen
 title: "ByCS funktioniert nicht: schnelle Hilfe"
-sidebar_position: 1.5
+sidebar_position: 1
 sidebar_label: "Probleme lösen"
 description: "ByCS-Passwort vergessen, 4-Wort-Schlüssel weg, Messenger oder Drive funktioniert nicht: schnelle Hilfe für Lehrkräfte und Systembetreuung in Bayern."
+geprueft: 2026-12-25
 ---
 
 # ByCS funktioniert nicht: schnelle Hilfe
@@ -108,9 +110,9 @@ Quelle: [ByCS: FAQ zu Drive](https://www.bycs.de/hilfe-und-tutorials/cloudspeich
 | **Alle Lehrkräfte** | 089 95 44 55 44, Mo bis Fr 6 bis 22 Uhr, Sa 10 bis 18 Uhr, oder support@bycs.de |
 | **Nur ByCS-Admins** | 089 660677071 |
 
-Quelle: [Kontaktbrief des ISB, Juli 2026 (PDF)](https://www.bycs.de/medien/administration/kontaktbrief_bycs_it-service-management_juli_2026.pdf)
+Quelle: [ByCS: Persönlicher Support](https://www.bycs.de/hilfe-und-tutorials/persoenlicher-bycs-support/index.html) (Lehrkräfte), [Kontaktbrief des ISB, Juli 2026 (PDF)](https://www.bycs.de/medien/administration/kontaktbrief_bycs_it-service-management_juli_2026.pdf) (ByCS-Admins)
 
-*Tipp des Autors:* In die Meldung gehören: Was passiert genau, seit wann, welches Gerät, welcher Browser oder welche Programmversion, ein Screenshot (ohne Passwörter). Für Meldungen aus dem Kollegium gibt es die [Vorlage Störungsmeldung](../10-vorlagen/stoerungsmeldung.md).
+*Tipp des Autors:* In die Meldung gehören: Was passiert genau, seit wann, welches Gerät, welcher Browser oder welche Programmversion, ein Screenshot (ohne Passwörter). Für Meldungen aus dem Kollegium gibt es die [Vorlage Störungsmeldung](../../10-vorlagen/stoerungsmeldung.md).
 
 ---
 
@@ -118,4 +120,5 @@ Quelle: [Kontaktbrief des ISB, Juli 2026 (PDF)](https://www.bycs.de/medien/admin
 * [ByCS: Passwort zurücksetzen](https://www.bycs.de/hilfe-und-tutorials/administration/passwort-zuruecksetzen/index.html) · [Passwort für eine ganze Klasse](https://www.bycs.de/hilfe-und-tutorials/administration/passwort-fuer-eine-ganze-klasse-oder-mehrere-lernende-vergeben/index.html) · [Zugangsdaten erhalten](https://www.bycs.de/hilfe-und-tutorials/administration/zugangsdaten-fuer-die-bayerncloud-schule-erhalten/index.html)
 * [ByCS: Plakat Passwortprobleme (PDF)](https://www.bycs.de/medien/administration/bycs-plakat-passwortprobleme-beheben.pdf)
 * [ByCS: FAQ zum Messenger](https://www.bycs.de/hilfe-und-tutorials/messenger/faq-zum-messenger/index.html) · [FAQ zu Drive](https://www.bycs.de/hilfe-und-tutorials/cloudspeicher/faq-zu-drive/index.html)
+* [ByCS: Persönlicher Support](https://www.bycs.de/hilfe-und-tutorials/persoenlicher-bycs-support/index.html)
 * [ISB: Kontaktbrief ByCS IT-Service-Management, Juli 2026 (PDF)](https://www.bycs.de/medien/administration/kontaktbrief_bycs_it-service-management_juli_2026.pdf)

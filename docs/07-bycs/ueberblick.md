@@ -1,7 +1,8 @@
 ---
 sidebar_position: 1
 sidebar_label: "Überblick und Support"
-description: "BayernCloud Schule (ByCS, früher mebis) im Überblick: Dienste, Support-Telefon und Hilfe für ByCS-Admins."
+description: "BayernCloud Schule (ByCS, früher mebis) im Überblick: Dienste, Support-Telefon und Wegweiser für Lehrkräfte und ByCS-Admins."
+geprueft: 2026-12-26
 ---
 
 # BayernCloud Schule (ByCS): Überblick
@@ -10,16 +11,23 @@ Die ByCS ist die zentrale Plattform des Freistaats für alle Schulen. Alle Nutze
 
 ---
 
+## Wo geht es weiter?
+
+* **[Für Lehrkräfte](./1-lehrkraefte/index.md):** Passwort vergessen, Dienst-E-Mail, Lernplattform, Drive und Videokonferenz
+* **[Für ByCS-Admins](./2-admins/index.md):** Admin werden, Konten anlegen, Schuljahreswechsel, Dienste einrichten
+
+---
+
 ## Die Dienste
 
 | Dienst | Wofür? |
 | :--- | :--- |
-| **[Lernplattform](./lernplattform.md)** (früher „mebis Lernplattform“) | Kurse, Aufgaben, Materialien |
+| **[Lernplattform](./1-lehrkraefte/lernplattform.md)** (früher „mebis Lernplattform“) | Kurse, Aufgaben, Materialien |
 | **Board** | Digitale Tafel |
-| **[Drive](./drive.md)** (mit integriertem Office) | Dateiablage und gemeinsames Bearbeiten |
+| **[Drive](./1-lehrkraefte/drive.md)** (mit integriertem Office) | Dateiablage und gemeinsames Bearbeiten |
 | **Messenger** | Dienstliche Kommunikation, Ende-zu-Ende-verschlüsselt |
-| **[Videokonferenz (ViKo)](./viko.md)** | Unterricht, Konferenzen, Elterngespräche |
-| **[Dienst-E-Mail](./dienst-e-mail.md)** | Dienstliches Postfach für Lehrkräfte |
+| **[Videokonferenz (ViKo)](./1-lehrkraefte/viko.md)** | Unterricht, Konferenzen, Elterngespräche |
+| **[Dienst-E-Mail](./1-lehrkraefte/dienst-e-mail.md)** | Dienstliches Postfach für Lehrkräfte |
 | **Mediathek, teachSHARE, Tube** | Medien und Unterrichtsmaterial |
 | **Kurzlinks** | QR-Codes und kurze URLs |
 
@@ -33,27 +41,23 @@ Neu zum Schuljahr 2026/27 sind laut [Kontaktbrief des ISB, Juli 2026 (PDF)](http
 
 ## Etwas funktioniert nicht?
 
-Passwort vergessen, 4-Wort-Schlüssel weg, Drive gleicht nicht ab: Die häufigsten Fälle stehen unter **[Probleme lösen](./probleme-loesen.md)**, auch als Aushang fürs Lehrerzimmer.
+Passwort vergessen, 4-Wort-Schlüssel weg, Drive gleicht nicht ab: Die häufigsten Fälle stehen unter **[Probleme lösen](./1-lehrkraefte/probleme-loesen.md)**, auch als Aushang fürs Lehrerzimmer.
 
 ---
 
-## Hilfe für ByCS-Admins
+## Support
 
-Wie man die Rolle bekommt, steht unter [ByCS-Admin werden](./admin-werden.md).
+| Wer? | Kontakt |
+| :--- | :--- |
+| **Alle Lehrkräfte** | 089 95 44 55 44, Mo bis Fr 6 bis 22 Uhr, Sa 10 bis 18 Uhr, oder support@bycs.de |
+| **Nur ByCS-Admins** | 089 660677071, weitere Wege unter [Hilfe für ByCS-Admins](./2-admins/admin-werden.md#hilfe) |
 
-* **E-Mail-Support:** support@bycs.de. Mit **„ByCS-Administration“** im Betreff wird die Anfrage bevorzugt bearbeitet.
-* **Telefon nur für ByCS-Admins:** 089 660677071 (für dringende Fragen zur Nutzerdatenpflege)
-* **Anleitungen:** Bereich „ByCS-Admins“ auf [bycs.de](https://www.bycs.de)
-* **Selbstlernkurs für ByCS-Admins:** [bycs.link/Zertifikatskurs-neu](https://bycs.link/Zertifikatskurs-neu)
-* **Online-Sprechstunde der ALP:** täglich, Anmeldung über FIBS: [bycs.link/Admin-Sprechstunde](https://bycs.link/Admin-Sprechstunde)
-* **Austausch:** schule.digital-Community
-
-:::note Stand
-Angaben laut Kontaktbrief des ISB vom 20.07.2026. Telefonnummern und Links ändern sich gelegentlich. Im Zweifel gilt der aktuelle Stand auf bycs.de.
-:::
+Quelle: [ByCS: Persönlicher Support](https://www.bycs.de/hilfe-und-tutorials/persoenlicher-bycs-support/index.html) (Lehrkräfte), [Kontaktbrief des ISB, Juli 2026 (PDF)](https://www.bycs.de/medien/administration/kontaktbrief_bycs_it-service-management_juli_2026.pdf) (ByCS-Admins). Telefonnummern ändern sich gelegentlich. Im Zweifel gilt der aktuelle Stand auf bycs.de.
 
 ---
 
 **Alle Quellen:**
+* [ByCS: Persönlicher Support](https://www.bycs.de/hilfe-und-tutorials/persoenlicher-bycs-support/index.html)
+* [ByCS: FAQ zum Messenger](https://www.bycs.de/hilfe-und-tutorials/messenger/faq-zum-messenger/index.html) (Ende-zu-Ende-Verschlüsselung)
 * [KM: BayernCloud Schule](https://www.km.bayern.de/gestalten/digitalisierung/Digitale-Bildungsinfrastruktur-an-Schulen/bayerncloud-schule)
 * [ISB: Kontaktbrief ByCS IT-Service-Management, Juli 2026 (PDF)](https://www.bycs.de/medien/administration/kontaktbrief_bycs_it-service-management_juli_2026.pdf)

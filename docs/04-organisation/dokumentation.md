@@ -2,6 +2,7 @@
 sidebar_position: 2
 sidebar_label: "IT-Dokumentation"
 description: "Was eine IT-Dokumentation an Grund- und Mittelschulen enthalten sollte und wo sie sicher abgelegt wird."
+geprueft: 2026-12-25
 ---
 
 # IT-Dokumentation der Schule

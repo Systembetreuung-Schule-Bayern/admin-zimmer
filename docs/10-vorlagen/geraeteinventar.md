@@ -3,6 +3,7 @@ title: "Geräteliste für die Schule: Excel-Vorlage"
 sidebar_position: 3
 sidebar_label: "Geräteinventar"
 description: "Geräteliste für die Schul-IT als Excel-Vorlage: Inventar mit Auswahllisten, Garantie-Ampel und Übersicht, dazu Tipps zum Aktuellhalten."
+geprueft: 2026-12-25
 ---
 
 # Vorlage: Geräteinventar

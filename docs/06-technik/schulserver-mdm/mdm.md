@@ -3,6 +3,7 @@ title: "MDM, Apple School Manager, Jamf School"
 sidebar_position: 6
 sidebar_label: "MDM: Geräte zentral verwalten"
 description: "MDM an Schulen: Apple School Manager und Jamf School im Alltag. Apps beschaffen, jährliche Verlängerungen, iPad richtig aus der Verwaltung entfernen."
+geprueft: 2026-12-20
 ---
 
 # MDM: Geräte zentral verwalten

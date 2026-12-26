@@ -3,6 +3,7 @@ title: "Erste Schritte als Systembetreuer"
 sidebar_position: 1
 sidebar_label: "Erste Schritte im Amt"
 description: "Neu als Systembetreuer an einer Grund- oder Mittelschule in Bayern? Die ersten Schritte nach der Amtsübernahme."
+geprueft: 2026-12-25
 ---
 
 # Erste Schritte nach Amtsübernahme

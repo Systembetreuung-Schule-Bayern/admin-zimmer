@@ -3,6 +3,7 @@ title: "IT-Nutzungsordnung an Schulen"
 sidebar_position: 4
 sidebar_label: "IT-Nutzung und Nutzungsordnung"
 description: "Hinweise zur Nutzung der IT-Infrastruktur an bayerischen Schulen: Nutzungsordnung, Netztrennung, Haftung, Schulhomepage."
+geprueft: 2026-12-13
 ---
 
 # IT-Nutzung und Nutzungsordnung

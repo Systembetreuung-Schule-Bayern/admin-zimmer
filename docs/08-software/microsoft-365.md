@@ -3,6 +3,7 @@ title: "Microsoft 365 an Schulen in Bayern"
 sidebar_position: 2
 sidebar_label: "Microsoft 365"
 description: "Microsoft 365 an bayerischen Grund- und Mittelschulen: Härtung, Lizenzen und was die Systembetreuung beachten muss."
+geprueft: 2026-12-13
 ---
 
 # Microsoft 365

@@ -220,6 +220,25 @@ body {
   color: var(--ifm-color-primary);
 }
 
+/* Untermenü im Themen-Menü (z. B. ByCS), auch im mobilen Menü */
+.dropdown__link.az-untermenue,
+.menu__link.az-untermenue {
+  margin-left: 1rem;
+  padding-block: 0.3rem;
+  font-size: 0.86rem;
+  color: var(--az-muted);
+}
+
+.dropdown__link.az-untermenue:hover,
+.menu__link.az-untermenue:hover {
+  color: var(--az-ink);
+}
+
+.dropdown__link--active.az-untermenue,
+.menu__link--active.az-untermenue {
+  color: var(--ifm-color-primary);
+}
+
 /* Hell/Dunkel-Schalter */
 .navbar button[class*='toggleButton'] {
   border-radius: 8px;
@@ -452,6 +471,17 @@ html[data-theme='dark'] {
   border-top: 1px solid var(--az-line);
   background: none;
   height: 0;
+}
+
+/* „Zuletzt geprüft am …“ direkt unter der Überschrift (src/theme/MDXComponents.js) */
+.markdown h1:first-child:has(+ .az-geprueft) {
+  margin-bottom: 0.8rem;
+}
+
+.markdown .az-geprueft {
+  margin-bottom: 1.5rem;
+  font-size: 0.86rem;
+  color: var(--az-muted);
 }
 
 /* Zitate: nur Linie, keine Box */

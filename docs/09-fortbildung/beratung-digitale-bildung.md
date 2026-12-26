@@ -2,6 +2,7 @@
 sidebar_position: 2
 sidebar_label: "Beratung digitale Bildung (iBdB, mBdB)"
 description: "Beratung digitale Bildung (Medienberatung) in Bayern: Aufgaben von iBdB und mBdB, Zuständigkeit für Grund- und Mittelschulen, Voraussetzungen."
+geprueft: 2026-12-13
 ---
 
 # Beratung digitale Bildung

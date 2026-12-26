@@ -3,7 +3,7 @@
 // Neues Kapitel: hier eintragen (ordner = Ordnername in docs/ ohne Nummer, z. B. 'technik').
 import {
   Flag, Scale, Wallet, KanbanSquare, Tablet, Router, Cloud, AppWindow, GraduationCap, FileText, Sparkles,
-  MessagesSquare, KeyRound, Eye, Contact, Wrench, ShieldCheck,
+  MessagesSquare, KeyRound, Eye, Contact, Wrench, ShieldCheck, ClipboardList,
 } from 'lucide-react';
 
 export const KAPITEL = [
@@ -75,6 +75,16 @@ export const SITUATIONEN = [
       {titel: 'Microsoft 365', text: 'Was das Kultusministerium verlangt', to: '/software/microsoft-365'},
       {titel: 'Datenschutz', text: 'Rechtsgrundlagen, Berechtigungen, private Geräte', to: '/rolle-recht/datenschutz'},
       {titel: 'ChatGPT und andere KI', text: 'Freigabe, Daten und Regeln', to: '/ki/externe-ki'},
+    ],
+  },
+  {
+    id: 'vorlage', Icon: ClipboardList, reiter: 'Ich brauche eine Vorlage', titel: 'Vorlagen zum Herunterladen',
+    text: 'Viele als Word, PDF oder Excel, zum Anpassen an die eigene Schule.',
+    links: [
+      {titel: 'Alle Vorlagen und Checklisten', text: 'Übersicht mit direktem Download', to: '/category/vorlagen-und-checklisten'},
+      {titel: 'Übergabe-Checkliste', text: 'Amt übernehmen: Zugänge, Unterlagen, offene Fragen', to: '/vorlagen/uebergabe'},
+      {titel: 'Geräteliste', text: 'Excel-Datei mit Auswahllisten und Garantie-Ampel', to: '/vorlagen/geraeteinventar'},
+      {titel: 'Jahresplan', text: 'Was im Schuljahr wann ansteht', to: '/organisation/jahresplan'},
     ],
   },
 ];

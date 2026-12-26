@@ -3,6 +3,7 @@ title: "Lehrerdienstgeräte in Bayern"
 sidebar_position: 6
 sidebar_label: "Lehrerdienstgeräte"
 description: "Lehrerdienstgeräte (Laptops, Tablets) an Schulen in Bayern: Ausgabe, Weisungsrecht, Haftung und was die Systembetreuung dabei übernimmt."
+geprueft: 2026-12-25
 ---
 
 # Lehrerdienstgeräte

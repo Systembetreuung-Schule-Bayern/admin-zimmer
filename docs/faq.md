@@ -3,6 +3,7 @@ title: "Häufige Fragen zur Systembetreuung"
 sidebar_position: 0.5
 sidebar_label: "Häufige Fragen"
 description: "Häufige Fragen zur Systembetreuung an Grund- und Mittelschulen in Bayern: Anrechnungsstunden, Aufgaben, Finanzierung, ByCS, DSDZ, Datenschutz."
+geprueft: 2026-12-20
 ---
 
 # Häufige Fragen
@@ -134,16 +135,16 @@ In der Regel per Import aus der ASV, dem Schulverwaltungsprogramm, in dem die Sc
 
 → [ByCS: Checkliste für ByCS-Admins zum Schuljahresanfang (PDF)](https://www.bycs.de/medien/administration/checkliste-bycs-admin-schuljahresanfang.pdf)
 
-Mehr dazu: [Konten und Schuljahreswechsel](./07-bycs/konten-import.md)
+Mehr dazu: [Konten und Schuljahreswechsel](./07-bycs/2-admins/konten-import.md)
 
 </details>
 
 <details id="wen-rufe-ich-bei-bycs-problemen-an">
 <summary>Wen rufe ich bei ByCS-Problemen an?</summary>
 
-Für ByCS-Admins gibt es eine eigene Telefonnummer und den E-Mail-Support (support@bycs.de, im Betreff „ByCS-Administration“).
+Für ByCS-Admins gibt es eine eigene Telefonnummer und den E-Mail-Support (support@bycs.de, in der E-Mail als Anfrage der ByCS-Administration kennzeichnen). Alle anderen Lehrkräfte erreichen den Support unter 089 95 44 55 44.
 
-→ [Kontaktbrief des ISB mit allen Nummern, Juli 2026 (PDF)](https://www.bycs.de/medien/administration/kontaktbrief_bycs_it-service-management_juli_2026.pdf)
+→ [ByCS: Persönlicher Support](https://www.bycs.de/hilfe-und-tutorials/persoenlicher-bycs-support/index.html) · [Kontaktbrief des ISB für ByCS-Admins, Juli 2026 (PDF)](https://www.bycs.de/medien/administration/kontaktbrief_bycs_it-service-management_juli_2026.pdf)
 
 Mehr dazu: [ByCS-Überblick](./07-bycs/ueberblick.md)
 
@@ -167,7 +168,7 @@ Eine Lehrkraft kann es in der ByCS-Administration zurücksetzen: Schüler suchen
 
 → [ByCS: Passwort zurücksetzen](https://www.bycs.de/hilfe-und-tutorials/administration/passwort-zuruecksetzen/index.html)
 
-Mehr dazu: [ByCS-Probleme lösen](./07-bycs/probleme-loesen.md)
+Mehr dazu: [ByCS-Probleme lösen](./07-bycs/1-lehrkraefte/probleme-loesen.md)
 
 </details>
 
@@ -178,7 +179,7 @@ Nein. Das Postfach lässt sich nur im Browser öffnen, andere E-Mail-Programme s
 
 → [ByCS: FAQ zu Dienst-E-Mail](https://www.bycs.de/hilfe-und-tutorials/e-mail/faq-zu-dienst-e-mail/index.html)
 
-Mehr dazu: [Dienst-E-Mail](./07-bycs/dienst-e-mail.md)
+Mehr dazu: [Dienst-E-Mail](./07-bycs/1-lehrkraefte/dienst-e-mail.md)
 
 </details>
 
@@ -189,7 +190,7 @@ Den Zertifikatskurs der ALP Dillingen machen (Selbstlernkurs, Anmeldung über FI
 
 → [ByCS: Fortbildungsangebote für ByCS-Admins](https://www.bycs.de/hilfe-und-tutorials/administration/fortbildungsangebote-fuer-bycs-admins/index.html)
 
-Mehr dazu: [ByCS-Admin werden](./07-bycs/admin-werden.md)
+Mehr dazu: [ByCS-Admin werden](./07-bycs/2-admins/admin-werden.md)
 
 </details>
 

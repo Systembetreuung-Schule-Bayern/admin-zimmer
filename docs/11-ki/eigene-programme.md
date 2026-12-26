@@ -3,6 +3,7 @@ title: "Eigene Programme in der Schule betreiben"
 sidebar_position: 6
 sidebar_label: "Eigene Programme sicher betreiben"
 description: "Selbst gebaute oder mit KI programmierte Programme an der Schule sicher betreiben: lokal im Schulnetz, ohne externe KI, mit Zugangsschutz und Checkliste."
+geprueft: 2026-12-22
 ---
 
 # Eigene Programme sicher betreiben
@@ -88,7 +89,7 @@ Auch auf einem Rechner in der Schule gilt die DSGVO. Verarbeitet das Programm pe
 * Die Schule ist täglich darauf angewiesen.
 * Niemand kann die Pflege übernehmen, wenn die Person geht, die es gebaut hat.
 
-Oft reicht auch ein Werkzeug, das es schon gibt: eine Umfrage oder ein Board in der [ByCS](../07-bycs/ueberblick.md), ein [Ticketsystem](../04-organisation/ticketsystem.md) oder eine geteilte Tabelle in [ByCS Drive](../07-bycs/drive.md).
+Oft reicht auch ein Werkzeug, das es schon gibt: eine Umfrage oder ein Board in der [ByCS](../07-bycs/ueberblick.md), ein [Ticketsystem](../04-organisation/ticketsystem.md) oder eine geteilte Tabelle in [ByCS Drive](../07-bycs/1-lehrkraefte/drive.md).
 
 ---
 

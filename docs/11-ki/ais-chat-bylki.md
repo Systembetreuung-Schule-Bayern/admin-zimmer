@@ -3,6 +3,7 @@ title: "AIS.chat (früher telli) und ByLKI"
 sidebar_position: 3
 sidebar_label: "AIS.chat und ByLKI"
 description: "AIS.chat, der kostenlose Chatbot für Schulen (früher telli), über VIDIS freischalten, und ByLKI, die Fortbildungs-KI für Lehrkräfte in Bayern."
+geprueft: 2026-12-22
 ---
 
 # AIS.chat und ByLKI

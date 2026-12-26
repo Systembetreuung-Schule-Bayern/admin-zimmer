@@ -3,6 +3,7 @@ title: "ChatGPT und Co. in der Schule: Regeln"
 sidebar_position: 4
 sidebar_label: "Regeln für ChatGPT und andere"
 description: "Dürfen Lehrkräfte in Bayern ChatGPT, Claude oder Gemini nutzen? Freigabe, personenbezogene Daten, Vertrag, Noten, Urheberrecht und EU-KI-Verordnung."
+geprueft: 2026-12-22
 ---
 
 # Regeln für ChatGPT und andere KI-Dienste

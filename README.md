@@ -94,4 +94,11 @@ Nach jeder Veröffentlichung meldet der Workflow neue, geänderte und entfernte 
 
 Bei neuen Seiten im Frontmatter immer `title` (aussagekräftig, mit Bezug zu Schule/Bayern, höchstens 44 Zeichen, damit der Seitentitel samt „ | Systembetreuung kompakt“ unter 70 Zeichen bleibt) und `description` (etwa 100 bis 160 Zeichen) setzen. Längere Werte werden in der Trefferliste abgeschnitten, und die Seitenprüfung der Bing Webmaster Tools markiert sie.
 
+## „Zuletzt geprüft“ und „Was ist neu“
+
+- Jede Inhaltsseite braucht im Frontmatter `geprueft: JJJJ-MM-TT`. Das Datum erscheint unter der Überschrift. Fehlt es, bricht der Build ab.
+- Das Datum nur dann ändern, wenn die **ganze** Seite mit ihren Quellen verglichen wurde (bei reinen Praxisseiten: vollständig durchgesehen). Kleine Textänderungen ändern es nicht. Wurden Abschnitte zu verschiedenen Zeiten geprüft, gilt das ältere Datum.
+- Neue Seiten, neue Vorlagen und inhaltliche Korrekturen in `docs/was-ist-neu.md` oben eintragen.
+- „Fehler melden“ in der Fußzeile: Adresse in `docusaurus.config.js`, Betreff und Text in `src/theme/Footer/LinkItem`.
+
 Hinweis: `robots.txt` wird von Suchmaschinen nur im Hauptverzeichnis einer Domain gelesen. Sie wirkt also erst mit der eigenen Domain.

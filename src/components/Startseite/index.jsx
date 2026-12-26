@@ -283,10 +283,16 @@ function Hinweise() {
           Die Kapitel sind bereits weitgehend mit Inhalten gefüllt und werden fortlaufend ergänzt
           und aktualisiert. Hinweise, Korrekturen und Ergänzungen sind willkommen.
         </p>
-        <Link className={styles.kontaktLink} to="/impressum">
-          Kontakt
-          <ArrowUpRight size={16} aria-hidden="true" />
-        </Link>
+        <div className={styles.kontaktLinks}>
+          <Link className={styles.kontaktLink} to="/was-ist-neu">
+            Was ist neu
+            <ArrowUpRight size={16} aria-hidden="true" />
+          </Link>
+          <Link className={styles.kontaktLink} to="/impressum">
+            Kontakt
+            <ArrowUpRight size={16} aria-hidden="true" />
+          </Link>
+        </div>
       </div>
     </section>
   );

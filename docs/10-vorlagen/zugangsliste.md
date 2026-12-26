@@ -2,6 +2,7 @@
 sidebar_position: 2
 sidebar_label: "Zugangsliste"
 description: "Vorlage für eine Liste der Administrator-Zugänge an der Schule."
+geprueft: 2026-12-25
 ---
 
 # Vorlage: Zugangsliste
