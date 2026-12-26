@@ -3,6 +3,7 @@ title: "Handynutzung an Schulen in Bayern"
 sidebar_position: 5
 sidebar_label: "Handynutzung"
 description: "Handyverbot an Schulen in Bayern? Was Art. 56 BayEUG regelt: Jahrgangsstufen 1 bis 7, ab Jahrgangsstufe 8, Unterricht, Pause und Einbehalten des Geräts."
+geprueft: 2026-12-25
 ---
 
 # Handynutzung an der Schule

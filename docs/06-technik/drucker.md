@@ -3,6 +3,7 @@ title: "Drucker an Schulen"
 sidebar_position: 7
 sidebar_label: "Drucker"
 description: "Drucker an Schulen: Empfehlungen aus dem Votum."
+geprueft: 2026-12-13
 ---
 
 # Drucker

@@ -1,8 +1,10 @@
 ---
+slug: /bycs/konten-import
 title: "ByCS: Konten, Rollen und Schuljahreswechsel"
 sidebar_position: 2
 sidebar_label: "Konten und Schuljahreswechsel"
 description: "Benutzerkonten in der ByCS anlegen: ASV-Import, Rollen und Checkliste für den Schuljahresanfang."
+geprueft: 2026-12-25
 ---
 
 # Konten, Rollen und Schuljahreswechsel
@@ -36,7 +38,7 @@ Quelle: [ByCS: FAQ zur Administration](https://www.bycs.de/hilfe-und-tutorials/a
 
 Quelle: [ByCS: FAQ zur Administration](https://www.bycs.de/hilfe-und-tutorials/administration/faq-zur-administration/index.html), [Passwörter und Accountbriefe erstellen](https://www.bycs.de/hilfe-und-tutorials/administration/neue-passwoerter-und-accountbriefe-fuer-neue-nutzende-erstellen/index.html)
 
-Kommt jemand nicht ins Konto: [Probleme lösen](./probleme-loesen.md)
+Kommt jemand nicht ins Konto: [Probleme lösen](../1-lehrkraefte/probleme-loesen.md)
 
 ---
 

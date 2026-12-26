@@ -3,6 +3,7 @@ title: "Schulplattformen wie IServ im Überblick"
 sidebar_position: 3
 sidebar_label: "Schulplattformen (z. B. IServ)"
 description: "Was Schulplattformen wie IServ im Unterrichtsnetz leisten, was das Votum zu Gesamtlösungen sagt und was die ByCS bereits abdeckt."
+geprueft: 2026-12-20
 ---
 
 # Schulplattformen (z. B. IServ)

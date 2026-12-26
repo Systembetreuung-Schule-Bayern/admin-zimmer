@@ -3,6 +3,7 @@ title: "DSDZ: Förderung und Gerätekauf"
 sidebar_position: 3
 sidebar_label: "Förderung und Gerätekauf"
 description: "DSDZ-Zuschuss kompakt: 350 Euro, was förderfähig ist, Fristen für den Förderantrag, Kaufwege, Verlust, Schulwechsel, Hilfe bei knappem Geld und Hotline."
+geprueft: 2026-12-25
 ---
 
 # Förderung und Gerätekauf

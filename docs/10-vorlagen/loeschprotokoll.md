@@ -3,6 +3,7 @@ title: "Alte Schulgeräte löschen: Löschprotokoll"
 sidebar_position: 10
 sidebar_label: "Löschprotokoll"
 description: "Alte Tablets, Laptops und PCs der Schule sicher löschen: welche Methode für welches Gerät reicht, dazu ein Löschprotokoll als Vorlage (Word, PDF)."
+geprueft: 2026-12-25
 ---
 
 # Vorlage: Löschprotokoll für alte Geräte

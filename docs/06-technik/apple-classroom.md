@@ -3,6 +3,7 @@ title: "Apple Classroom und Apple TV einrichten"
 sidebar_position: 5.5
 sidebar_label: "Apple Classroom und Apple TV"
 description: "Apple Classroom in der Schule einrichten, Schüler erscheinen offline, Apple TV fürs Klassenzimmer: Voraussetzungen, Schritte und Hilfe bei Problemen."
+geprueft: 2026-12-25
 ---
 
 # Apple Classroom und Apple TV

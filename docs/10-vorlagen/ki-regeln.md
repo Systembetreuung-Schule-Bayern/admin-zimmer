@@ -3,6 +3,7 @@ title: "KI-Regeln für die Schule: Vorlage"
 sidebar_position: 8
 sidebar_label: "KI-Regeln"
 description: "KI-Regeln für Schüler und Lehrkräfte als Vorlage (Word, PDF): erlaubte Dienste, persönliche Daten, Kennzeichnung, Proben. Für Schulen in Bayern."
+geprueft: 2026-12-25
 ---
 
 # Vorlage: KI-Regeln für die Schule

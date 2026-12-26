@@ -2,6 +2,7 @@
 sidebar_position: 1
 sidebar_label: "Ticketsystem"
 description: "Ein Ticketsystem für die Systembetreuung einführen: Möglichkeiten von Zettel bis Schulserver, Vor- und Nachteile."
+geprueft: 2026-12-25
 ---
 
 # Ticketsystem und Meldungen

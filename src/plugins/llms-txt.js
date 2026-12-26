@@ -19,8 +19,9 @@ const ABSCHNITTE = [
   ['vorlagen', 'Vorlagen und Checklisten'],
   ['faq', 'Häufige Fragen'],
 ];
-// /einstieg/uebergabe-checkliste ist eine Kopie von /vorlagen/uebergabe
-const AUSGESCHLOSSEN = ['/', '/search', '/404.html', '/impressum', '/datenschutz', '/einstieg/uebergabe-checkliste'];
+// /einstieg/uebergabe-checkliste ist eine Kopie von /vorlagen/uebergabe,
+// /bycs/fuer-… sind reine Linklisten
+const AUSGESCHLOSSEN = ['/', '/search', '/404.html', '/impressum', '/datenschutz', '/einstieg/uebergabe-checkliste', '/bycs/fuer-lehrkraefte', '/bycs/fuer-admins'];
 
 function entschluesseln(text) {
   return text

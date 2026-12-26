@@ -3,6 +3,7 @@ title: "iPad-Regeln für die Schule: Vorlage"
 sidebar_position: 7
 sidebar_label: "iPad-Regeln"
 description: "iPad-Regeln für die Klasse als Vorlage (Word, PDF): Unterricht, Pause, Fotos, Defekte. Dazu, was die Nutzungsordnung in Bayern regeln muss."
+geprueft: 2026-12-25
 ---
 
 # Vorlage: iPad-Regeln für die Klasse

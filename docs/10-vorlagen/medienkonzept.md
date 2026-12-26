@@ -3,6 +3,7 @@ title: "Medienkonzept Schule Bayern: Vorlage"
 sidebar_position: 6
 sidebar_label: "Medienkonzept-Gerüst"
 description: "Medienkonzept für Grundschule und Mittelschule in Bayern: Word-Vorlage mit Mediencurriculum, Fortbildungsplanung und Ausstattungsplan zum Ausfüllen."
+geprueft: 2026-12-25
 ---
 
 # Gerüst: Medienkonzept

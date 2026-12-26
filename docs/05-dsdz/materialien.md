@@ -3,6 +3,7 @@ title: "DSDZ: Offizielle Materialien und Links"
 sidebar_position: 8
 sidebar_label: "Offizielle Materialien"
 description: "Alle offiziellen DSDZ-Quellen an einem Ort: KM-Seiten, Bekanntmachung, Praxisleitfaden und ALP-Materialien zu MDM, Laden und Bildübertragung."
+geprueft: 2026-12-20
 ---
 
 # Offizielle Materialien und Links

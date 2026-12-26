@@ -3,6 +3,7 @@ title: "Schulserver betreiben: Updates und Backups"
 sidebar_position: 5
 sidebar_label: "Server im Schulhaus betreiben"
 description: "Was für jeden Server im Schulhaus gilt: Garantie und Nutzungsdauer, gebrauchte Server, Patchmanagement, Virenschutz und Backups nach dem Votum."
+geprueft: 2026-12-20
 ---
 
 # Server im Schulhaus betreiben

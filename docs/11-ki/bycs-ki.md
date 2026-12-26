@@ -3,6 +3,7 @@ title: "KI in der ByCS-Lernplattform einrichten"
 sidebar_position: 2
 sidebar_label: "KI in der ByCS"
 description: "KI in der BayernCloud Schule: freischalten, Modelle und Limits einstellen, KI-Kontrollzentrum im Kurs, Regeln nach Jahrgangsstufe und Datenschutz."
+geprueft: 2026-12-22
 ---
 
 # KI in der ByCS-Lernplattform

@@ -3,6 +3,7 @@ title: "Schulserver oder Schulplattform nötig?"
 sidebar_position: 4
 sidebar_label: "Braucht die Schule eine Schulplattform?"
 description: "Entscheidungshilfe: wann eine Schulplattform sinnvoll ist, wann nicht, und welche Fragen vorher mit dem Sachaufwandsträger zu klären sind."
+geprueft: 2026-12-20
 ---
 
 # Braucht die Schule eine Schulplattform?

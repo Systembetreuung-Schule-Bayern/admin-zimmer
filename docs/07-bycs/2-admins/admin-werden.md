@@ -1,8 +1,10 @@
 ---
+slug: /bycs/admin-werden
 title: "ByCS-Admin werden: Zertifikat und Rolle"
-sidebar_position: 1.7
+sidebar_position: 1
 sidebar_label: "ByCS-Admin werden"
 description: "ByCS-Admin an einer Schule in Bayern werden: Zertifikatskurs, Rolle durch die Schulleitung, Aufgaben, Hotline und wie viele Admins sinnvoll sind."
+geprueft: 2026-12-25
 ---
 
 # ByCS-Admin werden
@@ -38,13 +40,13 @@ Quelle der Antworten: [ByCS: FAQ zur Administration](https://www.bycs.de/hilfe-u
 In der Regel **zwei**, damit es eine Vertretung gibt. Je nach Größe der Schule werden bis zu fünf empfohlen.
 
 **Gibt es dafür Anrechnungsstunden?**
-Das entscheidet die Schulleitung. Mehr dazu: [Anrechnungsstunden](../02-rolle-recht/anrechnungsstunden.md)
+Das entscheidet die Schulleitung. Mehr dazu: [Anrechnungsstunden](../../02-rolle-recht/anrechnungsstunden.md)
 
 **Kann das auch jemand vom Sachaufwandsträger machen?**
 Grundsätzlich ja, dafür ist eine Vereinbarung zur Auftragsverarbeitung nötig.
 
 **Was passiert beim Wechsel der Systembetreuung?**
-Die Schulleitung gibt der neuen Person die Funktion und entfernt sie bei der bisherigen. Der Punkt steht auch auf der [Übergabe-Checkliste](../10-vorlagen/uebergabe.md).
+Die Schulleitung gibt der neuen Person die Funktion und entfernt sie bei der bisherigen. Der Punkt steht auch auf der [Übergabe-Checkliste](../../10-vorlagen/uebergabe.md).
 
 ---
 
@@ -54,18 +56,20 @@ Zusammenfassung des Autors nach der [ByCS-FAQ zur Administration](https://www.by
 
 * Konten zum Schuljahresanfang importieren und Zugangsdaten verteilen → [Konten und Schuljahreswechsel](./konten-import.md)
 * Neue Lehrkräfte aufnehmen (Dienststellenwechsel) und Rollen vergeben
-* Dienste für die Schule freischalten
-* Helfen, wenn sich jemand nicht anmelden kann → [Probleme lösen](./probleme-loesen.md)
+* Dienste für die Schule freischalten → [Dienste einrichten und pflegen](./dienste-verwalten.md)
+* Helfen, wenn sich jemand nicht anmelden kann → [Probleme lösen](../1-lehrkraefte/probleme-loesen.md)
 
 Passwörter von Schülern können auch Lehrkräfte zurücksetzen. *Tipp des Autors:* Das sollte im Kollegium bekannt sein, es entlastet spürbar.
 
 ---
 
-## Hilfe für ByCS-Admins
+## Hilfe für ByCS-Admins {#hilfe}
 
-* **Hotline nur für ByCS-Admins:** 089 660677071
-* **E-Mail:** support@bycs.de, im Betreff „ByCS-Administration“
-* **Online-Sprechstunde der ALP:** [bycs.link/Admin-Sprechstunde](https://bycs.link/Admin-Sprechstunde)
+* **Telefon nur für ByCS-Admins:** 089 660677071 (für dringende Fragen zur Nutzerdatenpflege)
+* **E-Mail-Support:** support@bycs.de. In der E-Mail deutlich schreiben, dass es eine Anfrage als **ByCS-Administration** ist. Dann wird sie bevorzugt bearbeitet.
+* **Anleitungen:** Bereich „ByCS-Admins“ auf [bycs.de](https://www.bycs.de)
+* **Online-Sprechstunde der ALP:** täglich, Anmeldung über FIBS: [bycs.link/Admin-Sprechstunde](https://bycs.link/Admin-Sprechstunde)
+* **Austausch:** schule.digital-Community
 
 Quelle: [Kontaktbrief des ISB, Juli 2026 (PDF)](https://www.bycs.de/medien/administration/kontaktbrief_bycs_it-service-management_juli_2026.pdf)
 

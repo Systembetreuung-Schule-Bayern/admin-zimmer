@@ -3,6 +3,7 @@ title: "DSDZ: Rechtliches zu Schülergeräten"
 sidebar_position: 7
 sidebar_label: "Rechtliches"
 description: "Private Schülergeräte rechtlich: Nutzungsordnung, Durchsuchen und Einbehalten (Art. 56 BayEUG), strafbare Inhalte, Fotos, Einwilligungen und ByCS."
+geprueft: 2026-12-25
 ---
 
 # Rechtliches zu Schülergeräten

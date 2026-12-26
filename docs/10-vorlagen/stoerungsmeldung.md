@@ -2,6 +2,7 @@
 sidebar_position: 4
 sidebar_label: "Störungsmeldung"
 description: "Vorlage für eine Störungsmeldung an die Systembetreuung und eine gute Fehlermeldung an den Sachaufwandsträger."
+geprueft: 2026-12-25
 ---
 
 # Vorlage: Störungsmeldung

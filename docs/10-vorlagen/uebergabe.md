@@ -2,6 +2,7 @@
 sidebar_position: 1
 sidebar_label: "Übergabe-Checkliste"
 description: "Checkliste für die Übergabe der Systembetreuung an einer bayerischen Grund- oder Mittelschule."
+geprueft: 2026-12-25
 ---
 
 import UebergabeListe from './_uebergabe-liste.md';

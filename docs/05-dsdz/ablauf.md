@@ -3,6 +3,7 @@ title: "DSDZ: Ablauf und Zuständigkeiten"
 sidebar_position: 2
 sidebar_label: "Ablauf und Zuständigkeiten"
 description: "Digitale Schule der Zukunft Schritt für Schritt: von der Anmeldung im Schulportal bis zur Auszahlung des Zuschusses, und wer wofür zuständig ist."
+geprueft: 2026-12-25
 ---
 
 # Ablauf und Zuständigkeiten

@@ -3,6 +3,7 @@ title: "Begriffe der Systembetreuung einfach erklärt"
 sidebar_position: 3
 sidebar_label: "Begriffe von A bis Z"
 description: "ASV, ByCS, MDM, Sachaufwandsträger, Votum und mehr: die wichtigsten Begriffe der Systembetreuung an bayerischen Schulen in einfachen Worten."
+geprueft: 2026-12-20
 ---
 
 # Begriffe von A bis Z
@@ -35,7 +36,7 @@ Eine Leiste oder Klappe im Lehrerpult, in der alle Anschlüsse an einer Stelle l
 
 ## ASV
 
-Amtliche Schulverwaltung, das Verwaltungsprogramm der bayerischen Schulen mit allen Schülerdaten. Aus der ASV werden die Benutzerkonten für die ByCS übernommen. → [Konten und Schuljahreswechsel](../07-bycs/konten-import.md)
+Amtliche Schulverwaltung, das Verwaltungsprogramm der bayerischen Schulen mit allen Schülerdaten. Aus der ASV werden die Benutzerkonten für die ByCS übernommen. → [Konten und Schuljahreswechsel](../07-bycs/2-admins/konten-import.md)
 
 ## AVV (Vertrag zur Auftragsverarbeitung) {#avv}
 
@@ -123,7 +124,7 @@ Ein Programm zur zentralen Verwaltung von Tablets und Laptops: Apps verteilen, E
 
 ## mebis
 
-Früherer Name der Lernplattform, die heute Teil der ByCS ist. → [Lernplattform](../07-bycs/lernplattform.md)
+Früherer Name der Lernplattform, die heute Teil der ByCS ist. → [Lernplattform](../07-bycs/1-lehrkraefte/lernplattform.md)
 
 ## Medienkonzept
 

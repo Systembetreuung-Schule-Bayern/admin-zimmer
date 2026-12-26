@@ -131,6 +131,9 @@ const config = {
             {label: 'DSDZ', to: '/dsdz/grundlagen'},
             {label: 'Technik', to: '/technik/votum'},
             {label: 'ByCS', to: '/bycs/ueberblick'},
+            // Untermenü: eingerückte Einträge unter „ByCS“ (Gestaltung: .az-untermenue in custom.css)
+            {label: 'Für Lehrkräfte', to: '/bycs/fuer-lehrkraefte', className: 'az-untermenue'},
+            {label: 'Für ByCS-Admins', to: '/bycs/fuer-admins', className: 'az-untermenue'},
             {label: 'Software', to: '/software/dienstliche-werkzeuge'},
             {label: 'KI', to: '/ki/ueberblick'},
             {label: 'Fortbildung und Beratung', to: '/fortbildung/schulnetz'},
@@ -154,6 +157,14 @@ const config = {
             {label: 'Häufige Fragen', to: '/faq'},
             {label: 'Begriffe von A bis Z', to: '/einstieg/begriffe'},
             {label: 'Vorlagen und Checklisten', to: '/vorlagen/uebergabe'},
+          ],
+        },
+        {
+          title: 'Diese Seite',
+          items: [
+            // Betreff und Adresse der gerade geöffneten Seite ergänzt src/theme/Footer/LinkItem
+            {label: 'Fehler melden', href: 'mailto:systembetreuung-schule-bayern@mail.online-impressum.de'},
+            {label: 'Was ist neu', to: '/was-ist-neu'},
           ],
         },
         {

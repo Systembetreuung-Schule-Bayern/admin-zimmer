@@ -3,6 +3,7 @@ title: "VOTUM 2026: Ausstattungsempfehlung Bayern"
 sidebar_position: 1
 sidebar_label: "Votum: die Ausstattungsempfehlung"
 description: "VOTUM 2026: offizielle Empfehlungen zur IT-Ausstattung von Schulen in Bayern, von der Grundschule bis zum Gymnasium: Computer, Tablets, Netz, Präsentation."
+geprueft: 2026-12-13
 ---
 
 # Das Votum

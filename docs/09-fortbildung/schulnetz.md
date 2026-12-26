@@ -3,6 +3,7 @@ title: "SCHULNETZ: Qualifizierung Systembetreuung"
 sidebar_position: 1
 sidebar_label: "SCHULNETZ (ALP)"
 description: "SCHULNETZ 2.0 der ALP Dillingen: Basisqualifizierung für pädagogische Systembetreuer in Bayern."
+geprueft: 2026-12-13
 ---
 
 # SCHULNETZ: die Basisqualifizierung

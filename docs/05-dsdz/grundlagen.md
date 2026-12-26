@@ -3,6 +3,7 @@ title: "Digitale Schule der Zukunft (DSDZ)"
 sidebar_position: 1
 sidebar_label: "Überblick"
 description: "Digitale Schule der Zukunft (DSDZ) kompakt: Tablets an Mittelschule, Realschule und Gymnasium, Jahrgangsstufen, 350 Euro Zuschuss, Aufgaben der Systembetreuung."
+geprueft: 2026-12-25
 ---
 
 # DSDZ im Überblick

@@ -3,6 +3,7 @@ title: "KI an Schulen in Bayern: Überblick"
 sidebar_position: 1
 sidebar_label: "Überblick"
 description: "Künstliche Intelligenz an Schulen in Bayern: Welche KI-Angebote gibt es kostenlos, was ist erlaubt und welche Aufgaben hat die Systembetreuung?"
+geprueft: 2026-12-22
 ---
 
 # KI an der Schule: Überblick

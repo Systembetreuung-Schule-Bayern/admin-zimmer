@@ -3,6 +3,7 @@ title: "DSDZ: MDM und Classroom-Management"
 sidebar_position: 5
 sidebar_label: "MDM und Classroom-Management"
 description: "DSDZ: private Schülergeräte im MDM verwalten. Drei Modelle, Einwilligung und Widerruf, was die Schule sieht, Classroom-Management und Muster des KM."
+geprueft: 2026-12-20
 ---
 
 # MDM und Classroom-Management

@@ -3,6 +3,7 @@ title: "Übergabe-Checkliste für neue Systembetreuer"
 sidebar_position: 2
 sidebar_label: "Übergabe-Checkliste"
 description: "Checkliste zum Abhaken für die Übergabe der Systembetreuung an einer bayerischen Grund- oder Mittelschule."
+geprueft: 2026-12-25
 ---
 
 import Head from '@docusaurus/Head';
