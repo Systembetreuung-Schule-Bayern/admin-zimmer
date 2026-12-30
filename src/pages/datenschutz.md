@@ -41,7 +41,7 @@ Wenn Sie zwischen hellem und dunklem Modus wechseln, speichert Ihr Browser diese
 
 ## 5. Externe Links
 
-Diese Seite verlinkt auf andere Webseiten, z. B. des Kultusministeriums. Erst wenn Sie einen Link anklicken, werden Daten an den jeweiligen Betreiber übertragen. Für dessen Datenverarbeitung ist dieser verantwortlich.
+Diese Seite verlinkt auf andere Webseiten, z. B. des Kultusministeriums, und auf den zugehörigen Instagram-Kanal. Inhalte von Instagram sind nicht eingebettet. Erst wenn Sie einen Link anklicken, werden Daten an den jeweiligen Betreiber übertragen. Für dessen Datenverarbeitung ist dieser verantwortlich.
 
 ## 6. Kontakt per E-Mail
 
