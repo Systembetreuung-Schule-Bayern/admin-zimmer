@@ -282,10 +282,15 @@ function Hinweise() {
         <p>
           Die Kapitel sind bereits weitgehend mit Inhalten gefüllt und werden fortlaufend ergänzt
           und aktualisiert. Hinweise, Korrekturen und Ergänzungen sind willkommen.
+          Ausgewählte Themen gibt es kurz zusammengefasst auch auf Instagram.
         </p>
         <div className={styles.kontaktLinks}>
           <Link className={styles.kontaktLink} to="/was-ist-neu">
             Was ist neu
+            <ArrowUpRight size={16} aria-hidden="true" />
+          </Link>
+          <Link className={styles.kontaktLink} href="https://www.instagram.com/systembetreuung.bayern/">
+            Instagram
             <ArrowUpRight size={16} aria-hidden="true" />
           </Link>
           <Link className={styles.kontaktLink} to="/impressum">

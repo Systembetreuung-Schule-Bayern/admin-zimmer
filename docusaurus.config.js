@@ -165,6 +165,7 @@ const config = {
             // Betreff und Adresse der gerade geöffneten Seite ergänzt src/theme/Footer/LinkItem
             {label: 'Fehler melden', href: 'mailto:systembetreuung-schule-bayern@mail.online-impressum.de'},
             {label: 'Was ist neu', to: '/was-ist-neu'},
+            {label: 'Instagram', href: 'https://www.instagram.com/systembetreuung.bayern/'},
           ],
         },
         {
