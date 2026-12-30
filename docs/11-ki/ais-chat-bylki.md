@@ -17,10 +17,14 @@ Neben der [KI in der ByCS](./bycs-ki.md) gibt es zwei weitere kostenlose Angebot
 AIS.chat kommt vom FWU, dem Medieninstitut der Länder. Bis Mai 2026 hieß der Chatbot **telli**, der Name wurde aus markenrechtlichen Gründen geändert. In älteren Anleitungen steht noch der alte Name.
 
 * **Lehrkräfte** melden sich mit ihrer ByCS-Kennung an.
-* **Schüler** brauchen kein Konto. Sie bekommen von der Lehrkraft einen **Link oder QR-Code** zu einem vorbereiteten Szenario.
+* **Schüler** bekommen von der Lehrkraft einen **Link oder QR-Code** zu einem vorbereiteten Szenario. So beschreiben es der Leitfaden des Kultusministeriums und klickpunkt.schule.
 * Laut FWU laufen die Modelle ausschließlich auf Servern in der EU, und die Eingaben werden nicht zum Training verwendet.
 
-Quelle: [ByCS: KI-Systeme für bayerische Schulen](https://www.bycs.de/ki-systeme/index.html), [FWU: Aus telli wird AIS.chat (PDF)](https://fwu.de/wp-content/uploads/2026/05/PM-Aus-tellli-wird-AIS.chat_.pdf)
+Quelle: [Handlungsleitfaden des KM](https://www.km.bayern.de/gestalten/digitalisierung/kuenstliche-intelligenz), Kap. 2, [klickpunkt.schule: KI-Angebote für Schulen in Bayern](https://klickpunktschule.bycs.de/themenwelt-ki/ki-angebote-fuer-schulen-in-bayern), [ByCS: KI-Systeme für bayerische Schulen](https://www.bycs.de/ki-systeme/index.html), [FWU: Aus telli wird AIS.chat (PDF)](https://fwu.de/wp-content/uploads/2026/05/PM-Aus-tellli-wird-AIS.chat_.pdf)
+
+:::note Brauchen Schüler eine Anmeldung?
+Die Quellen sind hier nicht einheitlich. Leitfaden und klickpunkt.schule nennen für Schüler nur den Weg über Link oder QR-Code. Die [ByCS-Anleitung zur Freischaltung](https://www.bycs.de/ki-systeme/ais-chat-ueber-vidis-freischalten/index.html) schreibt dagegen, dass sich auch Schüler mit ihren **ByCS-Zugangsdaten** anmelden können. Ob beim Öffnen des Links eine Anmeldung verlangt wird, steht in keiner der Quellen. *Tipp des Autors:* Den Link vor der Stunde auf einem Schülergerät testen und die ByCS-Zugangsdaten bereithalten.
+:::
 
 *Einschätzung des Autors:* Gut geeignet ist AIS.chat für den ersten Einstieg und für Klassen, die in der Lernplattform (noch) keinen eigenen Kurs haben.
 
@@ -72,6 +76,7 @@ Empfehlung des Autors:
 
 **Alle Quellen:**
 * [ByCS: KI-Systeme für bayerische Schulen](https://www.bycs.de/ki-systeme/index.html)
+* [ByCS: AIS.chat über VIDIS freischalten](https://www.bycs.de/ki-systeme/ais-chat-ueber-vidis-freischalten/index.html) (abgerufen am 30.12.2026)
 * [FWU: Aus telli wird AIS.chat (PDF, 07.05.2026)](https://fwu.de/wp-content/uploads/2026/05/PM-Aus-tellli-wird-AIS.chat_.pdf)
 * [klickpunkt.schule: KI-Angebote für Schulen in Bayern](https://klickpunktschule.bycs.de/themenwelt-ki/ki-angebote-fuer-schulen-in-bayern) (Stand 22.09.2026)
 * [KM: Handlungsleitfaden „KI in der pädagogischen Praxis“](https://www.km.bayern.de/gestalten/digitalisierung/kuenstliche-intelligenz) (Version 19.05.2026), Kap. 2

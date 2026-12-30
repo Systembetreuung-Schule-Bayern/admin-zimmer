@@ -85,13 +85,21 @@ Quelle: ByCS-Anleitungen [KI im Kurs aktivieren](https://www.bycs.de/hilfe-und-t
 | **ab 7** | nach Einführung, Lehrkraft legt Zeitraum und Umfang fest | frühestens ab hier möglich, Freischaltung durch den ByCS-Admin |
 
 * Vor der ersten Nutzung müssen Schüler **geschult** werden und die Nutzungsbedingungen kennen.
-* Vor dem Einsatz von KI bei **Hausaufgaben oder beim Lernen zu Hause** müssen die Eltern informiert werden. Für eine uneingeschränkte freiwillige Nutzung ist ihre **Zustimmung** nötig.
 
-Quelle: ByCS, [Nutzungsbedingungen der Lernplattform](https://www.bycs.de/rechtliche-dokumente/lernplattform/nutzungsbedingungen/index.html), Nr. 4.2
+Quelle: ByCS, [Nutzungsbedingungen der Lernplattform](https://www.bycs.de/rechtliche-dokumente/lernplattform/nutzungsbedingungen/index.html), Nr. 4.2.4 (Schulung, Jahrgangsstufen), und [Handlungsleitfaden des KM](https://www.km.bayern.de/gestalten/digitalisierung/kuenstliche-intelligenz), Kap. 3.2 (Information über die Nutzungsbedingungen)
 
 :::note Unterschiedliche Angaben zum Schreibtisch-Chatbot
 Die Nutzungsbedingungen (Stand Dezember 2026) nennen Jahrgangsstufe **7**, die ältere Begleitmappe für Schulleitungen (Stand Mai 2026) noch Jahrgangsstufe **8**. Hier ist die neuere Angabe übernommen.
 :::
+
+### Hausaufgaben und Lernen zu Hause {#hausaufgaben}
+
+* **KI bei Hausaufgaben oder beim eigenständigen Lernen:** Die Eltern müssen vorher **informiert** werden. Die Lehrkraft sorgt für einen sicheren Rahmen, z. B. mit begrenzter Zeit, einer festen Rolle für den Chatbot oder Einsicht in die Chatverläufe.
+* **Uneingeschränkte Nutzung ohne konkreten Auftrag der Schule:** Die Eltern müssen vorher **zustimmen**. Die Nutzung ist freiwillig und nur für schulische Zwecke erlaubt.
+
+Das gilt für alle KI-Dienste, nicht nur für die KI in der ByCS.
+
+Quelle: [Handlungsleitfaden des KM](https://www.km.bayern.de/gestalten/digitalisierung/kuenstliche-intelligenz), Kap. 3.3 (S. 11)
 
 ---
 
@@ -102,12 +110,12 @@ Die Nutzungsbedingungen (Stand Dezember 2026) nennen Jahrgangsstufe **7**, die �
 * **Was passiert mit den Eingaben?** Die Modelle laufen bei externen Anbietern (genannt werden u. a. Microsoft Azure und Ionos). Übermittelt wird nur der eingegebene Text, nicht aber Name oder IP-Adresse der Person. Wer einen Namen in den Text schreibt, gibt ihn also trotzdem weiter.
 * **Noten:** Die KI darf bei der Bewertung nur unterstützen. Die Entscheidung trifft die Lehrkraft.
 
-Quelle: ByCS, [Nutzungsbedingungen der Lernplattform](https://www.bycs.de/rechtliche-dokumente/lernplattform/nutzungsbedingungen/index.html), Nr. 4.2, und [Handlungsleitfaden des KM](https://www.km.bayern.de/gestalten/digitalisierung/kuenstliche-intelligenz), Kap. 3.3
+Quelle: ByCS, [Nutzungsbedingungen der Lernplattform](https://www.bycs.de/rechtliche-dokumente/lernplattform/nutzungsbedingungen/index.html), Nr. 4.2, und [Handlungsleitfaden des KM](https://www.km.bayern.de/gestalten/digitalisierung/kuenstliche-intelligenz), Kap. 3.2 (Noten)
 
 ---
 
 **Alle Quellen:**
 * [ByCS: Nutzungsbedingungen der Lernplattform](https://www.bycs.de/rechtliche-dokumente/lernplattform/nutzungsbedingungen/index.html) (Stand Dezember 2026), Nr. 4.2
-* [KM: Handlungsleitfaden „KI in der pädagogischen Praxis“](https://www.km.bayern.de/gestalten/digitalisierung/kuenstliche-intelligenz) (Version 19.05.2026), Kap. 2 und 3.3
+* [KM: Handlungsleitfaden „KI in der pädagogischen Praxis“](https://www.km.bayern.de/gestalten/digitalisierung/kuenstliche-intelligenz) (Version 19.05.2026), Kap. 2, 3.2 und 3.3
 * klickpunkt.schule, KI-Integration in die Lernplattform: [für Schulleitungen](https://klickpunktschule.bycs.de/beitrag/begleitmappe-zur-ki-integration-in-die-bycs-lernplattform-fuer-schulleitungen) (Stand 31.05.2026), [für ByCS-Admins](https://klickpunktschule.bycs.de/beitrag/begleitmappe-zur-ki-integration-in-die-bycs-lernplattform-fuer-bycs_administratoren) (Stand 16.10.2026), [für Lehrkräfte](https://klickpunktschule.bycs.de/beitrag/begleitmappe-zur-ki-integration-in-die-bycs-lernplattform-fuer-lehrkraefte) (Stand 11.06.2026)
 * ByCS-Anleitungen: [KI im Kurs aktivieren](https://www.bycs.de/hilfe-und-tutorials/lernplattform/ki-funktionalitaeten-fuer-einen-kurs-aktivieren/index.html), [KI-Kontrollzentrum nutzen](https://www.bycs.de/hilfe-und-tutorials/lernplattform/ki-kontrollzentrum-nutzen/index.html)
