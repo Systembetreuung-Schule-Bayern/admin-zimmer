@@ -15,6 +15,12 @@ Neue Seiten, neue Vorlagen und wichtige inhaltliche Korrekturen. Kleinere sprach
 
 ## Dezember 2026
 
+### 30. Dezember
+
+* **Korrigiert, [KI in der ByCS](./11-ki/bycs-ki.md#hausaufgaben):** Dass Eltern bei KI in Hausaufgaben informiert werden müssen, steht im Leitfaden des Kultusministeriums und nicht in den Nutzungsbedingungen der ByCS. Die Regel selbst bleibt gleich.
+* **Korrigiert, [AIS.chat](./11-ki/ais-chat-bylki.md):** Die Aussage „Schüler brauchen kein Konto“ ist nicht belegt und wurde gestrichen. Die offiziellen Quellen beschreiben den Zugang unterschiedlich.
+* **Genauer, [Regeln für ChatGPT und andere](./11-ki/externe-ki.md):** mit dem Leitfaden im Wortlaut verglichen. Ergänzt sind die Information von Lehrkräften, Schülern und Eltern und die Regel zu Staaten ohne DSGVO.
+
 ### 26. Dezember
 
 * **ByCS neu geordnet:** Der Bereich ist jetzt in [Für Lehrkräfte](./07-bycs/1-lehrkraefte/index.md) und [Für ByCS-Admins](./07-bycs/2-admins/index.md) geteilt. Alles zum Einschalten und Pflegen steht gesammelt unter [Dienste einrichten und pflegen](./07-bycs/2-admins/dienste-verwalten.md).

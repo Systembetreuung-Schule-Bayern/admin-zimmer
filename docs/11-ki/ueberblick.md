@@ -16,7 +16,7 @@ Der Freistaat stellt allen Schulen seit Dezember 2025 eigene, geprüfte KI-Angeb
 
 1. **Zuerst die Angebote des Freistaats nutzen.** Sie sind rechtlich geprüft und kosten nichts.
 2. **Jede KI braucht die Freigabe der Schulleitung**, bevor sie dienstlich oder im Unterricht genutzt wird.
-3. **Keine personenbezogenen Daten in frei verfügbare KI-Dienste.** Keine Namen, Noten, Fotos, Stimmen oder Schülertexte mit Namen.
+3. **Keine personenbezogenen Daten in frei verfügbare KI-Dienste.** Keine Namen, Noten, Fotos, Stimmen oder handschriftlichen Schülerarbeiten.
 4. **Der Mensch entscheidet.** KI-Ergebnisse werden geprüft, Noten vergibt immer die Lehrkraft.
 
 Quelle: [Handlungsleitfaden des KM](https://www.km.bayern.de/gestalten/digitalisierung/kuenstliche-intelligenz), Kap. 2 und 3.2. Die Auswahl und Kurzfassung der vier Regeln stammt vom Autor.
