@@ -2,8 +2,8 @@
 // Bewusst nicht erfasst: Bildschirmgröße, Sprache, Suchbegriffe und alles andere nach „?“ oder „#“ in der Adresse.
 // Was hier gesendet wird, steht in der Datenschutzerklärung (Abschnitt 5). Änderungen immer an beiden Stellen.
 
-// Website-ID aus dem Umami-Konto (kein Geheimnis). Solange sie leer ist, wird nichts gesendet.
-const WEBSITE_ID = '';
+// Website-ID aus dem Umami-Konto (kein Geheimnis). Ist sie leer, wird nichts gesendet.
+const WEBSITE_ID = 'c4f335de-d619-4f7e-8f09-d9bdcbe44d53';
 // Schnittstelle laut https://docs.umami.is/docs/api/sending-stats
 const ADRESSE = 'https://gateway.umami.is/api/send';
 // Nur auf der echten Seite zählen, nicht in der lokalen Vorschau
