@@ -67,7 +67,7 @@ const config = {
 
   plugins: ['./src/plugins/llms-txt.js'],
 
-  clientModules: ['./src/clientModules/detailsAnker.js'],
+  clientModules: ['./src/clientModules/detailsAnker.js', './src/clientModules/besucherstatistik.js'],
 
   themes: [
     [

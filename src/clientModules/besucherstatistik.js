@@ -1,0 +1,57 @@
+// Zählt Seitenaufrufe über Umami Cloud, ohne Cookies und ohne fremdes Skript.
+// Bewusst nicht erfasst: Bildschirmgröße, Sprache, Suchbegriffe und alles andere nach „?“ oder „#“ in der Adresse.
+// Was hier gesendet wird, steht in der Datenschutzerklärung (Abschnitt 5). Änderungen immer an beiden Stellen.
+
+// Website-ID aus dem Umami-Konto (kein Geheimnis). Solange sie leer ist, wird nichts gesendet.
+const WEBSITE_ID = '';
+// Schnittstelle laut https://docs.umami.is/docs/api/sending-stats
+const ADRESSE = 'https://gateway.umami.is/api/send';
+// Nur auf der echten Seite zählen, nicht in der lokalen Vorschau
+const HOSTNAME = 'systembetreuung-bayern.de';
+
+function darfZaehlen() {
+  return (
+    WEBSITE_ID !== '' &&
+    window.location.hostname === HOSTNAME &&
+    // „Nicht verfolgen“ bzw. Global Privacy Control im Browser gilt als Widerspruch
+    navigator.globalPrivacyControl !== true &&
+    navigator.doNotTrack !== '1'
+  );
+}
+
+// Nur die Adresse der verweisenden Webseite, nicht die genaue Unterseite
+function herkunft() {
+  try {
+    const {origin, hostname} = new URL(document.referrer);
+    return hostname === HOSTNAME ? '' : origin;
+  } catch {
+    return '';
+  }
+}
+
+export function onRouteDidUpdate({location, previousLocation}) {
+  // Sprünge innerhalb derselben Seite nicht erneut zählen
+  if (previousLocation && previousLocation.pathname === location.pathname) return;
+  if (!darfZaehlen()) return;
+
+  fetch(ADRESSE, {
+    method: 'POST',
+    headers: {'Content-Type': 'application/json'},
+    body: JSON.stringify({
+      type: 'event',
+      payload: {
+        website: WEBSITE_ID,
+        hostname: HOSTNAME,
+        url: location.pathname,
+        referrer: previousLocation ? '' : herkunft(),
+        // Tagesdatum (UTC) als Zusatz zur Prüfsumme: Besucher sind am nächsten Tag nicht wiedererkennbar
+        salt: new Date().toISOString().slice(0, 10),
+      },
+    }),
+    credentials: 'omit',
+    referrerPolicy: 'no-referrer',
+    keepalive: true,
+  }).catch(() => {
+    // Statistik ist nebensächlich: Fehler (z. B. durch Werbeblocker) stören die Seite nicht
+  });
+}

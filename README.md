@@ -57,6 +57,10 @@ Quelle: [GitHub Docs: Managing a custom domain](https://docs.github.com/en/pages
 5. **Seite umstellen** (erledigt): `url` = `https://systembetreuung-bayern.de`, `baseUrl` = `/`, Datei `static/CNAME`, Sitemap-Adresse in `static/robots.txt`.
 6. Nach bis zu 24 Stunden unter Settings → Pages **„Enforce HTTPS“** aktivieren.
 
+## Besucherstatistik (Umami Cloud)
+
+Seitenaufrufe zählt `src/clientModules/besucherstatistik.js` ohne Cookies und ohne fremdes Skript. Die Website-ID aus dem Umami-Konto steht oben in der Datei. Ist sie leer, wird nichts gesendet. Wer ändert, was gesendet wird, muss auch Abschnitt 5 in `src/pages/datenschutz.md` anpassen.
+
 ## Bei Google anmelden (Search Console)
 
 1. [search.google.com/search-console](https://search.google.com/search-console) öffnen, mit einem Google-Konto anmelden.
