@@ -29,9 +29,13 @@ function herkunft() {
   }
 }
 
-export function onRouteDidUpdate({location, previousLocation}) {
+let letzterPfad = null;
+
+export function onRouteDidUpdate({location}) {
   // Sprünge innerhalb derselben Seite nicht erneut zählen
-  if (previousLocation && previousLocation.pathname === location.pathname) return;
+  if (location.pathname === letzterPfad) return;
+  const ersterAufruf = letzterPfad === null;
+  letzterPfad = location.pathname;
   if (!darfZaehlen()) return;
 
   fetch(ADRESSE, {
@@ -48,7 +52,7 @@ export function onRouteDidUpdate({location, previousLocation}) {
         website: WEBSITE_ID,
         hostname: HOSTNAME,
         url: location.pathname,
-        referrer: previousLocation ? '' : herkunft(),
+        referrer: ersterAufruf ? herkunft() : '',
         // Tagesdatum (UTC) als Zusatz zur Prüfsumme: Besucher sind am nächsten Tag nicht wiedererkennbar
         salt: new Date().toISOString().slice(0, 10),
       },
