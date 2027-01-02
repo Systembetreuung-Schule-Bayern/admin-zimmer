@@ -36,7 +36,12 @@ export function onRouteDidUpdate({location, previousLocation}) {
 
   fetch(ADRESSE, {
     method: 'POST',
-    headers: {'Content-Type': 'application/json'},
+    // Dieselben Kopfzeilen wie das offizielle Skript (https://cloud.umami.is/script.js, Stand 31.12.2026)
+    headers: {
+      'Content-Type': 'application/json',
+      'x-umami-website-id': WEBSITE_ID,
+      'x-umami-hostname': HOSTNAME,
+    },
     body: JSON.stringify({
       type: 'event',
       payload: {
